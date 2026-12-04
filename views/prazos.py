@@ -169,3 +169,5 @@ else:
             "Idade do pedido em 07/10/2026 maior que o p90 dos atendidos da mesma categoria (2021–2025).")
         leitura("Só os arquivos de 2025 e 2026 entram: em arquivos antigos, o pedido 'aberto' pode ter só congelado "
                 "no retrato do ano (N3). Este estoque alimenta o critério Atraso do índice de prioridade.")
+        leitura("O estoque real é maior: pelo sistema da Emlurb (LAI), cerca de 80 mil pedidos de 2021 a 2024 "
+                "seguiam abertos no fim de 2025, 70% deles sem nunca ter saído do cadastro. Veja Sobre os Dados.")

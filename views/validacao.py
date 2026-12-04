@@ -60,6 +60,10 @@ tabela_texto([
      "vulnerabilidade mínima.", "Renda média do Censo 2022 como segundo subcritério; renda também no Território."),
     ("17/11", "O risco de Mangabeira estava inflado: 49 das 53 ações eram um único mapeamento no mesmo endereço e dia.",
      "O risco passou a contar atendimentos (endereço, dia e serviço), não cada ação."),
+    ("04/12", "Os dados do sistema da Emlurb (LAI, 13/11) mostraram que cerca de um terço do 156 é entrada interna da "
+     "própria Emlurb, que a base aberta não tem os cancelados e que o estoque aberto do sistema é maior que o do painel.",
+     "Avisos nos Cuidados de Leitura (Sobre os Dados) e em Prazos, e a nova página Classificador de Desfecho, treinada "
+     "com esses dados."),
 ], ["Quando", "O que apareceu", "Correção"])
 
 # --- 3. A refinar -----------------------------------------------------------------------------------------------

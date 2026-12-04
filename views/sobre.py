@@ -66,6 +66,10 @@ with aba_fontes:
                "2026) e a reanálise ERA5 (Open-Meteo), só como referência. Os avisos oficiais de cada temporal vêm dos "
                "boletins do Cemaden e de notícias com os alertas da Apac e do Inmet; a lista completa, com links, está no "
                "fim daquela página.")
+    st.caption("Fora do dataset, só na página Classificador de Desfecho: os pedidos do sistema da Emlurb cadastrados de "
+               "2021 a 2025, com situação, tipo de entrada, quem pediu e as movimentações de cada um, que a Emprel enviou "
+               "em 13/11/2026 em resposta ao pedido de acesso à informação (LAI) do grupo. As planilhas não são públicas "
+               "e não ficam no repositório; delas saem só os resultados e os modelos do classificador.")
 
 # --- Dicionário do dataset --------------------------------------------------------------------------------
 with aba_dicionario:
@@ -159,12 +163,14 @@ with aba_dicionario:
 with aba_cuidados:
     st.subheader("Cuidados de Leitura", help="O que pode enganar na leitura dos números.")
     st.markdown("""
-- **Não há chave comum entre as fontes.** O mesmo problema registrado no 156 e na Ouvidoria vira duas linhas que não se ligam; o cruzamento é por bairro, serviço e período. Por isso a fragmentação é medida de forma indireta (pela Câmara), e o pedido de acesso à informação (LAI) ao SGDE, protocolado em 08/10, pode mudar isso.
+- **Não há chave comum entre as fontes.** O mesmo problema registrado no 156 e na Ouvidoria vira duas linhas que não se ligam; o cruzamento é por bairro, serviço e período. Por isso a fragmentação é medida de forma indireta (pela Câmara). A resposta do pedido de acesso à informação (LAI) ao sistema da Emlurb, em 13/11, trouxe a situação e as movimentações de cada pedido, mas sem o órgão de origem e de destino: o reencaminhamento entre órgãos continua sem aparecer.
 - **Mais pedido não é mais problema.** O painel mostra taxa por habitante ao lado do volume e trata bairros com menos de 1.000 moradores à parte.
+- **156 não é só o cidadão.** A base aberta não diz quem registrou o pedido, e o dataset marca todo o 156 como iniciativa do cidadão. O sistema da Emlurb (LAI) mostra que cerca de 37% dos pedidos de 2021 a 2025 (sem os cancelados) são de entrada interna, registrados pelas equipes da própria Emlurb; essa fatia caiu de 44% em 2021 para 30% em 2025, enquanto a do aplicativo foi de 8% para mais de um quarto. Por isso o painel diz "pedidos do 156", e não "do cidadão".
+- **A base aberta do 156 não tem os cancelados.** Pela LAI, 43 mil pedidos de 2021 a 2025 foram cancelados (14% dos de 2025), e cerca de 1 em cada 4 cancelamentos foi porque "a demanda não confere com o tipo de serviço".
 - **Defesa Civil conta ações.** O painel usa só as ações pedidas pelo cidadão (o monitoramento proativo fica fora).
 - **Câmara:** categoria e órgão vêm de palavras-chave na ementa (rótulo fraco); "sem resposta registrada" não quer dizer que o serviço não foi feito.
 - **Prazos:** só pedidos atendidos têm tempo final. Prazo zero costuma ser encerramento administrativo. Anos recentes têm cauda incompleta.
-- **Estoque aberto:** só os arquivos 2025 e 2026 do 156, porque cada arquivo anual é um retrato e pedidos antigos podem ter congelado nele.
+- **Estoque aberto:** só os arquivos 2025 e 2026 do 156, porque cada arquivo anual é um retrato e pedidos antigos podem ter congelado nele. O sistema da Emlurb mostra que o estoque real é maior: pela LAI, cerca de 80 mil pedidos de 2021 a 2024 ainda estavam abertos no fim de 2025, 70% deles sem nunca ter saído de CADASTRADA e 20 mil vindos da Câmara. O estoque do painel é, portanto, um retrato conservador.
 - **Coordenadas:** faltam em boa parte do 156, e não ao acaso; o recorte territorial é o bairro oficial (94 bairros) e a RPA. Só a seção de ocorrências classificadas usa a coordenada, arredondada a cerca de 100 m.
 """)
 
@@ -187,7 +193,9 @@ with aba_privacidade:
                 "grupo: o texto livre da SEDEC (mascarado por heurística, uso só interno), as ementas, o pseudônimo de "
                 "endereço (`id_local`), as coordenadas exatas e a autoria das indicações. A lista de pontos crônicos "
                 "mostra bairro e serviço, nunca o endereço. Um teste automático confere que nenhuma tabela publicada "
-                "tem essas colunas.")
+                "tem essas colunas. Dos dados da LAI, o repositório guarda só agregados: métricas, os modelos treinados "
+                "e perfis de 2025 que juntam pelo menos 10 pedidos iguais, para a demonstração do classificador. "
+                "Nenhum pedido individual, número da solicitação, endereço ou texto.")
 
     st.subheader("Glossário", help="Termos usados no painel, em uma linha.")
     st.table(pd.DataFrame([
@@ -198,6 +206,8 @@ with aba_privacidade:
         ("Duplicidade", "Repetição em até 7 dias: provável pedido em dobro."),
         ("Reincidência", "Repetição 30 dias ou mais depois: o problema voltou."),
         ("Indicação", "Pedido de providência que um vereador envia à Prefeitura."),
+        ("LAI", "Lei de Acesso à Informação. Por ela o grupo pediu à Emprel os dados do sistema da Emlurb (resposta em 13/11/2026)."),
+        ("Desfecho", "Como o pedido terminou no sistema da Emlurb: no prazo, atrasado ou parado, ou cancelado (página Classificador)."),
         ("AHP", "Método que transforma comparações par a par entre critérios em pesos, com teste de coerência."),
         ("Camada ouro", "A tabela final, limpa e unificada, de onde saem análises e painéis (aqui, o dataset do grupo)."),
     ], columns=["Termo", "Significado"]).set_index("Termo"))
