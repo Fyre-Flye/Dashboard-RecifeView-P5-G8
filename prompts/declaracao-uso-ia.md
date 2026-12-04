@@ -2,9 +2,10 @@
 
 **Projeto:** RecifeView · Projetos 5 · CESAR School · 2026.2 · Grupo 08 (trilha AVD)
 **Entregas cobertas:** N4, Dashboard Interativo (Semana 13) · N5, Proposta de Integração e Publicação (Semana 14) ·
-N6, Dashboard Consolidado (Semana 15)
+N6, Dashboard Consolidado (Semana 15) · N7, Validação Funcional (Semana 16) · N9, Documentação Final (Semana 18) ·
+bônus de modelagem preditiva
 **Quem usou:** Gustavo Henrique Cruz de Oliveira, em nome do grupo
-**Período:** 28/10 a 13/11/2026
+**Período:** 28/10 a 04/12/2026
 
 ## Ferramenta
 

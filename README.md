@@ -2,7 +2,8 @@
 
 Painel analítico do projeto **RecifeView** (Projetos 5, CESAR School, 2026.2, Grupo 08, trilha AVD) sobre o desafio
 "Fragmentação do Tratamento de Denúncias Recebidas via Conecta Recife", do Banco de Oportunidades da Prefeitura do
-Recife. Começou na entrega **N4 (versão inicial)** e chega à **N6 (Dashboard Consolidado)**.
+Recife. Começou na entrega **N4 (versão inicial)**, foi consolidado na **N6**, validado na **N7** e documentado na
+**N9 (Documentação Final)**, com o classificador de desfecho como bônus de modelagem preditiva.
 
 **Link do app:** https://dashboard-recifeview-p5-g8.streamlit.app/
 
@@ -22,12 +23,13 @@ repetem, demoram ou ficam sem resposta. A narrativa segue os insights da EDA (N3
 | Prioridade (AHP) | Onde agir primeiro, com critérios explícitos | comparação par a par editável, pesos, RC, mapa e ranking, registros em aberto reais classificados (156, Câmara e Ouvidoria, por sorteio), sensibilidade; a vulnerabilidade tem dois subcritérios de mesmo peso, % em favela e renda média dos responsáveis (IBGE, Censo 2022) |
 | Chuva e Carga (estudo) | Dá para avisar a gestão antes que o trabalho chegue? | aba do estudo: chuva semanal dos pluviômetros do Cemaden (abril a agosto) × pedidos, correlação por semanas de atraso, o que veio depois de cada temporal; aba Os Dois Avisos: animação de quatro temporais com os alertas oficiais de antes (Cemaden, Apac, Inmet) e a sobrecarga do 156 depois; fontes com links no fim da página; estudo em andamento, não é resultado |
 | Classificador de Desfecho (bônus) | Com o que se sabe no cadastro, dá para prever se um pedido do 156 vai terminar no prazo, atrasado ou cancelado? | matrizes de confusão, métricas por desfecho, curvas ROC e precisão × recall, importância das variáveis, faixas de risco baixo/médio/alto, simulador com a auditoria da árvore de decisão (as perguntas que ela fez, da raiz à folha) e a análise "vai atrasar?"; árvore de decisão e random forest treinadas com os pedidos do sistema da Emlurb obtidos pela Lei de Acesso à Informação |
+| Testes e Validação | O que foi validado com a orientadora, o que foi corrigido no uso e o que ainda falta | validado, corrigido por uso, a refinar, fora do escopo e a prévia da tendência do bairro em relação à cidade |
 | Sobre os dados | Fontes, cobertura, dicionário do dataset, cuidados, correções e privacidade | cobertura por fonte e ano, dicionário das 45 colunas com preenchimento por fonte, glossário |
 
 Filtros globais na barra lateral: **período**, **RPA**, **bairro** e **categoria de serviço**. Cada página diz, logo
-abaixo do título, como aplica cada filtro e por quê (a Ouvidoria não tem bairro, por exemplo). No Painel Geral, no
-Classificador e em Sobre os Dados os filtros ficam travados: o painel mostra a cidade inteira num dia, o classificador
-usa a base da LAI (cidade inteira, 2021 a 2025) e o dicionário descreve o dataset todo.
+abaixo do título, como aplica cada filtro e por quê (a Ouvidoria não tem bairro, por exemplo). No Painel Geral, na Chuva
+e Carga, no Classificador, em Testes e Validação e em Sobre os Dados os filtros ficam travados: o painel mostra a cidade
+inteira num dia, o estudo da chuva e o classificador usam a cidade inteira e o dicionário descreve o dataset todo.
 
 ## Como rodar
 
