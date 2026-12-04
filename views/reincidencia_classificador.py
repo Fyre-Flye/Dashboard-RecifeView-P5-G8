@@ -68,7 +68,7 @@ fila_faixa = fila.groupby("faixa")["abertos"].sum().reindex(["baixo", "médio", 
 ano_teste = resumo["ano_teste"]
 treino_txt = f"{resumo['anos_treino'][0]}–{resumo['anos_treino'][1]}"
 
-st.title("Classificador de Reincidência")
+st.title("Previsão de Reincidência")
 with st.container(border=True):
     st.markdown(f"**Dos pedidos de {ano_teste} que a random forest pôs na faixa alta, {pct(fa.loc['alto', 'taxa_real'])} "
                 f"voltaram ao mesmo endereço em até um ano, contra {pct(fa.loc['baixo', 'taxa_real'])} na faixa "
