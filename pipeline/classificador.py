@@ -132,22 +132,31 @@ def rotular(base: pd.DataFrame, prazos: pd.DataFrame) -> pd.Series:
 
 # --- Modelos ----------------------------------------------------------------------------------------------------
 
-def criar_preparo(baixa: list[str] = VARIAVEIS_BAIXA_CARDINALIDADE) -> ColumnTransformer:
-    """One-hot nas de baixa cardinalidade (rara vira 'outra') e target encoding nas de alta (Aula 26, pág. 15)."""
-    return ColumnTransformer([
+def criar_preparo(baixa: list[str] = VARIAVEIS_BAIXA_CARDINALIDADE, alta: list[str] = VARIAVEIS_ALTA_CARDINALIDADE,
+                  numericas: list[str] = ()) -> ColumnTransformer:
+    """One-hot nas de baixa cardinalidade (rara vira 'outra') e target encoding nas de alta (Aula 26, pág. 15).
+
+    `numericas` passam como estão (o modelo de reincidência usa contagens e dias; árvore não precisa de escala).
+    """
+    partes = [
         ("baixa", OneHotEncoder(handle_unknown="infrequent_if_exist", min_frequency=50, sparse_output=False), baixa),
-        ("alta", TargetEncoder(cv=StratifiedKFold(5, shuffle=True, random_state=SEMENTE)), VARIAVEIS_ALTA_CARDINALIDADE),
-    ])
+        ("alta", TargetEncoder(cv=StratifiedKFold(5, shuffle=True, random_state=SEMENTE)), alta),
+    ]
+    if numericas:
+        partes.append(("num", "passthrough", list(numericas)))
+    return ColumnTransformer(partes)
 
 
-def criar_arvore() -> Pipeline:
-    return Pipeline([("preparo", criar_preparo()),
+def criar_arvore(baixa: list[str] = VARIAVEIS_BAIXA_CARDINALIDADE, alta: list[str] = VARIAVEIS_ALTA_CARDINALIDADE,
+                 numericas: list[str] = ()) -> Pipeline:
+    return Pipeline([("preparo", criar_preparo(baixa, alta, numericas)),
                      ("modelo", DecisionTreeClassifier(max_depth=12, min_samples_leaf=50, class_weight="balanced",
                                                        random_state=SEMENTE))])
 
 
-def criar_floresta(com_oob: bool = False, baixa: list[str] = VARIAVEIS_BAIXA_CARDINALIDADE) -> Pipeline:
-    return Pipeline([("preparo", criar_preparo(baixa)),
+def criar_floresta(com_oob: bool = False, baixa: list[str] = VARIAVEIS_BAIXA_CARDINALIDADE,
+                   alta: list[str] = VARIAVEIS_ALTA_CARDINALIDADE, numericas: list[str] = ()) -> Pipeline:
+    return Pipeline([("preparo", criar_preparo(baixa, alta, numericas)),
                      ("modelo", RandomForestClassifier(n_estimators=100, max_depth=18, min_samples_leaf=50,
                                                        max_features="sqrt", class_weight="balanced_subsample",
                                                        oob_score=com_oob, n_jobs=-1, random_state=SEMENTE))])
@@ -202,7 +211,7 @@ def linha_de_referencia(analise: str, y_treino: pd.Series, y_teste: pd.Series,
 
 
 def faixas_de_risco(floresta: Pipeline, y_treino: pd.Series, proba_teste: pd.DataFrame,
-                    y_teste: pd.Series) -> tuple[pd.DataFrame, dict]:
+                    y_teste: pd.Series, classes: tuple[str, ...] = CLASSES_DE_RISCO) -> tuple[pd.DataFrame, dict]:
     """Cortes baixo / médio / alto escolhidos nas previsões fora da amostra (OOB) do treino, conferidos no teste.
 
     Alto: o corte que equilibra precisão e recall (maior F1). Médio: o corte em que médio + alto pegam 80% dos casos.
@@ -210,7 +219,7 @@ def faixas_de_risco(floresta: Pipeline, y_treino: pd.Series, proba_teste: pd.Dat
     oob = pd.DataFrame(floresta.named_steps["modelo"].oob_decision_function_, columns=floresta.classes_,
                        index=y_treino.index).dropna()
     linhas, limites = [], {}
-    for c in CLASSES_DE_RISCO:
+    for c in classes:
         alvo = (y_treino.loc[oob.index] == c).to_numpy()
         p, r, cortes = precision_recall_curve(alvo, oob[c])
         f1 = 2 * p[:-1] * r[:-1] / np.clip(p[:-1] + r[:-1], 1e-12, None)

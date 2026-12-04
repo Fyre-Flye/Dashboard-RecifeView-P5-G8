@@ -56,6 +56,20 @@ def test_classificador_simula_sorteia_e_audita_sem_erro():
     assert at.session_state["clf_semente"] == 1
 
 
+def test_reincidencia_simula_e_audita_sem_erro():
+    # Base aberta do 156, cidade inteira: os filtros também não se aplicam aqui.
+    at = AppTest.from_file(APP, default_timeout=180)
+    at.switch_page("views/reincidencia_classificador.py").run()
+    assert not at.exception, [e.value for e in at.exception]
+    for antes, esperado in [(0, "não houve pedido anterior"), (6, "Já houve mais de")]:
+        at.number_input(key="reinc_antes").set_value(antes)
+        next(b for b in at.button if b.label == "Classificar").click().run()
+        assert not at.exception, [e.value for e in at.exception]
+        textos = " ".join(m.value for m in at.markdown)
+        assert "Folha:" in textos and "Risco de voltar" in textos
+    assert "Risco de voltar: **alto**" in textos            # com 6 pedidos anteriores, o risco é alto
+
+
 def test_paginas_nao_usam_correlacao_que_depende_do_scipy():
     # O Streamlit Cloud instala só o requirements.txt, sem scipy; corr(method="spearman") quebrava a página online.
     from pathlib import Path

@@ -208,6 +208,7 @@ with aba_privacidade:
         ("Indicação", "Pedido de providência que um vereador envia à Prefeitura."),
         ("LAI", "Lei de Acesso à Informação. Por ela o grupo pediu à Emprel os dados do sistema da Emlurb (resposta em 13/11/2026)."),
         ("Desfecho", "Como o pedido terminou no sistema da Emlurb: no prazo, atrasado ou parado, ou cancelado (página Classificador)."),
+        ("Volta", "Rótulo da Previsão de Reincidência: outro pedido do mesmo serviço no mesmo endereço entre 30 dias e um ano depois."),
         ("AHP", "Método que transforma comparações par a par entre critérios em pesos, com teste de coerência."),
         ("Camada ouro", "A tabela final, limpa e unificada, de onde saem análises e painéis (aqui, o dataset do grupo)."),
     ], columns=["Termo", "Significado"]).set_index("Termo"))

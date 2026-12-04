@@ -64,6 +64,10 @@ tabela_texto([
      "própria Emlurb, que a base aberta não tem os cancelados e que o estoque aberto do sistema é maior que o do painel.",
      "Avisos nos Cuidados de Leitura (Sobre os Dados) e em Prazos, e a nova página Classificador de Desfecho, treinada "
      "com esses dados."),
+    ("04/12", "Os códigos de serviço da base aberta do 156 mudaram em 2024 (lâmpada apagada: 25 → 55), e a chave "
+     "endereço + código partia o histórico de um endereço na virada de 2023 para 2024.", "A Previsão de Reincidência usa "
+     "endereço + nome do serviço. A página de Reincidência ainda usa o código (53,3%; pelo nome, 56,0%): a troca fica "
+     "para o grupo decidir, porque muda o número citado nas entregas."),
 ], ["Quando", "O que apareceu", "Correção"])
 
 # --- 3. A refinar -----------------------------------------------------------------------------------------------

@@ -1,0 +1,91 @@
+{
+ "fonte": "Dataset do grupo: chamados da SEDEC (cópia de 09/03/2024), texto mascarado, uso interno",
+ "chamados_com_texto_e_rotulo": 73324,
+ "chamados_nas_6_classes": 27105,
+ "treino": 18953,
+ "teste": 8152,
+ "anos_treino": [
+  2014,
+  2021
+ ],
+ "anos_teste": [
+  2022,
+  2024
+ ],
+ "fracao_sem_ocorrencia_por_ano": {
+  "2014": 0.27423312883435585,
+  "2015": 0.36718568440622823,
+  "2016": 0.4575347992737543,
+  "2017": 0.5174630755864466,
+  "2018": 0.5766347355268638,
+  "2019": 0.5121578435459219,
+  "2020": 0.7153212520593081,
+  "2021": 0.6647786868051185,
+  "2022": 0.6194166836630635,
+  "2023": 0.8075196408529742,
+  "2024": 0.8050713153724247
+ },
+ "distribuicao": [
+  {
+   "conjunto": "teste",
+   "classe": "alagamento",
+   "n": 428
+  },
+  {
+   "conjunto": "teste",
+   "classe": "desabamento de imóvel",
+   "n": 319
+  },
+  {
+   "conjunto": "teste",
+   "classe": "deslizamento de barreira",
+   "n": 2181
+  },
+  {
+   "conjunto": "teste",
+   "classe": "imóvel com dano ou risco",
+   "n": 3172
+  },
+  {
+   "conjunto": "teste",
+   "classe": "muro com dano",
+   "n": 613
+  },
+  {
+   "conjunto": "teste",
+   "classe": "árvore em risco ou tombada",
+   "n": 1439
+  },
+  {
+   "conjunto": "treino",
+   "classe": "alagamento",
+   "n": 351
+  },
+  {
+   "conjunto": "treino",
+   "classe": "desabamento de imóvel",
+   "n": 566
+  },
+  {
+   "conjunto": "treino",
+   "classe": "deslizamento de barreira",
+   "n": 7172
+  },
+  {
+   "conjunto": "treino",
+   "classe": "imóvel com dano ou risco",
+   "n": 6300
+  },
+  {
+   "conjunto": "treino",
+   "classe": "muro com dano",
+   "n": 1462
+  },
+  {
+   "conjunto": "treino",
+   "classe": "árvore em risco ou tombada",
+   "n": 3102
+  }
+ ],
+ "minutos": 0.4
+}

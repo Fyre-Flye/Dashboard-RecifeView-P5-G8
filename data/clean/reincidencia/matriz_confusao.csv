@@ -1,0 +1,9 @@
+analise,modelo,real,previsto,n
+reincidencia,Árvore de decisão,não volta,não volta,47415
+reincidencia,Árvore de decisão,não volta,volta,7128
+reincidencia,Árvore de decisão,volta,não volta,8550
+reincidencia,Árvore de decisão,volta,volta,10796
+reincidencia,Random forest,não volta,não volta,47404
+reincidencia,Random forest,não volta,volta,7139
+reincidencia,Random forest,volta,não volta,8189
+reincidencia,Random forest,volta,volta,11157

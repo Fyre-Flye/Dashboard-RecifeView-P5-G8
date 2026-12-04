@@ -1,0 +1,145 @@
+modelo,real,previsto,n
+Sempre 'deslizamento de barreira',alagamento,alagamento,0
+Sempre 'deslizamento de barreira',alagamento,desabamento de imóvel,0
+Sempre 'deslizamento de barreira',alagamento,deslizamento de barreira,428
+Sempre 'deslizamento de barreira',alagamento,imóvel com dano ou risco,0
+Sempre 'deslizamento de barreira',alagamento,muro com dano,0
+Sempre 'deslizamento de barreira',alagamento,árvore em risco ou tombada,0
+Sempre 'deslizamento de barreira',desabamento de imóvel,alagamento,0
+Sempre 'deslizamento de barreira',desabamento de imóvel,desabamento de imóvel,0
+Sempre 'deslizamento de barreira',desabamento de imóvel,deslizamento de barreira,319
+Sempre 'deslizamento de barreira',desabamento de imóvel,imóvel com dano ou risco,0
+Sempre 'deslizamento de barreira',desabamento de imóvel,muro com dano,0
+Sempre 'deslizamento de barreira',desabamento de imóvel,árvore em risco ou tombada,0
+Sempre 'deslizamento de barreira',deslizamento de barreira,alagamento,0
+Sempre 'deslizamento de barreira',deslizamento de barreira,desabamento de imóvel,0
+Sempre 'deslizamento de barreira',deslizamento de barreira,deslizamento de barreira,2181
+Sempre 'deslizamento de barreira',deslizamento de barreira,imóvel com dano ou risco,0
+Sempre 'deslizamento de barreira',deslizamento de barreira,muro com dano,0
+Sempre 'deslizamento de barreira',deslizamento de barreira,árvore em risco ou tombada,0
+Sempre 'deslizamento de barreira',imóvel com dano ou risco,alagamento,0
+Sempre 'deslizamento de barreira',imóvel com dano ou risco,desabamento de imóvel,0
+Sempre 'deslizamento de barreira',imóvel com dano ou risco,deslizamento de barreira,3172
+Sempre 'deslizamento de barreira',imóvel com dano ou risco,imóvel com dano ou risco,0
+Sempre 'deslizamento de barreira',imóvel com dano ou risco,muro com dano,0
+Sempre 'deslizamento de barreira',imóvel com dano ou risco,árvore em risco ou tombada,0
+Sempre 'deslizamento de barreira',muro com dano,alagamento,0
+Sempre 'deslizamento de barreira',muro com dano,desabamento de imóvel,0
+Sempre 'deslizamento de barreira',muro com dano,deslizamento de barreira,613
+Sempre 'deslizamento de barreira',muro com dano,imóvel com dano ou risco,0
+Sempre 'deslizamento de barreira',muro com dano,muro com dano,0
+Sempre 'deslizamento de barreira',muro com dano,árvore em risco ou tombada,0
+Sempre 'deslizamento de barreira',árvore em risco ou tombada,alagamento,0
+Sempre 'deslizamento de barreira',árvore em risco ou tombada,desabamento de imóvel,0
+Sempre 'deslizamento de barreira',árvore em risco ou tombada,deslizamento de barreira,1439
+Sempre 'deslizamento de barreira',árvore em risco ou tombada,imóvel com dano ou risco,0
+Sempre 'deslizamento de barreira',árvore em risco ou tombada,muro com dano,0
+Sempre 'deslizamento de barreira',árvore em risco ou tombada,árvore em risco ou tombada,0
+Palavras-chave,alagamento,alagamento,238
+Palavras-chave,alagamento,desabamento de imóvel,4
+Palavras-chave,alagamento,deslizamento de barreira,87
+Palavras-chave,alagamento,imóvel com dano ou risco,96
+Palavras-chave,alagamento,muro com dano,3
+Palavras-chave,alagamento,árvore em risco ou tombada,0
+Palavras-chave,desabamento de imóvel,alagamento,2
+Palavras-chave,desabamento de imóvel,desabamento de imóvel,63
+Palavras-chave,desabamento de imóvel,deslizamento de barreira,173
+Palavras-chave,desabamento de imóvel,imóvel com dano ou risco,61
+Palavras-chave,desabamento de imóvel,muro com dano,17
+Palavras-chave,desabamento de imóvel,árvore em risco ou tombada,3
+Palavras-chave,deslizamento de barreira,alagamento,13
+Palavras-chave,deslizamento de barreira,desabamento de imóvel,2
+Palavras-chave,deslizamento de barreira,deslizamento de barreira,2062
+Palavras-chave,deslizamento de barreira,imóvel com dano ou risco,15
+Palavras-chave,deslizamento de barreira,muro com dano,19
+Palavras-chave,deslizamento de barreira,árvore em risco ou tombada,70
+Palavras-chave,imóvel com dano ou risco,alagamento,56
+Palavras-chave,imóvel com dano ou risco,desabamento de imóvel,113
+Palavras-chave,imóvel com dano ou risco,deslizamento de barreira,1290
+Palavras-chave,imóvel com dano ou risco,imóvel com dano ou risco,1452
+Palavras-chave,imóvel com dano ou risco,muro com dano,208
+Palavras-chave,imóvel com dano ou risco,árvore em risco ou tombada,53
+Palavras-chave,muro com dano,alagamento,4
+Palavras-chave,muro com dano,desabamento de imóvel,3
+Palavras-chave,muro com dano,deslizamento de barreira,103
+Palavras-chave,muro com dano,imóvel com dano ou risco,16
+Palavras-chave,muro com dano,muro com dano,479
+Palavras-chave,muro com dano,árvore em risco ou tombada,8
+Palavras-chave,árvore em risco ou tombada,alagamento,1
+Palavras-chave,árvore em risco ou tombada,desabamento de imóvel,1
+Palavras-chave,árvore em risco ou tombada,deslizamento de barreira,240
+Palavras-chave,árvore em risco ou tombada,imóvel com dano ou risco,20
+Palavras-chave,árvore em risco ou tombada,muro com dano,7
+Palavras-chave,árvore em risco ou tombada,árvore em risco ou tombada,1170
+Regressão logística,alagamento,alagamento,253
+Regressão logística,alagamento,desabamento de imóvel,17
+Regressão logística,alagamento,deslizamento de barreira,17
+Regressão logística,alagamento,imóvel com dano ou risco,140
+Regressão logística,alagamento,muro com dano,1
+Regressão logística,alagamento,árvore em risco ou tombada,0
+Regressão logística,desabamento de imóvel,alagamento,6
+Regressão logística,desabamento de imóvel,desabamento de imóvel,139
+Regressão logística,desabamento de imóvel,deslizamento de barreira,90
+Regressão logística,desabamento de imóvel,imóvel com dano ou risco,74
+Regressão logística,desabamento de imóvel,muro com dano,8
+Regressão logística,desabamento de imóvel,árvore em risco ou tombada,2
+Regressão logística,deslizamento de barreira,alagamento,18
+Regressão logística,deslizamento de barreira,desabamento de imóvel,80
+Regressão logística,deslizamento de barreira,deslizamento de barreira,1850
+Regressão logística,deslizamento de barreira,imóvel com dano ou risco,121
+Regressão logística,deslizamento de barreira,muro com dano,44
+Regressão logística,deslizamento de barreira,árvore em risco ou tombada,68
+Regressão logística,imóvel com dano ou risco,alagamento,94
+Regressão logística,imóvel com dano ou risco,desabamento de imóvel,119
+Regressão logística,imóvel com dano ou risco,deslizamento de barreira,231
+Regressão logística,imóvel com dano ou risco,imóvel com dano ou risco,2509
+Regressão logística,imóvel com dano ou risco,muro com dano,176
+Regressão logística,imóvel com dano ou risco,árvore em risco ou tombada,43
+Regressão logística,muro com dano,alagamento,6
+Regressão logística,muro com dano,desabamento de imóvel,11
+Regressão logística,muro com dano,deslizamento de barreira,13
+Regressão logística,muro com dano,imóvel com dano ou risco,60
+Regressão logística,muro com dano,muro com dano,519
+Regressão logística,muro com dano,árvore em risco ou tombada,4
+Regressão logística,árvore em risco ou tombada,alagamento,1
+Regressão logística,árvore em risco ou tombada,desabamento de imóvel,13
+Regressão logística,árvore em risco ou tombada,deslizamento de barreira,78
+Regressão logística,árvore em risco ou tombada,imóvel com dano ou risco,32
+Regressão logística,árvore em risco ou tombada,muro com dano,21
+Regressão logística,árvore em risco ou tombada,árvore em risco ou tombada,1294
+Random forest,alagamento,alagamento,145
+Random forest,alagamento,desabamento de imóvel,3
+Random forest,alagamento,deslizamento de barreira,20
+Random forest,alagamento,imóvel com dano ou risco,252
+Random forest,alagamento,muro com dano,7
+Random forest,alagamento,árvore em risco ou tombada,1
+Random forest,desabamento de imóvel,alagamento,2
+Random forest,desabamento de imóvel,desabamento de imóvel,60
+Random forest,desabamento de imóvel,deslizamento de barreira,142
+Random forest,desabamento de imóvel,imóvel com dano ou risco,88
+Random forest,desabamento de imóvel,muro com dano,16
+Random forest,desabamento de imóvel,árvore em risco ou tombada,11
+Random forest,deslizamento de barreira,alagamento,9
+Random forest,deslizamento de barreira,desabamento de imóvel,7
+Random forest,deslizamento de barreira,deslizamento de barreira,1937
+Random forest,deslizamento de barreira,imóvel com dano ou risco,84
+Random forest,deslizamento de barreira,muro com dano,58
+Random forest,deslizamento de barreira,árvore em risco ou tombada,86
+Random forest,imóvel com dano ou risco,alagamento,23
+Random forest,imóvel com dano ou risco,desabamento de imóvel,31
+Random forest,imóvel com dano ou risco,deslizamento de barreira,326
+Random forest,imóvel com dano ou risco,imóvel com dano ou risco,2433
+Random forest,imóvel com dano ou risco,muro com dano,215
+Random forest,imóvel com dano ou risco,árvore em risco ou tombada,144
+Random forest,muro com dano,alagamento,3
+Random forest,muro com dano,desabamento de imóvel,3
+Random forest,muro com dano,deslizamento de barreira,24
+Random forest,muro com dano,imóvel com dano ou risco,42
+Random forest,muro com dano,muro com dano,532
+Random forest,muro com dano,árvore em risco ou tombada,9
+Random forest,árvore em risco ou tombada,alagamento,1
+Random forest,árvore em risco ou tombada,desabamento de imóvel,2
+Random forest,árvore em risco ou tombada,deslizamento de barreira,105
+Random forest,árvore em risco ou tombada,imóvel com dano ou risco,29
+Random forest,árvore em risco ou tombada,muro com dano,27
+Random forest,árvore em risco ou tombada,árvore em risco ou tombada,1275

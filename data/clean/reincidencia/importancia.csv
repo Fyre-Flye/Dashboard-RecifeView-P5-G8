@@ -1,0 +1,19 @@
+variavel,importancia,analise,modelo
+pedidos_antes_servico,76.42480354991538,reincidencia,Árvore de decisão
+dias_desde_anterior,7.932176517209305,reincidencia,Árvore de decisão
+servico,5.703751536175148,reincidencia,Árvore de decisão
+pedidos_antes_endereco,4.3503791901951825,reincidencia,Árvore de decisão
+bairro,2.3847617433750803,reincidencia,Árvore de decisão
+categoria,2.0354248814967377,reincidencia,Árvore de decisão
+mes,0.46650906274709225,reincidencia,Árvore de decisão
+rpa,0.41594599531600995,reincidencia,Árvore de decisão
+dia_semana,0.28624752357004873,reincidencia,Árvore de decisão
+pedidos_antes_servico,32.4513263949792,reincidencia,Random forest
+dias_desde_anterior,23.358558026688197,reincidencia,Random forest
+pedidos_antes_endereco,23.20242619255204,reincidencia,Random forest
+servico,7.594340782567562,reincidencia,Random forest
+bairro,5.604660982109215,reincidencia,Random forest
+categoria,3.826647427981629,reincidencia,Random forest
+rpa,2.5107817561951187,reincidencia,Random forest
+mes,0.8861677686723,reincidencia,Random forest
+dia_semana,0.5650906682547406,reincidencia,Random forest

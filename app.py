@@ -31,6 +31,7 @@ pagina = st.navigation({
         st.Page("views/prioridade.py", title="Prioridade (AHP)", icon=":material/low_priority:"),
         st.Page("views/chuva.py", title="Chuva e Carga (estudo)", icon=":material/rainy:"),
         st.Page("views/classificador.py", title="Classificador de Desfecho", icon=":material/model_training:"),
+        st.Page("views/reincidencia_classificador.py", title="Previsão de Reincidência", icon=":material/autorenew:"),
     ],
     "Referência": [
         st.Page("views/sobre.py", title="Sobre os Dados", icon=":material/info:"),
@@ -44,7 +45,9 @@ SEM_FILTROS = {"Painel Geral": "O Painel Geral mostra a cidade inteira num dia, 
                "Chuva e Carga (estudo)": "Estudo da cidade inteira, por semana: os filtros não se aplicam aqui.",
                "Testes e Validação": "Esta página registra testes e feedback da cidade inteira: os filtros não se aplicam aqui.",
                "Classificador de Desfecho": "O classificador usa os pedidos do sistema da Emlurb (LAI), da cidade "
-                                            "inteira, de 2021 a 2025: os filtros não se aplicam aqui."}
+                                            "inteira, de 2021 a 2025: os filtros não se aplicam aqui.",
+               "Previsão de Reincidência": "O modelo usa o 156 da cidade inteira, de 2015 a 2026: os filtros não se "
+                                           "aplicam aqui."}
 desenhar_barra_lateral(SEM_FILTROS.get(pagina.title))
 pagina.run()
 

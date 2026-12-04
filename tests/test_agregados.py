@@ -7,7 +7,7 @@ import pytest
 
 from pipeline import agregados
 
-COLUNAS_PROIBIDAS = {"texto", "id_local", "lat", "lon", "camara_autoria", "id_registro", "id", "localidade"}
+COLUNAS_PROIBIDAS = {"texto", "id_local", "lat", "lon", "camara_autoria", "id_registro", "id", "localidade", "solic", "chave"}
 CLEAN = Path(__file__).resolve().parents[1] / "data" / "clean"
 
 
@@ -109,6 +109,10 @@ def test_nenhum_arquivo_publicado_tem_coluna_sensivel():
     for arquivo in CLEAN.glob("*.parquet"):
         colunas = set(pd.read_parquet(arquivo).columns)
         assert not COLUNAS_PROIBIDAS & colunas, f"{arquivo.name} tem coluna sensível: {COLUNAS_PROIBIDAS & colunas}"
+    # as saídas dos classificadores ficam em subpastas, em CSV e Parquet
+    for arquivo in [*CLEAN.glob("*/*.csv"), *CLEAN.glob("*/*.parquet")]:
+        tabela = pd.read_csv(arquivo, nrows=5) if arquivo.suffix == ".csv" else pd.read_parquet(arquivo)
+        assert not COLUNAS_PROIBIDAS & set(tabela.columns), f"{arquivo} tem coluna sensível"
     geo = json.loads((CLEAN / "bairros.geojson").read_text(encoding="utf-8"))
     assert set(geo["features"][0]["properties"]) == {"bairro_oficial", "nome"}
 

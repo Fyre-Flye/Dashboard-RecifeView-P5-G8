@@ -54,10 +54,13 @@ def faixa_de_risco(probabilidade: float, limite_medio: float, limite_alto: float
     return "baixo"
 
 
-def _variavel_e_categoria(nome_coluna: str) -> tuple[str, str]:
-    """'baixa__tipo_APP' -> ('tipo', 'APP'); 'alta__servico_cancelado' -> ('servico', 'cancelado')."""
+def _variavel_e_categoria(nome_coluna: str, variaveis: list[str] = VARIAVEIS) -> tuple[str, str]:
+    """'baixa__tipo_APP' -> ('tipo', 'APP'); 'alta__servico_cancelado' -> ('servico', 'cancelado').
+
+    Coluna numérica ('num__dias') ou target encoding binário ('alta__servico') volta com a categoria vazia.
+    """
     sem_prefixo = nome_coluna.split("__", 1)[1]
-    variavel = max((v for v in VARIAVEIS if sem_prefixo == v or sem_prefixo.startswith(v + "_")), key=len)
+    variavel = max((v for v in variaveis if sem_prefixo == v or sem_prefixo.startswith(v + "_")), key=len)
     return variavel, sem_prefixo[len(variavel) + 1:]
 
 
@@ -89,21 +92,26 @@ def _pct(fracao: float, casas: int) -> str:
     return f"{fracao * 100:.{casas}f}%".replace(".", ",")
 
 
-def caminho_na_arvore(modelo_arvore, linha: pd.DataFrame) -> list[PassoDaArvore]:
-    """Perguntas que a árvore de decisão fez para esta linha, da raiz até a folha (auditoria da decisão)."""
+def caminho_na_arvore(modelo_arvore, linha: pd.DataFrame, variaveis: list[str] = VARIAVEIS,
+                      pergunta=None) -> list[PassoDaArvore]:
+    """Perguntas que a árvore de decisão fez para esta linha, da raiz até a folha (auditoria da decisão).
+
+    `variaveis` e `pergunta` trocam as do desfecho pelas de outro modelo (o de reincidência usa as suas).
+    """
+    pergunta = pergunta or _pergunta
     preparo = modelo_arvore.named_steps["preparo"]
     arvore = modelo_arvore.named_steps["modelo"]
-    x = np.asarray(preparo.transform(linha[VARIAVEIS]), dtype=float)
+    x = np.asarray(preparo.transform(linha[variaveis]), dtype=float)
     nomes = preparo.get_feature_names_out()
     nos = arvore.decision_path(x).indices
     estrutura = arvore.tree_
-    return [_pergunta(nomes[estrutura.feature[no]], x[0, estrutura.feature[no]], estrutura.threshold[no])
+    return [pergunta(nomes[estrutura.feature[no]], x[0, estrutura.feature[no]], estrutura.threshold[no])
             for no in nos[:-1]]   # o último nó é a folha, onde a decisão já foi tomada
 
 
-def importancia_por_variavel(modelo) -> pd.Series:
+def importancia_por_variavel(modelo, variaveis: list[str] = VARIAVEIS) -> pd.Series:
     """Soma a importância das colunas geradas pelo encoding de volta na variável original, em %."""
     nomes = modelo.named_steps["preparo"].get_feature_names_out()
     importancias = modelo.named_steps["modelo"].feature_importances_
-    variaveis = [_variavel_e_categoria(n)[0] for n in nomes]
-    return (pd.Series(importancias, index=variaveis).groupby(level=0).sum() * 100).sort_values(ascending=False)
+    origem = [_variavel_e_categoria(n, variaveis)[0] for n in nomes]
+    return (pd.Series(importancias, index=origem).groupby(level=0).sum() * 100).sort_values(ascending=False)

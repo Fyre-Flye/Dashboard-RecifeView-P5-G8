@@ -23,13 +23,14 @@ repetem, demoram ou ficam sem resposta. A narrativa segue os insights da EDA (N3
 | Prioridade (AHP) | Onde agir primeiro, com critérios explícitos | comparação par a par editável, pesos, RC, mapa e ranking, registros em aberto reais classificados (156, Câmara e Ouvidoria, por sorteio), sensibilidade; a vulnerabilidade tem dois subcritérios de mesmo peso, % em favela e renda média dos responsáveis (IBGE, Censo 2022) |
 | Chuva e Carga (estudo) | Dá para avisar a gestão antes que o trabalho chegue? | aba do estudo: chuva semanal dos pluviômetros do Cemaden (abril a agosto) × pedidos, correlação por semanas de atraso, o que veio depois de cada temporal; aba Os Dois Avisos: animação de quatro temporais com os alertas oficiais de antes (Cemaden, Apac, Inmet) e a sobrecarga do 156 depois; fontes com links no fim da página; estudo em andamento, não é resultado |
 | Classificador de Desfecho (bônus) | Com o que se sabe no cadastro, dá para prever se um pedido do 156 vai terminar no prazo, atrasado ou cancelado? | matrizes de confusão, métricas por desfecho, curvas ROC e precisão × recall, importância das variáveis, faixas de risco baixo/médio/alto, simulador com a auditoria da árvore de decisão (as perguntas que ela fez, da raiz à folha) e a análise "vai atrasar?"; árvore de decisão e random forest treinadas com os pedidos do sistema da Emlurb obtidos pela Lei de Acesso à Informação |
+| Previsão de Reincidência | Este problema vai voltar ao mesmo lugar? (a pergunta do desafio da Prefeitura) | faixas de risco baixo/médio/alto com a taxa real de cada uma, a fila aberta de hoje classificada (contagens por bairro, serviço e RPA), comparação com a regra "já teve pedido", curvas ROC e precisão × recall, taxa real pelo histórico do endereço, importância das variáveis, simulador com a auditoria da árvore; árvore de decisão e random forest treinadas só com a base aberta do 156 |
 | Testes e Validação | O que foi validado com a orientadora, o que foi corrigido no uso e o que ainda falta | validado, corrigido por uso, a refinar, fora do escopo e a prévia da tendência do bairro em relação à cidade |
 | Sobre os dados | Fontes, cobertura, dicionário do dataset, cuidados, correções e privacidade | cobertura por fonte e ano, dicionário das 45 colunas com preenchimento por fonte, glossário |
 
 Filtros globais na barra lateral: **período**, **RPA**, **bairro** e **categoria de serviço**. Cada página diz, logo
 abaixo do título, como aplica cada filtro e por quê (a Ouvidoria não tem bairro, por exemplo). No Painel Geral, na Chuva
-e Carga, no Classificador, em Testes e Validação e em Sobre os Dados os filtros ficam travados: o painel mostra a cidade
-inteira num dia, o estudo da chuva e o classificador usam a cidade inteira e o dicionário descreve o dataset todo.
+e Carga, nos dois classificadores, em Testes e Validação e em Sobre os Dados os filtros ficam travados: o painel mostra a
+cidade inteira num dia, o estudo da chuva e os classificadores usam a cidade inteira e o dicionário descreve o dataset todo.
 
 ## Como rodar
 
@@ -82,6 +83,32 @@ três perfis reais de 2025) está em [`notebooks/classificador_desfecho.ipynb`](
 chama as mesmas funções do pipeline e confere que os números batem com os do painel. Os modelos foram salvos com o
 scikit-learn 1.9.1; o `requirements.txt` fixa essa versão para o app conseguir abri-los.
 
+### Previsão de Reincidência (dados abertos)
+
+Usa o mesmo dataset da preparação (`data/raw/recifeview_demandas_recife_2012_2026.csv.xz`) e não depende da LAI:
+
+```bash
+python -m pipeline.reincidencia        # rótulo, treino, avaliação e modelo final, cerca de 2 minutos
+```
+
+O rótulo é "outro pedido do mesmo serviço no mesmo endereço entre 30 e 365 dias depois", só para pedidos com número no
+endereço. A chave usa o **nome** do serviço, porque os códigos da base aberta mudaram em 2024. Treino 2016–2022, teste
+2024 e 2023 de intervalo (o rótulo de dezembro de 2023 só se conhece em dezembro de 2024). Depois da avaliação, o modelo
+é retreinado com todos os pedidos rotulados e classifica a fila aberta. O passo a passo está em
+[`notebooks/classificador_reincidencia.ipynb`](notebooks/classificador_reincidencia.ipynb).
+
+### Triagem pelo texto (protótipo, só métricas)
+
+```bash
+python -m pipeline.triagem_texto       # menos de 1 minuto
+```
+
+O texto do chamado da SEDEC indica o tipo de ocorrência (imóvel com dano, deslizamento, árvore, muro, desabamento,
+alagamento)? É o primeiro passo do reencaminhamento: o tipo leva ao órgão por uma tabela que a Prefeitura define. Treino
+até 2021, teste de 2022 a 2024. Saem **só métricas e matrizes de confusão** (`data/clean/triagem_texto/`); o modelo e
+o vocabulário ficam fora do repositório, porque saem do texto dos cidadãos. A Câmara não serve para isso: lá o órgão
+foi inferido por palavra-chave na própria ementa, e o modelo só reaprenderia as palavras-chave.
+
 ## Privacidade
 
 O repositório é público, então só tem **contagens e indicadores agregados** por ano, bairro, RPA, categoria e
@@ -103,14 +130,18 @@ página. Um perfil é uma combinação das 8 variáveis do modelo (serviço, bai
 mês e dia da semana) que se repete em pelo menos 10 pedidos, com a contagem de cada desfecho. Nenhuma saída tem um
 pedido individual, o número da solicitação, endereço ou texto.
 
+Da Previsão de Reincidência ficam só métricas, curvas, importâncias, faixas, a taxa por histórico do endereço, a fila
+aberta **em contagens** por RPA, bairro, categoria, serviço e faixa, e os dois modelos (folhas com 50 pedidos ou mais).
+O `id_local` só é usado dentro do pipeline para montar o histórico e o rótulo; não sai em nenhuma tabela.
+
 ## Estrutura
 
 ```
 app.py                 navegação, filtros globais e rodapé
 views/                 uma página por arquivo
 src/                   configuração visual, leitura dos dados, filtros, métricas e AHP
-pipeline/              correções, agregação e treino do classificador (roda fora do app)
-notebooks/             passo a passo do classificador de desfecho
+pipeline/              correções, agregação e treino dos dois classificadores (roda fora do app)
+notebooks/             passo a passo dos classificadores de desfecho e de reincidência
 data/raw/              dataset do grupo e planilhas da LAI (não versionados)
 data/clean/            agregados lidos pelo app (versionados)
 entregas/              rascunho do layout, justificativa das métricas, julgamentos do AHP

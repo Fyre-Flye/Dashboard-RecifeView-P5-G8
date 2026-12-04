@@ -37,6 +37,9 @@ Os pedidos foram feitos em linguagem natural, em português, e cobriram quatro f
   - No bônus de modelagem preditiva: o classificador de desfecho (árvore de decisão e random forest, Aulas 25 e 26)
     com rótulos do sistema da Emlurb obtidos pela LAI, divisão temporal, faixas de risco, auditoria da árvore e o
     notebook que refaz tudo e confere os números com o painel.
+  - Depois da N9: a previsão de reincidência (rótulo tirado da própria base aberta do 156, chave pelo nome do
+    serviço, divisão temporal com um ano de intervalo, comparação com a regra "já teve pedido", faixas, fila aberta
+    classificada e notebook) e o protótipo de triagem pelo texto da SEDEC (só métricas publicadas).
 
 - **Modificado:**
   - Todos os números do painel foram conferidos contra a N3 antes de cada entrega.
@@ -55,5 +58,9 @@ Os pedidos foram feitos em linguagem natural, em português, e cobriram quatro f
   - Usar a nota do AHP como rótulo do classificador: o modelo só reaprenderia a fórmula do grupo. O rótulo veio do
     próprio sistema da Emlurb.
   - Usar a empresa executora como variável do classificador: ela é atribuída depois do cadastro e entrega o resultado.
+  - Prever o órgão da Câmara a partir da ementa: o órgão foi inferido por palavra-chave na própria ementa, então o
+    modelo só reaprenderia as palavras-chave. O protótipo de texto usa o tipo de ocorrência da SEDEC, que a Defesa
+    Civil registra depois do atendimento.
+  - Publicar o modelo de texto ou o vocabulário dele: saem do texto dos cidadãos, que é de uso interno.
 
 O grupo revisou o código, os números e os textos e responde pelo conteúdo entregue.

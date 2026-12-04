@@ -1,0 +1,1601 @@
+analise,modelo,classe,curva,x,y
+reincidencia,Árvore de decisão,não volta,roc,0.0,0.0
+reincidencia,Árvore de decisão,não volta,roc,0.01431820531375995,0.051317309278917554
+reincidencia,Árvore de decisão,não volta,roc,0.016851028636410626,0.059787690446070074
+reincidencia,Árvore de decisão,não volta,roc,0.01741962162720976,0.06378453697083035
+reincidencia,Árvore de decisão,não volta,roc,0.01757469244288225,0.06508626221513301
+reincidencia,Árvore de decisão,não volta,roc,0.018556807608808023,0.06915644537337513
+reincidencia,Árvore de decisão,não volta,roc,0.02450118887625349,0.09179913096089325
+reincidencia,Árvore de decisão,não volta,roc,0.026723870567559184,0.09880277945840896
+reincidencia,Árvore de decisão,não volta,roc,0.030600640959371445,0.1124433932860312
+reincidencia,Árvore de decisão,não volta,roc,0.03209965884420552,0.12263718534000696
+reincidencia,Árvore de decisão,não volta,roc,0.03328853509769462,0.12608400711365345
+reincidencia,Árvore de decisão,não volta,roc,0.03447741135118371,0.1310158957153072
+reincidencia,Árvore de decisão,não volta,roc,0.03794065956786933,0.13849623233045488
+reincidencia,Árvore de decisão,não volta,roc,0.03907784554946759,0.1406413288597987
+reincidencia,Árvore de decisão,não volta,roc,0.040783624521864986,0.14586656399537978
+reincidencia,Árvore de decisão,não volta,roc,0.048795616664943656,0.16073556643382286
+reincidencia,Árvore de decisão,não volta,roc,0.05329267031944588,0.16693251196303835
+reincidencia,Árvore de decisão,não volta,roc,0.05365450222268169,0.16982930898557103
+reincidencia,Árvore de decisão,não volta,roc,0.055205210379406594,0.1784646975780577
+reincidencia,Árvore de decisão,não volta,roc,0.0600124056652538,0.19832059109326586
+reincidencia,Árvore de decisão,não volta,roc,0.060839450015507085,0.20295913316099223
+reincidencia,Árvore de decisão,não volta,roc,0.06368241496950273,0.21478466530993895
+reincidencia,Árvore de decisão,não volta,roc,0.06456114959164685,0.2171864400564692
+reincidencia,Árvore de decisão,não volta,roc,0.07277990282228884,0.23086372220083237
+reincidencia,Árvore de decisão,não volta,roc,0.07340018608497881,0.23277047467136022
+reincidencia,Árvore de decisão,não volta,roc,0.08725317895172129,0.2758190785252003
+reincidencia,Árvore de decisão,não volta,roc,0.08854543574899204,0.27704746713602113
+reincidencia,Árvore de decisão,não volta,roc,0.0908714979840794,0.2870762517646627
+reincidencia,Árvore de decisão,não volta,roc,0.0924222061408043,0.2888913334433383
+reincidencia,Árvore de decisão,não volta,roc,0.09330094076294841,0.29235648937535524
+reincidencia,Árvore de decisão,não volta,roc,0.09604052517316242,0.3048053829088976
+reincidencia,Árvore de decisão,não volta,roc,0.0977463041455598,0.3094255908182535
+reincidencia,Árvore de decisão,não volta,roc,0.10064095937144629,0.3256329868177401
+reincidencia,Árvore de decisão,não volta,roc,0.10818773906750749,0.344718845681389
+reincidencia,Árvore de decisão,não volta,roc,0.1088597126020883,0.3457455585501348
+reincidencia,Árvore de decisão,não volta,roc,0.1097384472242324,0.34745063527858755
+reincidencia,Árvore de decisão,não volta,roc,0.11010027912746821,0.3484040115138515
+reincidencia,Árvore de decisão,não volta,roc,0.11656156311382197,0.3642447243459289
+reincidencia,Árvore de decisão,não volta,roc,0.146076708363486,0.45980235777276646
+reincidencia,Árvore de decisão,não volta,roc,0.14788586787966504,0.46161743945144196
+reincidencia,Árvore de decisão,não volta,roc,0.15031531065853407,0.4664759914196139
+reincidencia,Árvore de decisão,não volta,roc,0.1522795409903856,0.4727462735823112
+reincidencia,Árvore de decisão,não volta,roc,0.1692339501705779,0.4942889096676017
+reincidencia,Árvore de decisão,não volta,roc,0.19730176780729866,0.525988669490127
+reincidencia,Árvore de decisão,não volta,roc,0.2205106998862814,0.579872760940909
+reincidencia,Árvore de decisão,não volta,roc,0.23855060477618112,0.5989952881212988
+reincidencia,Árvore de decisão,não volta,roc,0.23906750749508943,0.5997836569312286
+reincidencia,Árvore de decisão,não volta,roc,0.23973948102967022,0.6025704490035385
+reincidencia,Árvore de decisão,não volta,roc,0.24377132223715497,0.609684102451277
+reincidencia,Árvore de decisão,não volta,roc,0.24738964126951307,0.6190528573785821
+reincidencia,Árvore de decisão,não volta,roc,0.24821668561976637,0.6202995801477733
+reincidencia,Árvore de decisão,não volta,roc,0.2520417657396878,0.6294299910162624
+reincidencia,Árvore de decisão,não volta,roc,0.2544712085185568,0.6323451221971655
+reincidencia,Árvore de decisão,não volta,roc,0.25550501395637343,0.6344168820930275
+reincidencia,Árvore de decisão,não volta,roc,0.2662565905096661,0.6536310800652696
+reincidencia,Árvore de decisão,não volta,roc,0.2669802543161377,0.6541444364996425
+reincidencia,Árvore de decisão,não volta,roc,0.2779385919569937,0.6645032359789523
+reincidencia,Árvore de decisão,não volta,roc,0.28109169854233435,0.6689401023046037
+reincidencia,Árvore de decisão,não volta,roc,0.28171198180502427,0.6703701666574996
+reincidencia,Árvore de decisão,não volta,roc,0.28620903545952653,0.6773188126799039
+reincidencia,Árvore de decisão,não volta,roc,0.29349736379613356,0.6918211319509378
+reincidencia,Árvore de decisão,não volta,roc,0.2988214618008891,0.6973947160955576
+reincidencia,Árvore de decisão,não volta,roc,0.31200248113305074,0.7215041343527125
+reincidencia,Árvore de decisão,não volta,roc,0.313449808745994,0.7230075353390902
+reincidencia,Árvore de decisão,não volta,roc,0.31717150832213375,0.7278844214656326
+reincidencia,Árvore de decisão,não volta,roc,0.3196526413728936,0.732082943732468
+reincidencia,Árvore de decisão,não volta,roc,0.3325235190737103,0.7509487926956713
+reincidencia,Árvore de decisão,não volta,roc,0.3328336607050553,0.7513154758630805
+reincidencia,Árvore de decisão,não volta,roc,0.33371239532719943,0.752250517939974
+reincidencia,Árvore de decisão,não volta,roc,0.3463765119404528,0.7719230698714775
+reincidencia,Árvore de decisão,não volta,roc,0.34730693683448777,0.7732614634325211
+reincidencia,Árvore de decisão,não volta,roc,0.3494779282539026,0.7753515574867536
+reincidencia,Árvore de decisão,não volta,roc,0.3534580791894965,0.7812368223236712
+reincidencia,Árvore de decisão,não volta,roc,0.3553189289775664,0.7825568817263443
+reincidencia,Árvore de decisão,não volta,roc,0.3596092215445053,0.7908622554681627
+reincidencia,Árvore de decisão,não volta,roc,0.3652434611806058,0.8003043470289496
+reincidencia,Árvore de decisão,não volta,roc,0.3691719218443089,0.8036044955356324
+reincidencia,Árvore de decisão,não volta,roc,0.37160136462317794,0.8075646737436518
+reincidencia,Árvore de decisão,não volta,roc,0.373410524139357,0.8102781291824799
+reincidencia,Árvore de decisão,não volta,roc,0.3771839139873876,0.8128449113543442
+reincidencia,Árvore de decisão,não volta,roc,0.38157758709810813,0.8176851291641457
+reincidencia,Árvore de decisão,não volta,roc,0.38612633102450117,0.8235703940010634
+reincidencia,Árvore de decisão,não volta,roc,0.388917605706606,0.8258988321141117
+reincidencia,Árvore de decisão,não volta,roc,0.3924842344670733,0.8295289954714629
+reincidencia,Árvore de decisão,não volta,roc,0.39589579241186806,0.8314540821003612
+reincidencia,Árvore de decisão,não volta,roc,0.3989972087253179,0.8351209137744532
+reincidencia,Árvore de decisão,não volta,roc,0.4045280678176367,0.8381093815888382
+reincidencia,Árvore de decisão,não volta,roc,0.4084565284813398,0.8401078048512183
+reincidencia,Árvore de decisão,não volta,roc,0.41078259071642714,0.8414828667290029
+reincidencia,Árvore de decisão,não volta,roc,0.42499741548640546,0.8523366884843151
+reincidencia,Árvore de decisão,não volta,roc,0.4281505220717461,0.8551968171901069
+reincidencia,Árvore de decisão,não volta,roc,0.4305282745787243,0.8589736538144217
+reincidencia,Árvore de decisão,não volta,roc,0.43249250491057584,0.8609537429184313
+reincidencia,Árvore de decisão,não volta,roc,0.4350770185051173,0.864327228058596
+reincidencia,Árvore de decisão,não volta,roc,0.442468727385506,0.8700474854701795
+reincidencia,Árvore de decisão,não volta,roc,0.443089010648196,0.8706341785380343
+reincidencia,Árvore de decisão,não volta,roc,0.4444329577173576,0.8724492602167098
+reincidencia,Árvore de decisão,não volta,roc,0.4523932595885454,0.8768677923839906
+reincidencia,Árvore de decisão,não volta,roc,0.45446087046417866,0.8786278715875547
+reincidencia,Árvore de decisão,não volta,roc,0.4567352424273752,0.8801862750490439
+reincidencia,Árvore de decisão,não volta,roc,0.45952651710948,0.8833580844471335
+reincidencia,Árvore de decisão,não volta,roc,0.4607670836348599,0.8852648369176613
+reincidencia,Árvore de decisão,não volta,roc,0.4642820221234364,0.8874282676053755
+reincidencia,Árvore de decisão,não volta,roc,0.46986457148764604,0.8907284161120583
+reincidencia,Árvore de decisão,não volta,roc,0.47286260725731416,0.8936068789762206
+reincidencia,Árvore de decisão,não volta,roc,0.4734312002481133,0.8940652329354821
+reincidencia,Árvore de decisão,não volta,roc,0.4749819084048382,0.895256953229562
+reincidencia,Árvore de decisão,não volta,roc,0.4829422102760261,0.8981354160937243
+reincidencia,Árvore de decisão,não volta,roc,0.4861986974051484,0.9025722824193756
+reincidencia,Árvore de decisão,não volta,roc,0.48774940556187324,0.9037640027134555
+reincidencia,Árvore de decisão,não volta,roc,0.49183293704124886,0.9072841611205837
+reincidencia,Árvore de decisão,não volta,roc,0.49374547710120953,0.908769227948591
+reincidencia,Árvore de decisão,não volta,roc,0.49441745063579035,0.9095575967585208
+reincidencia,Árvore de decisão,não volta,roc,0.49664013232709603,0.9107126487358598
+reincidencia,Árvore de decisão,não volta,roc,0.5034115579447948,0.9154795299121794
+reincidencia,Árvore de decisão,não volta,roc,0.5068231158895896,0.9168912601067049
+reincidencia,Árvore de decisão,não volta,roc,0.5169544091801923,0.9230148690024385
+reincidencia,Árvore de decisão,não volta,roc,0.5176780729866639,0.9233998863282181
+reincidencia,Árvore de decisão,não volta,roc,0.5189703297839346,0.9241149185046661
+reincidencia,Árvore de decisão,não volta,roc,0.5210896309314587,0.9249032873145958
+reincidencia,Árvore de decisão,não volta,roc,0.5279127468210483,0.9272867279027556
+reincidencia,Árvore de decisão,não volta,roc,0.531634446397188,0.9289001338393561
+reincidencia,Árvore de decisão,não volta,roc,0.532875012922568,0.9301468566085473
+reincidencia,Árvore de decisão,não volta,roc,0.5382508011992143,0.9328236437306345
+reincidencia,Árvore de decisão,não volta,roc,0.5419725007753541,0.9345287204590873
+reincidencia,Árvore de decisão,não volta,roc,0.5426444743099349,0.9347670645179033
+reincidencia,Árvore de decisão,não volta,roc,0.5464695544298563,0.9368204902553948
+reincidencia,Árvore de decisão,não volta,roc,0.5479685723146904,0.9382688887666611
+reincidencia,Árvore de decisão,não volta,roc,0.5494675901995244,0.9392772674770364
+reincidencia,Árvore de decisão,não volta,roc,0.550501395637341,0.9399739654951139
+reincidencia,Árvore de decisão,não volta,roc,0.5583583169647472,0.9445208367709881
+reincidencia,Árvore de decisão,não volta,roc,0.5600124056652538,0.9458592303320316
+reincidencia,Árvore de decisão,não volta,roc,0.5620283262689961,0.9467942724089251
+reincidencia,Árvore de decisão,não volta,roc,0.5632688927943761,0.9474909704270026
+reincidencia,Árvore de decisão,não volta,roc,0.5657500258451359,0.9481876684450801
+reincidencia,Árvore de decisão,não volta,roc,0.5680243978083325,0.9491593788387144
+reincidencia,Árvore de decisão,não volta,roc,0.5690065129742582,0.9496177327979759
+reincidencia,Árvore de decisão,não volta,roc,0.573348495813088,0.9520195075445061
+reincidencia,Árvore de decisão,não volta,roc,0.5785692132740619,0.9542562748657023
+reincidencia,Árvore de decisão,não volta,roc,0.5815672490437299,0.9555946684267459
+reincidencia,Árvore de decisão,não volta,roc,0.5819807712188566,0.9559796857525256
+reincidencia,Árvore de decisão,não volta,roc,0.5826527447534374,0.9563830372366756
+reincidencia,Árvore de decisão,não volta,roc,0.5842034529101623,0.9570614010963827
+reincidencia,Árvore de decisão,não volta,roc,0.5993487025741755,0.9622866362319638
+reincidencia,Árvore de decisão,não volta,roc,0.6016230745373721,0.9631483416753754
+reincidencia,Árvore de decisão,não volta,roc,0.6032771632378786,0.9637900372183414
+reincidencia,Árvore de decisão,não volta,roc,0.6047761811227127,0.9648167500870872
+reincidencia,Árvore de decisão,não volta,roc,0.6066887211826735,0.9654401114716828
+reincidencia,Árvore de decisão,não volta,roc,0.6186291739894552,0.9694736263131841
+reincidencia,Árvore de decisão,não volta,roc,0.6236431303628657,0.9710503639330437
+reincidencia,Árvore de decisão,não volta,roc,0.6254522898790448,0.9717103936343802
+reincidencia,Árvore de decisão,não volta,roc,0.6285020159206037,0.9730671213537943
+reincidencia,Árvore de decisão,não volta,roc,0.6297942727178745,0.9737638193718717
+reincidencia,Árvore de decisão,não volta,roc,0.6320169544091802,0.9746071906569129
+reincidencia,Árvore de decisão,não volta,roc,0.6355835831696475,0.9757805767926223
+reincidencia,Árvore de decisão,não volta,roc,0.6388917605706605,0.9768622921364795
+reincidencia,Árvore de decisão,não volta,roc,0.6397188049209139,0.9771189703536659
+reincidencia,Árvore de decisão,não volta,roc,0.6414762741652021,0.9776506609464093
+reincidencia,Árvore de decisão,não volta,roc,0.6431303628657087,0.9782556881726344
+reincidencia,Árvore de decisão,não volta,roc,0.6520727799028223,0.9805474579689419
+reincidencia,Árvore de decisão,não volta,roc,0.659774630414556,0.9826375520231744
+reincidencia,Árvore de decisão,não volta,roc,0.6602915331334643,0.9830592376656949
+reincidencia,Árvore de decisão,não volta,roc,0.6627209759123333,0.983737601525402
+reincidencia,Árvore de decisão,não volta,roc,0.6646852062441848,0.9842876262765158
+reincidencia,Árvore de decisão,não volta,roc,0.6675798614700713,0.9848009827108887
+reincidencia,Árvore de decisão,não volta,roc,0.6708363485991936,0.9854243440954843
+reincidencia,Árvore de decisão,não volta,roc,0.6711981805024294,0.9855893515208184
+reincidencia,Árvore de decisão,não volta,roc,0.6724904372997002,0.9859927030049686
+reincidencia,Árvore de decisão,não volta,roc,0.6741445260002068,0.9864143886474891
+reincidencia,Árvore de decisão,não volta,roc,0.6770391812260933,0.9871477549823076
+reincidencia,Árvore de decisão,não volta,roc,0.6821565181432855,0.9883578094347579
+reincidencia,Árvore de decisão,não volta,roc,0.6886694924015301,0.9892561831949105
+reincidencia,Árvore de decisão,não volta,roc,0.6920293600744339,0.9897145371541719
+reincidencia,Árvore de decisão,não volta,roc,0.6960612012819187,0.9906129109143245
+reincidencia,Árvore de decisão,não volta,roc,0.6973534580791895,0.9908512549731404
+reincidencia,Árvore de decisão,não volta,roc,0.6979737413418795,0.991034596556845
+reincidencia,Árvore de decisão,não volta,roc,0.699007546779696,0.9912362722989201
+reincidencia,Árvore de decisão,não volta,roc,0.7016437506461284,0.9916029554663294
+reincidencia,Árvore de decisão,não volta,roc,0.7024191047244909,0.9917312945749225
+reincidencia,Árvore de decisão,não volta,roc,0.7030393879871808,0.9918046312084043
+reincidencia,Árvore de decisão,não volta,roc,0.7074847513697922,0.9925379975432228
+reincidencia,Árvore de decisão,não volta,roc,0.7099141941486612,0.9929596831857433
+reincidencia,Árvore de decisão,não volta,roc,0.7159619559598883,0.9936930495205618
+reincidencia,Árvore de decisão,não volta,roc,0.7190633722733382,0.9941330693214528
+reincidencia,Árvore de decisão,não volta,roc,0.721854646955443,0.9944080816970097
+reincidencia,Árvore de decisão,não volta,roc,0.724284089734312,0.9948847698146417
+reincidencia,Árvore de decisão,não volta,roc,0.7296598780109583,0.9952881212987917
+reincidencia,Árvore de decisão,não volta,roc,0.7534374030807403,0.9968831930770218
+reincidencia,Árvore de decisão,não volta,roc,0.7562286777628451,0.9971582054525787
+reincidencia,Árvore de decisão,não volta,roc,0.7605189703297839,0.9975065544616174
+reincidencia,Árvore de decisão,não volta,roc,0.7630001033805438,0.9976348935702106
+reincidencia,Árvore de decisão,não volta,roc,0.76899617491988,0.9980199108959903
+reincidencia,Árvore de decisão,não volta,roc,0.7730280161273648,0.9982582549548062
+reincidencia,Árvore de decisão,não volta,roc,0.7753540783624522,0.99840492822177
+reincidencia,Árvore de decisão,não volta,roc,0.7789207071229195,0.9984965990136223
+reincidencia,Árvore de decisão,não volta,roc,0.7900341155794479,0.998881616339402
+reincidencia,Árvore de decisão,não volta,roc,0.7987180812571074,0.9992299653484407
+reincidencia,Árvore de decisão,não volta,roc,0.8017161170267756,0.9993766386154044
+reincidencia,Árvore de decisão,não volta,roc,0.8183603845756229,0.999559980199109
+reincidencia,Árvore de decisão,não volta,roc,1.0,1.0
+reincidencia,Árvore de decisão,não volta,pr,0.0,1.0
+reincidencia,Árvore de decisão,não volta,pr,0.051317309278917554,0.9099479843953185
+reincidencia,Árvore de decisão,não volta,pr,0.059787690446070074,0.9091162531363256
+reincidencia,Árvore de decisão,não volta,pr,0.06378453697083035,0.9116876310272537
+reincidencia,Árvore de decisão,não volta,pr,0.06508626221513301,0.9125964010282777
+reincidencia,Árvore de decisão,não volta,pr,0.06915644537337513,0.9130961026385863
+reincidencia,Árvore de decisão,não volta,pr,0.09179913096089325,0.9135194307608101
+reincidencia,Árvore de decisão,não volta,pr,0.09880277945840896,0.9124619031493396
+reincidencia,Árvore de decisão,não volta,pr,0.1124433932860312,0.9119702602230483
+reincidencia,Árvore de decisão,não volta,pr,0.12263718534000696,0.9150478796169631
+reincidencia,Árvore de decisão,não volta,pr,0.12608400711365345,0.9143730886850153
+reincidencia,Árvore de decisão,não volta,pr,0.1310158957153072,0.9146294637143223
+reincidencia,Árvore de decisão,não volta,pr,0.13849623233045488,0.9114382239382239
+reincidencia,Árvore de decisão,não volta,pr,0.1406413288597987,0.9102883588465646
+reincidencia,Árvore de decisão,não volta,pr,0.14586656399537978,0.9097770154373928
+reincidencia,Árvore de decisão,não volta,pr,0.16073556643382286,0.9027906497786016
+reincidencia,Árvore de decisão,não volta,pr,0.16693251196303835,0.8982833464877664
+reincidencia,Árvore de decisão,não volta,pr,0.16982930898557103,0.8992330841665858
+reincidencia,Árvore de decisão,não volta,pr,0.1784646975780577,0.9011294204776893
+reincidencia,Árvore de decisão,não volta,pr,0.19832059109326586,0.9030722992152279
+reincidencia,Árvore de decisão,não volta,pr,0.20295913316099223,0.9038948313872786
+reincidencia,Árvore de decisão,não volta,pr,0.21478466530993895,0.9048428207306712
+reincidencia,Árvore de decisão,não volta,pr,0.2171864400564692,0.9046200840015273
+reincidencia,Árvore de decisão,não volta,pr,0.23086372220083237,0.8994285714285715
+reincidencia,Árvore de decisão,não volta,pr,0.23277047467136022,0.8994049305752337
+reincidencia,Árvore de decisão,não volta,pr,0.2758190785252003,0.8991154673679178
+reincidencia,Árvore de decisão,não volta,pr,0.27704746713602113,0.8981811697574893
+reincidencia,Árvore de decisão,não volta,pr,0.2870762517646627,0.8990583371612311
+reincidencia,Árvore de decisão,não volta,pr,0.2888913334433383,0.8980906241094329
+reincidencia,Árvore de decisão,não volta,pr,0.29235648937535524,0.8983155878542054
+reincidencia,Árvore de decisão,não volta,pr,0.3048053829088976,0.8994751934209815
+reincidencia,Árvore de decisão,não volta,pr,0.3094255908182535,0.8992433930093776
+reincidencia,Árvore de decisão,não volta,pr,0.3256329868177401,0.9012076314187132
+reincidencia,Árvore de decisão,não volta,pr,0.344718845681389,0.8998324958123953
+reincidencia,Árvore de decisão,não volta,pr,0.3458555635003575,0.8995708154506438
+reincidencia,Árvore de decisão,não volta,pr,0.3475973085455512,0.8992979793188502
+reincidencia,Árvore de decisão,não volta,pr,0.3484773481473333,0.8992288404220088
+reincidencia,Árvore de decisão,não volta,pr,0.3644280659296335,0.8980707540776216
+reincidencia,Árvore de decisão,não volta,pr,0.4598390260895074,0.8985740899971338
+reincidencia,Árvore de decisão,não volta,pr,0.4617457785600352,0.8979890180417885
+reincidencia,Árvore de decisão,não volta,pr,0.46955613002585117,0.8974664470687178
+reincidencia,Árvore de decisão,não volta,pr,0.4732046275415727,0.8974269819193325
+reincidencia,Árvore de decisão,não volta,pr,0.4996241497534056,0.8915169954526123
+reincidencia,Árvore de decisão,não volta,pr,0.5260070036484975,0.88255198720315
+reincidencia,Árvore de decisão,não volta,pr,0.5802577782666887,0.8811704763760894
+reincidencia,Árvore de decisão,não volta,pr,0.5990136222796693,0.876230321559793
+reincidencia,Árvore de decisão,não volta,pr,0.59983865940634,0.8761448235231107
+reincidencia,Árvore de decisão,não volta,pr,0.6041838549401389,0.8762963356911131
+reincidencia,Árvore de decisão,não volta,pr,0.6110041618539501,0.8755484328613089
+reincidencia,Árvore de decisão,não volta,pr,0.6194012063876208,0.8758912136060771
+reincidencia,Árvore de decisão,não volta,pr,0.6211979539079259,0.8755943766797601
+reincidencia,Árvore de decisão,não volta,pr,0.6299250132922648,0.8755192008765894
+reincidencia,Árvore de decisão,não volta,pr,0.6331151568487249,0.875158396269451
+reincidencia,Árvore de decisão,não volta,pr,0.6346185578351026,0.8748420360915938
+reincidencia,Árvore de decisão,não volta,pr,0.6538144216489742,0.8737228959941198
+reincidencia,Árvore de decisão,não volta,pr,0.6541994389747539,0.8735525252772541
+reincidencia,Árvore de decisão,não volta,pr,0.6688300973543809,0.8704574196473311
+reincidencia,Árvore de decisão,não volta,pr,0.6692884513136425,0.8703271028037384
+reincidencia,Árvore de decisão,não volta,pr,0.6709385255669839,0.8702734839476813
+reincidencia,Árvore de decisão,não volta,pr,0.6781071814898337,0.8695631729910189
+reincidencia,Árvore de decisão,não volta,pr,0.6918578002676787,0.8692126963652278
+reincidencia,Árvore de decisão,não volta,pr,0.6977063967878554,0.8679834865314874
+reincidencia,Árvore de decisão,não volta,pr,0.7216324734613058,0.8670176443377315
+reincidencia,Árvore de decisão,não volta,pr,0.723154208606054,0.866745775375217
+reincidencia,Árvore de decisão,não volta,pr,0.7283427754248941,0.8659429767198535
+reincidencia,Árvore de decisão,não volta,pr,0.7326513026419522,0.8658375403549065
+reincidencia,Árvore de decisão,não volta,pr,0.7509671268540418,0.8642444191247838
+reincidencia,Árvore de decisão,não volta,pr,0.7514254808133033,0.8641884198540885
+reincidencia,Árvore de decisão,não volta,pr,0.7530205525915333,0.8639824982119567
+reincidencia,Árvore de decisão,não volta,pr,0.7723264213556277,0.8627045403346372
+reincidencia,Árvore de decisão,não volta,pr,0.7735548099664485,0.8624340787375823
+reincidencia,Árvore de decisão,não volta,pr,0.7758282456043856,0.8621490566806569
+reincidencia,Árvore de decisão,não volta,pr,0.781823515391526,0.8614747474747475
+reincidencia,Árvore de decisão,não volta,pr,0.7865720624094751,0.8615897497690485
+reincidencia,Árvore de decisão,não volta,pr,0.7914489485360174,0.8611898016997167
+reincidencia,Árvore de decisão,não volta,pr,0.8009093742551748,0.8604124401725395
+reincidencia,Árvore de decisão,não volta,pr,0.803824505436078,0.8598858532567125
+reincidencia,Árvore de decisão,não volta,pr,0.8087013915626203,0.8596737414488687
+reincidencia,Árvore de decisão,não volta,pr,0.8106631465082595,0.8594977062436825
+reincidencia,Árvore de decisão,não volta,pr,0.8130832554131603,0.85864198726016
+reincidencia,Árvore de decisão,não volta,pr,0.8183818271822232,0.857925387764516
+reincidencia,Árvore de decisão,não volta,pr,0.8239370771684725,0.8573063716138878
+reincidencia,Árvore de decisão,não volta,pr,0.8259905029059641,0.856876581014512
+reincidencia,Árvore de decisão,não volta,pr,0.8297123370551674,0.8562427865967873
+reincidencia,Árvore de decisão,não volta,pr,0.8330674880369616,0.8553518316328451
+reincidencia,Árvore de decisão,não volta,pr,0.8356526043671966,0.8551086263179618
+reincidencia,Árvore de decisão,não volta,pr,0.838421062281136,0.8538247540095969
+reincidencia,Árvore de decisão,não volta,pr,0.8401811414847001,0.8529258487194759
+reincidencia,Árvore de decisão,não volta,pr,0.841812881579671,0.8523929751605837
+reincidencia,Árvore de decisão,não volta,pr,0.8525383642263902,0.8496875342615942
+reincidencia,Árvore de decisão,não volta,pr,0.858588636488642,0.8490925244320345
+reincidencia,Árvore de decisão,não volta,pr,0.8589919879727921,0.8490603649806999
+reincidencia,Árvore de decisão,não volta,pr,0.8618887849953248,0.8487551230433135
+reincidencia,Árvore de decisão,não volta,pr,0.869314119135361,0.8472259447869204
+reincidencia,Árvore de decisão,não volta,pr,0.8702858295289955,0.847204126434525
+reincidencia,Árvore de decisão,não volta,pr,0.870744183488257,0.8470607119925805
+reincidencia,Árvore de decisão,não volta,pr,0.8727426067506371,0.8468599893257428
+reincidencia,Árvore de decisão,não volta,pr,0.8776194928771794,0.8452912818520546
+reincidencia,Árvore de decisão,não volta,pr,0.8787195423794071,0.8449631536264589
+reincidencia,Árvore de decisão,não volta,pr,0.8806812973250463,0.8444823403245372
+reincidencia,Árvore de decisão,não volta,pr,0.8841464532570632,0.8441838074398249
+reincidencia,Árvore de decisão,não volta,pr,0.885851529985516,0.8438766242839179
+reincidencia,Árvore de decisão,não volta,pr,0.8904717378948719,0.8424804856895056
+reincidencia,Árvore de decisão,não volta,pr,0.8927818418495499,0.8421535055861091
+reincidencia,Árvore de decisão,não volta,pr,0.893698549768073,0.8419261792493566
+reincidencia,Árvore de decisão,não volta,pr,0.8945052527363732,0.8418137584761116
+reincidencia,Árvore de decisão,não volta,pr,0.8976037255009809,0.8398895198229572
+reincidencia,Árvore de decisão,não volta,pr,0.9014905670755184,0.8395226143523025
+reincidencia,Árvore de decisão,não volta,pr,0.9029756339035256,0.8395295320889798
+reincidencia,Árvore de decisão,não volta,pr,0.9063491190436903,0.8388481639856106
+reincidencia,Árvore de decisão,não volta,pr,0.9077425150798453,0.838671974252562
+reincidencia,Árvore de decisão,não volta,pr,0.9089342353739251,0.8383387445887446
+reincidencia,Árvore de decisão,não volta,pr,0.9101076215096346,0.8381454091108634
+reincidencia,Árvore de decisão,não volta,pr,0.9111893368534918,0.8378401159850298
+reincidencia,Árvore de decisão,não volta,pr,0.9155528665456613,0.8367599993297474
+reincidencia,Árvore de decisão,não volta,pr,0.9172762774324844,0.8359258826084777
+reincidencia,Árvore de decisão,não volta,pr,0.9232715472196249,0.8341698553893555
+reincidencia,Árvore de decisão,não volta,pr,0.9237299011788864,0.8340175467637808
+reincidencia,Árvore de decisão,não volta,pr,0.9241699209797775,0.8338626964433417
+reincidencia,Árvore de decisão,não volta,pr,0.9250866288983004,0.8333388386073859
+reincidencia,Árvore de decisão,não volta,pr,0.9284051115633537,0.8313577409292399
+reincidencia,Árvore de decisão,não volta,pr,0.9294684927488404,0.8312182324971307
+reincidencia,Árvore de decisão,não volta,pr,0.932365289771373,0.8304320846533199
+reincidencia,Árvore de decisão,não volta,pr,0.9331536585813028,0.8299416234549783
+reincidencia,Árvore de decisão,não volta,pr,0.9345653887758283,0.8293714713395487
+reincidencia,Árvore de decisão,não volta,pr,0.9348220669930147,0.8291945162706738
+reincidencia,Árvore de decisão,não volta,pr,0.9375905249069542,0.8284302608132189
+reincidencia,Árvore de decisão,não volta,pr,0.9382872229250316,0.8283882872820861
+reincidencia,Árvore de decisão,não volta,pr,0.9393872724272593,0.8281664188271805
+reincidencia,Árvore de decisão,não volta,pr,0.9403223145041527,0.8280003874592361
+reincidencia,Árvore de decisão,não volta,pr,0.9452175347890656,0.8264668162872716
+reincidencia,Árvore de decisão,não volta,pr,0.9461892451826999,0.8263494147598994
+reincidencia,Árvore de decisão,não volta,pr,0.946830940725666,0.8260765244097511
+reincidencia,Árvore de decisão,não volta,pr,0.947710980327448,0.8256820650437672
+reincidencia,Árvore de decisão,não volta,pr,0.9481876684450801,0.8253195665703844
+reincidencia,Árvore de decisão,não volta,pr,0.9491593788387144,0.8248884639898024
+reincidencia,Árvore de decisão,não volta,pr,0.9500027501237556,0.8244129065105327
+reincidencia,Árvore de decisão,não volta,pr,0.9523128540784336,0.8237570375069384
+reincidencia,Árvore de decisão,não volta,pr,0.9544579506077774,0.8230151452872546
+reincidencia,Árvore de decisão,não volta,pr,0.9556313367434868,0.8224666266923344
+reincidencia,Árvore de decisão,não volta,pr,0.955998019910896,0.8224188511403425
+reincidencia,Árvore de decisão,não volta,pr,0.9564013713950461,0.8222859755040275
+reincidencia,Árvore de decisão,não volta,pr,0.961058247621143,0.8194437930872767
+reincidencia,Árvore de decisão,não volta,pr,0.9622866362319638,0.8190571308188075
+reincidencia,Árvore de decisão,não volta,pr,0.9631483416753754,0.8186280620831515
+reincidencia,Árvore de decisão,não volta,pr,0.9637900372183414,0.8183190896495898
+reincidencia,Árvore de decisão,não volta,pr,0.9648167500870872,0.8181083265966047
+reincidencia,Árvore de decisão,não volta,pr,0.9654401114716828,0.8177342961410048
+reincidencia,Árvore de decisão,não volta,pr,0.9694736263131841,0.8154396570335872
+reincidencia,Árvore de decisão,não volta,pr,0.9710503639330437,0.8144673914714974
+reincidencia,Árvore de decisão,não volta,pr,0.9717103936343802,0.8141321044546851
+reincidencia,Árvore de decisão,não volta,pr,0.9730671213537943,0.8136066101513038
+reincidencia,Árvore de decisão,não volta,pr,0.9737638193718717,0.813403577554521
+reincidencia,Árvore de decisão,não volta,pr,0.9746071906569129,0.8129999235298616
+reincidencia,Árvore de decisão,não volta,pr,0.9757805767926223,0.8123263835892427
+reincidencia,Árvore de decisão,não volta,pr,0.9768622921364795,0.8117030514465045
+reincidencia,Árvore de decisão,não volta,pr,0.9771189703536659,0.8115454310121667
+reincidencia,Árvore de decisão,não volta,pr,0.9776506609464093,0.8112088112696626
+reincidencia,Árvore de decisão,não volta,pr,0.9782556881726344,0.810908980379641
+reincidencia,Árvore de decisão,não volta,pr,0.9805474579689419,0.8091441366476542
+reincidencia,Árvore de decisão,não volta,pr,0.9826375520231744,0.8076552139843279
+reincidencia,Árvore de decisão,não volta,pr,0.9830592376656949,0.8076001988161402
+reincidencia,Árvore de decisão,não volta,pr,0.983737601525402,0.8071363027814131
+reincidencia,Árvore de decisão,não volta,pr,0.9842876262765158,0.8067623412728229
+reincidencia,Árvore de decisão,não volta,pr,0.9848009827108887,0.8061654834981765
+reincidencia,Árvore de decisão,não volta,pr,0.9854243440954843,0.8055031022390072
+reincidencia,Árvore de decisão,não volta,pr,0.9856076856791889,0.8054356945942707
+reincidencia,Árvore de decisão,não volta,pr,0.9859927030049686,0.8052074443396368
+reincidencia,Árvore de decisão,não volta,pr,0.9864143886474891,0.804888995272575
+reincidencia,Árvore de decisão,não volta,pr,0.9871477549823076,0.8043322378249178
+reincidencia,Árvore de decisão,não volta,pr,0.9883578094347579,0.8033380523060875
+reincidencia,Árvore de decisão,não volta,pr,0.9892561831949105,0.8019768133174792
+reincidencia,Árvore de decisão,não volta,pr,0.9897145371541719,0.8012765325812676
+reincidencia,Árvore de decisão,não volta,pr,0.9906129109143245,0.8004948368075618
+reincidencia,Árvore de decisão,não volta,pr,0.9908512549731404,0.8002369141926409
+reincidencia,Árvore de decisão,não volta,pr,0.991034596556845,0.8001243394466895
+reincidencia,Árvore de decisão,não volta,pr,0.9912362722989201,0.7999201041605019
+reincidencia,Árvore de decisão,não volta,pr,0.9916029554663294,0.7993762840124743
+reincidencia,Árvore de decisão,não volta,pr,0.9917312945749225,0.7992198696827766
+reincidencia,Árvore de decisão,não volta,pr,0.9918046312084043,0.7990900630751732
+reincidencia,Árvore de decisão,não volta,pr,0.9925379975432228,0.7981953024785102
+reincidencia,Árvore de decisão,não volta,pr,0.9929596831857433,0.7977111042375503
+reincidencia,Árvore de decisão,não volta,pr,0.9936930495205618,0.7964584864070536
+reincidencia,Árvore de decisão,não volta,pr,0.9941330693214528,0.7958288079373
+reincidencia,Árvore de decisão,não volta,pr,0.9944080816970097,0.7952436109848541
+reincidencia,Árvore de decisão,não volta,pr,0.9948847698146417,0.7947741519714101
+reincidencia,Árvore de decisão,não volta,pr,0.9952881212987917,0.7936317651530657
+reincidencia,Árvore de decisão,não volta,pr,0.9968831930770218,0.7885973690698922
+reincidencia,Árvore de decisão,não volta,pr,0.9971582054525787,0.7880263119765858
+reincidencia,Árvore de decisão,não volta,pr,0.9975065544616174,0.7871383101851852
+reincidencia,Árvore de decisão,não volta,pr,0.9976348935702106,0.7866136610046982
+reincidencia,Árvore de decisão,não volta,pr,0.9980199108959903,0.7853618421052632
+reincidencia,Árvore de decisão,não volta,pr,0.9982582549548062,0.7845194011786234
+reincidencia,Árvore de decisão,não volta,pr,0.99840492822177,0.7840359364201797
+reincidencia,Árvore de decisão,não volta,pr,0.9984965990136223,0.7832734071623759
+reincidencia,Árvore de decisão,não volta,pr,0.998881616339402,0.7809248057793194
+reincidencia,Árvore de decisão,não volta,pr,0.9992299653484407,0.7791088302145727
+reincidencia,Árvore de decisão,não volta,pr,0.9993766386154044,0.7784886959253917
+reincidencia,Árvore de decisão,não volta,pr,0.999559980199109,0.7749570013219428
+reincidencia,Árvore de decisão,não volta,pr,1.0,0.738174829812286
+reincidencia,Árvore de decisão,volta,roc,0.0,0.0
+reincidencia,Árvore de decisão,volta,roc,0.0004400198008910401,0.18163961542437712
+reincidencia,Árvore de decisão,volta,roc,0.0006233613845956402,0.19828388297322444
+reincidencia,Árvore de decisão,volta,roc,0.0007700346515593201,0.20128191874289258
+reincidencia,Árvore de decisão,volta,roc,0.0011183836605980603,0.20996588442055206
+reincidencia,Árvore de decisão,volta,roc,0.0015034009863777204,0.22107929287708053
+reincidencia,Árvore de decisão,volta,roc,0.0015950717782300203,0.22464592163754782
+reincidencia,Árvore de decisão,volta,roc,0.0017417450451937004,0.22697198387263517
+reincidencia,Árvore de decisão,volta,roc,0.0019800891040096806,0.23100382508011993
+reincidencia,Árvore de decisão,volta,roc,0.0023651064297893405,0.23699989661945622
+reincidencia,Árvore de decisão,volta,roc,0.0024934455383825607,0.23948102967021606
+reincidencia,Árvore de decisão,volta,roc,0.0028417945474213005,0.24377132223715497
+reincidencia,Árvore de decisão,volta,roc,0.0031168069229782006,0.2465625969192598
+reincidencia,Árvore de decisão,volta,roc,0.004711878701208221,0.27034012198904167
+reincidencia,Árvore de decisão,volta,roc,0.005115230185358341,0.275715910265688
+reincidencia,Árvore de decisão,volta,roc,0.005591918302990302,0.278145353044557
+reincidencia,Árvore de decisão,volta,roc,0.005866930678547201,0.28093662772666184
+reincidencia,Árvore de decisão,volta,roc,0.006306950479438241,0.2840380440401116
+reincidencia,Árvore de decisão,volta,roc,0.007040316814256642,0.29008580585133875
+reincidencia,Árvore de decisão,volta,roc,0.007590341565370442,0.2940659567869327
+reincidencia,Árvore de decisão,volta,roc,0.008195368791595622,0.29721906337227333
+reincidencia,Árvore de decisão,volta,roc,0.008305373741818382,0.2979944174506358
+reincidencia,Árvore de decisão,volta,roc,0.008543717800634362,0.2992349839760157
+reincidencia,Árvore de decisão,volta,roc,0.008818730176191262,0.3017161170267756
+reincidencia,Árvore de decisão,volta,roc,0.009020405918266323,0.3020779489300114
+reincidencia,Árvore de decisão,volta,roc,0.009295418293823222,0.30378372790240876
+reincidencia,Árvore de decisão,volta,roc,0.009405423244045983,0.3040938695337537
+reincidencia,Árvore de decisão,volta,roc,0.010597143538125882,0.30874599400392844
+reincidencia,Árvore de decisão,volta,roc,0.010817153438571403,0.31267445466763155
+reincidencia,Árvore de decisão,volta,roc,0.011972205415910382,0.3201695440918019
+reincidencia,Árvore de decisão,volta,roc,0.013145591551619823,0.3234260312209242
+reincidencia,Árvore de decisão,volta,roc,0.013732284619474544,0.32637237671870156
+reincidencia,Árvore de decisão,volta,roc,0.014392314320811103,0.3284916778662256
+reincidencia,Árvore de decisão,volta,roc,0.014483985112663402,0.32911196112891555
+reincidencia,Árvore de decisão,volta,roc,0.014905670755183984,0.3299390054791688
+reincidencia,Árvore de decisão,volta,roc,0.015364024714445484,0.33386746614287194
+reincidencia,Árvore de decisão,volta,roc,0.016060722732522962,0.33660705055308593
+reincidencia,Árvore de decisão,volta,roc,0.016702418275489062,0.3384679003411558
+reincidencia,Árvore de decisão,volta,roc,0.017105769759639185,0.3398635376822082
+reincidencia,Árvore de decisão,volta,roc,0.018444163320682765,0.3442055205210379
+reincidencia,Árvore de decisão,volta,roc,0.019580881139651285,0.34839243254419516
+reincidencia,Árvore de decisão,volta,roc,0.021964321727811084,0.35780006202832626
+reincidencia,Árvore de decisão,volta,roc,0.022514346478924883,0.35904062855370616
+reincidencia,Árvore de decisão,volta,roc,0.022899363804704545,0.36053964643854025
+reincidencia,Árvore de decisão,volta,roc,0.023522725189300184,0.36255556704228264
+reincidencia,Árvore de decisão,volta,roc,0.025007792017307445,0.36669078879354905
+reincidencia,Árvore de decisão,volta,roc,0.026071173202794125,0.3698438953788897
+reincidencia,Árvore de decisão,volta,roc,0.026621197953907928,0.370670939729143
+reincidencia,Árvore de decisão,volta,roc,0.027977925673321965,0.3739791171301561
+reincidencia,Árvore de decisão,volta,roc,0.028766294483251745,0.37583996691822597
+reincidencia,Árvore de decisão,volta,roc,0.029132977650660946,0.3768737723560426
+reincidencia,Árvore de decisão,volta,roc,0.030673046953779586,0.3817843481856715
+reincidencia,Árvore de decisão,volta,roc,0.034688227636910325,0.39413832316757985
+reincidencia,Árvore de decisão,volta,roc,0.035238252388024124,0.39527550914917814
+reincidencia,Árvore de decisão,volta,roc,0.036319967731881266,0.39739481029670215
+reincidencia,Árvore de decisão,volta,roc,0.03692499495810645,0.39853199627830044
+reincidencia,Árvore de decisão,volta,roc,0.03819005188566819,0.4016334125917502
+reincidencia,Árvore de decisão,volta,roc,0.04314027464569239,0.41584823736172855
+reincidencia,Árvore de decisão,volta,roc,0.04367196523843573,0.4173989455184534
+reincidencia,Árvore de decisão,volta,roc,0.04407531672258585,0.41807091905303423
+reincidencia,Árvore de decisão,volta,roc,0.04451533652347689,0.4187945828595058
+reincidencia,Árvore de decisão,volta,roc,0.04581706176777955,0.4216892380853923
+reincidencia,Árvore de decisão,volta,roc,0.04805382908897567,0.42670319445880284
+reincidencia,Árvore de decisão,volta,roc,0.05038226720202409,0.4310451772976326
+reincidencia,Árvore de decisão,volta,roc,0.05137231175402893,0.4331644784451566
+reincidencia,Árvore de decisão,volta,roc,0.05203234145536549,0.4344567352424274
+reincidencia,Árvore de decisão,volta,roc,0.05256403204810883,0.43750646128398635
+reincidencia,Árvore de decisão,volta,roc,0.05355407660011367,0.4385919569936938
+reincidencia,Árvore de decisão,volta,roc,0.054232440459820695,0.44014266515041867
+reincidencia,Árvore de decisão,volta,roc,0.05608419045523715,0.44339915227954096
+reincidencia,Árvore de decisão,volta,roc,0.060429385989036175,0.44980874599400394
+reincidencia,Árvore de decisão,volta,roc,0.06140109638267055,0.4514628346945105
+reincidencia,Árvore de decisão,volta,roc,0.06187778450030251,0.45203142768530963
+reincidencia,Árvore de decisão,volta,roc,0.06323451221971656,0.45358213584203455
+reincidencia,Árvore de decisão,volta,roc,0.06523293548209669,0.45740721596195594
+reincidencia,Árvore de decisão,volta,roc,0.06591129934180372,0.45859609221544506
+reincidencia,Árvore de decisão,volta,roc,0.06713968795262454,0.46205934043213065
+reincidencia,Árvore de decisão,volta,roc,0.06985314339145261,0.46712498707743205
+reincidencia,Árvore de decisão,volta,roc,0.07038483398419595,0.4679003411557945
+reincidencia,Árvore de decisão,volta,roc,0.07271327209724437,0.4720872531789517
+reincidencia,Árvore de decisão,volta,roc,0.07509671268540417,0.4789103690685413
+reincidencia,Árvore de decisão,volta,roc,0.07588508149533396,0.48102967021606535
+reincidencia,Árvore de decisão,volta,roc,0.07665511614689327,0.48237361728522693
+reincidencia,Árvore de decisão,volta,roc,0.07698513099756156,0.4830455908198077
+reincidencia,Árvore de decisão,volta,roc,0.0831087398932952,0.49317688411041044
+reincidencia,Árvore de decisão,volta,roc,0.08452047008782061,0.4965884420552052
+reincidencia,Árvore de decisão,volta,roc,0.08917734631391747,0.5031014163134498
+reincidencia,Árvore de decisão,volta,roc,0.0904424032414792,0.5055825493642097
+reincidencia,Árvore de decisão,volta,roc,0.09123077205140898,0.5062545228987905
+reincidencia,Árvore de decisão,volta,roc,0.09271583887941624,0.5081670629587511
+reincidencia,Árvore de decisão,volta,roc,0.09623599728654456,0.5122505944381267
+reincidencia,Árvore de decisão,volta,roc,0.09742771758062446,0.5138013025948517
+reincidencia,Árvore de decisão,volta,roc,0.10186458390627579,0.517057789723974
+reincidencia,Árvore de decisão,volta,roc,0.104743046770438,0.5250180915951618
+reincidencia,Árvore de decisão,volta,roc,0.1059347670645179,0.5265687997518866
+reincidencia,Árvore de decisão,volta,roc,0.1063931210237794,0.5271373927426858
+reincidencia,Árvore de decisão,volta,roc,0.10927158388794163,0.530135428512354
+reincidencia,Árvore de decisão,volta,roc,0.11257173239462442,0.5357179778765636
+reincidencia,Árvore de decisão,volta,roc,0.1147351630823387,0.53923291636514
+reincidencia,Árvore de decisão,volta,roc,0.11664191555286654,0.54047348289052
+reincidencia,Árvore de decisão,volta,roc,0.12111545019525878,0.5450739170888039
+reincidencia,Árvore de decisão,volta,roc,0.12212382890563409,0.5466763155174196
+reincidencia,Árvore de decisão,volta,roc,0.12700071503217644,0.5548433784761708
+reincidencia,Árvore de decisão,volta,roc,0.12826577195973818,0.5560839450015507
+reincidencia,Árvore de decisão,volta,roc,0.129494160570559,0.5569109893518039
+reincidencia,Árvore de decisão,volta,roc,0.13011752195515464,0.5578414142458389
+reincidencia,Árvore de decisão,volta,roc,0.137982875896082,0.5669905923705159
+reincidencia,Árvore de decisão,volta,roc,0.13946794272408924,0.5680243978083325
+reincidencia,Árvore de decisão,volta,roc,0.14115468529417158,0.5694717254212757
+reincidencia,Árvore de decisão,volta,roc,0.14709495260620062,0.5742789207071229
+reincidencia,Árvore de decisão,volta,roc,0.14766331151568488,0.5750025845135945
+reincidencia,Árvore de decisão,volta,roc,0.15864547237959042,0.5898376925462628
+reincidencia,Árvore de decisão,volta,roc,0.15985552683204077,0.5920086839656776
+reincidencia,Árvore de decisão,volta,roc,0.161578937718864,0.5953168613666908
+reincidencia,Árvore de decisão,volta,roc,0.16434739563280348,0.6007960301871188
+reincidencia,Árvore de decisão,volta,roc,0.16693251196303835,0.6028119507908611
+reincidencia,Árvore de decisão,volta,roc,0.17028766294483252,0.6072573141734725
+reincidencia,Árvore de decisão,volta,roc,0.17316612580899474,0.6106171818463765
+reincidencia,Árvore de decisão,volta,roc,0.1760629228315274,0.6133567662565905
+reincidencia,Árvore de decisão,volta,roc,0.1816181728177768,0.6179055101829836
+reincidencia,Árvore de decisão,volta,roc,0.18691674458683974,0.6226093249250491
+reincidencia,Árvore de decisão,volta,roc,0.18933685349174045,0.6263827147730797
+reincidencia,Árvore de decisão,volta,roc,0.19129860843737967,0.6278300423860229
+reincidencia,Árvore de decisão,volta,roc,0.19617549456392205,0.6307246976119094
+reincidencia,Árvore de decisão,volta,roc,0.1990906257448252,0.6336710431096868
+reincidencia,Árvore de decisão,volta,roc,0.20855105146398253,0.6403390881836039
+reincidencia,Árvore de decisão,volta,roc,0.21342793759052492,0.6437506461283986
+reincidencia,Árvore de decisão,volta,roc,0.21817648460847405,0.6455598056445777
+reincidencia,Árvore de decisão,volta,roc,0.22417175439561446,0.6502636203866432
+reincidencia,Árvore de decisão,volta,roc,0.2264451900335515,0.6521244701747131
+reincidencia,Árvore de decisão,volta,roc,0.22717855636836992,0.653054895068748
+reincidencia,Árvore de decisão,volta,roc,0.23816071723227544,0.6608601261242634
+reincidencia,Árvore de decisão,volta,roc,0.2481344993858057,0.6664943657603639
+reincidencia,Árvore de decisão,volta,roc,0.24884953156225365,0.6671663392949447
+reincidencia,Árvore de decisão,volta,roc,0.2497845736391471,0.6678900031014163
+reincidencia,Árvore de decisão,volta,roc,0.2681003978512366,0.6803990488989972
+reincidencia,Árvore de decisão,volta,roc,0.27653411070164824,0.6857231469037527
+reincidencia,Árvore de decisão,volta,roc,0.27800084337128506,0.6869120231572418
+reincidencia,Árvore de decisão,volta,roc,0.27972425425810826,0.6887728729453116
+reincidencia,Árvore de decisão,volta,roc,0.30537374181838184,0.7034529101623075
+reincidencia,Árvore de decisão,volta,roc,0.3086372220083237,0.7075364416416831
+reincidencia,Árvore de decisão,volta,roc,0.322956199695653,0.7141527964437093
+reincidencia,Árvore de decisão,volta,roc,0.33006985314339143,0.7183397084668666
+reincidencia,Árvore de decisão,volta,roc,0.3311515684872486,0.719115062545229
+reincidencia,Árvore de decisão,volta,roc,0.3357717763966045,0.722164788586788
+reincidencia,Árvore de decisão,volta,roc,0.346075573400803,0.733123126227644
+reincidencia,Árvore de decisão,volta,roc,0.365124763947711,0.7439263930528275
+reincidencia,Árvore de decisão,volta,roc,0.3664631575087546,0.7452186498500982
+reincidencia,Árvore de decisão,volta,roc,0.3699833159158829,0.7473379509976222
+reincidencia,Árvore de decisão,volta,roc,0.37524521936820493,0.7487852786105655
+reincidencia,Árvore de decisão,volta,roc,0.38048878866215646,0.7525586684585961
+reincidencia,Árvore de decisão,volta,roc,0.38191885301505235,0.7531272614493952
+reincidencia,Árvore de decisão,volta,roc,0.39566947179289735,0.7595368551638582
+reincidencia,Árvore de decisão,volta,roc,0.4001063381185487,0.7607257314173472
+reincidencia,Árvore de decisão,volta,roc,0.4007480336615148,0.7612943244081464
+reincidencia,Árvore de decisão,volta,roc,0.4197422217333113,0.779385919569937
+reincidencia,Árvore de decisão,volta,roc,0.47382798892616834,0.8026982321927013
+reincidencia,Árvore de decisão,volta,roc,0.5003758502465945,0.8285950584100072
+reincidencia,Árvore de decisão,volta,roc,0.5267953724584273,0.8475136979220511
+reincidencia,Árvore de decisão,volta,roc,0.5304438699741488,0.848754264447431
+reincidencia,Árvore de decisão,volta,roc,0.5382542214399648,0.8521141321203349
+reincidencia,Árvore de decisão,volta,roc,0.5401609739104927,0.8538716013646231
+reincidencia,Árvore de decisão,volta,roc,0.6355719340703665,0.8833867466142872
+reincidencia,Árvore de decisão,volta,roc,0.6515226518526667,0.8898997208725318
+reincidencia,Árvore de decisão,volta,roc,0.6524026914544487,0.8902615527757676
+reincidencia,Árvore de decisão,volta,roc,0.6542361072914947,0.8916054998449292
+reincidencia,Árvore de decisão,volta,roc,0.655281154318611,0.8918122609324926
+reincidencia,Árvore de decisão,volta,roc,0.6743670131822599,0.8993590406285537
+reincidencia,Árvore de decisão,volta,roc,0.6905744091817465,0.9022536958544402
+reincidencia,Árvore de decisão,volta,roc,0.6948646022404341,0.9038044040111651
+reincidencia,Árvore de decisão,volta,roc,0.7075151715160516,0.9066990592370516
+reincidencia,Árvore de decisão,volta,roc,0.7105769759639183,0.9074227230435232
+reincidencia,Árvore de decisão,volta,roc,0.7127037383348918,0.9090768117440298
+reincidencia,Árvore de decisão,volta,roc,0.7223475056377537,0.911144422619663
+reincidencia,Árvore de decisão,volta,roc,0.7241259189996884,0.9126951307763879
+reincidencia,Árvore de decisão,volta,roc,0.7672111911702694,0.9265481236431303
+reincidencia,Árvore de decisão,volta,roc,0.7690812753240562,0.9271167166339295
+reincidencia,Árvore de decisão,volta,roc,0.7820801936087124,0.9346118060580999
+reincidencia,Árvore de decisão,volta,roc,0.784976990631245,0.9361625142148248
+reincidencia,Árvore de decisão,volta,roc,0.7947490970427002,0.9374030807402047
+reincidencia,Árvore de decisão,volta,roc,0.8000843371285041,0.9397291429752921
+reincidencia,Árvore de decisão,volta,roc,0.8150816786755404,0.9419001343947069
+reincidencia,Árvore de decisão,volta,roc,0.8300973543809471,0.9463454977773184
+reincidencia,Árvore de decisão,volta,roc,0.8327374731862934,0.9467073296805542
+reincidencia,Árvore de decisão,volta,roc,0.8376143593128358,0.9481546572934973
+reincidencia,Árvore de decisão,volta,roc,0.8402911464349229,0.951617905510183
+reincidencia,Árvore de decisão,volta,roc,0.8569752305520415,0.9609221544505324
+reincidencia,Árvore de decisão,volta,roc,0.8610087453935427,0.9620076501602398
+reincidencia,Árvore de decisão,volta,roc,0.8683607429000971,0.9654192081050347
+reincidencia,Árvore de decisão,volta,roc,0.8715508864565572,0.9664530135428512
+reincidencia,Árvore de decisão,volta,roc,0.8770144656509543,0.9679003411557945
+reincidencia,Árvore de decisão,volta,roc,0.8788112131712593,0.9681071022433578
+reincidencia,Árvore de decisão,volta,roc,0.8968703591661624,0.9715703504600435
+reincidencia,Árvore de decisão,volta,roc,0.9045157032066443,0.9738964126951308
+reincidencia,Árvore de decisão,volta,roc,0.9099792824010414,0.9758089527550915
+reincidencia,Árvore de decisão,volta,roc,0.9319986066039638,0.9816499534787553
+reincidencia,Árvore de decisão,volta,roc,0.9355554333278331,0.9824253075571178
+reincidencia,Árvore de decisão,volta,roc,0.939460609060741,0.9830455908198077
+reincidencia,Árvore de decisão,volta,roc,0.9453092055809178,0.9846479892484234
+reincidencia,Árvore de decisão,volta,roc,1.0,1.0
+reincidencia,Árvore de decisão,volta,pr,0.0,1.0
+reincidencia,Árvore de decisão,volta,pr,0.18163961542437712,0.9932165065008479
+reincidencia,Árvore de decisão,volta,pr,0.19828388297322444,0.9912144702842377
+reincidencia,Árvore de decisão,volta,pr,0.20128191874289258,0.989329268292683
+reincidencia,Árvore de decisão,volta,pr,0.20996588442055206,0.9852049478535048
+reincidencia,Árvore de decisão,volta,pr,0.22107929287708053,0.9811883459509062
+reincidencia,Árvore de decisão,volta,pr,0.22464592163754782,0.980374464245432
+reincidencia,Árvore de decisão,volta,pr,0.22697198387263517,0.9788230049041462
+reincidencia,Árvore de decisão,volta,pr,0.23100382508011993,0.976403757920035
+reincidencia,Árvore de decisão,volta,pr,0.23699989661945622,0.9726347051336445
+reincidencia,Árvore de decisão,volta,pr,0.23948102967021606,0.9714824910882784
+reincidencia,Árvore de decisão,volta,pr,0.24377132223715497,0.9681790186819955
+reincidencia,Árvore de decisão,volta,pr,0.2465625969192598,0.9655870445344129
+reincidencia,Árvore de decisão,volta,pr,0.27034012198904167,0.953162019318389
+reincidencia,Árvore de decisão,volta,pr,0.275715910265688,0.9502939604489578
+reincidencia,Árvore de decisão,volta,pr,0.278145353044557,0.9463594794231446
+reincidencia,Árvore de decisão,volta,pr,0.28093662772666184,0.944396177237185
+reincidencia,Árvore de decisão,volta,pr,0.2840380440401116,0.9410858023634184
+reincidencia,Árvore de decisão,volta,pr,0.29008580585133875,0.9359573048699132
+reincidencia,Árvore de decisão,volta,pr,0.2940659567869327,0.9321645092577421
+reincidencia,Árvore de decisão,volta,pr,0.29721906337227333,0.9278683233822818
+reincidencia,Árvore de decisão,volta,pr,0.2979944174506358,0.9271469926021229
+reincidencia,Árvore de decisão,volta,pr,0.2992349839760157,0.9254996003197442
+reincidencia,Árvore de decisão,volta,pr,0.3017161170267756,0.9238683127572016
+reincidencia,Árvore de decisão,volta,pr,0.3020779489300114,0.9223484848484849
+reincidencia,Árvore de decisão,volta,pr,0.30378372790240876,0.9205827067669173
+reincidencia,Árvore de decisão,volta,pr,0.3040938695337537,0.9197936210131332
+reincidencia,Árvore de decisão,volta,pr,0.30874599400392844,0.9117691955426652
+reincidencia,Árvore de decisão,volta,pr,0.31267445466763155,0.9111311944569965
+reincidencia,Árvore de decisão,volta,pr,0.3201695440918019,0.9046297648605228
+reincidencia,Árvore de decisão,volta,pr,0.3234260312209242,0.8971895612274161
+reincidencia,Árvore de decisão,volta,pr,0.32637237671870156,0.8939544103072349
+reincidencia,Árvore de decisão,volta,pr,0.3284916778662256,0.8900560224089635
+reincidencia,Árvore de decisão,volta,pr,0.3289052000413522,0.8900545530843474
+reincidencia,Árvore de decisão,volta,pr,0.3299390054791688,0.8870205669816564
+reincidencia,Árvore de decisão,volta,pr,0.33386746614287194,0.8851582842263944
+reincidencia,Árvore de decisão,volta,pr,0.33660705055308593,0.881429344883595
+reincidencia,Árvore de decisão,volta,pr,0.3384679003411558,0.8778656656388256
+reincidencia,Árvore de decisão,volta,pr,0.3398635376822082,0.8757325519445924
+reincidencia,Árvore de decisão,volta,pr,0.3442055205210379,0.868754076973255
+reincidencia,Árvore de decisão,volta,pr,0.34839243254419516,0.8632172131147541
+reincidencia,Árvore de decisão,volta,pr,0.35780006202832626,0.8524630541871921
+reincidencia,Árvore de decisão,volta,pr,0.35904062855370616,0.8497675556643014
+reincidencia,Árvore de decisão,volta,pr,0.36053964643854025,0.8481274319066148
+reincidencia,Árvore de decisão,volta,pr,0.36255556704228264,0.845365794865614
+reincidencia,Árvore de decisão,volta,pr,0.36669078879354905,0.8387325608890991
+reincidencia,Árvore de decisão,volta,pr,0.3698438953788897,0.8342077649527807
+reincidencia,Árvore de decisão,volta,pr,0.370670939729143,0.8316131276817813
+reincidencia,Árvore de decisão,volta,pr,0.3739791171301561,0.8258189704371647
+reincidencia,Árvore de decisão,volta,pr,0.37583996691822597,0.8225113122171945
+reincidencia,Árvore de decisão,volta,pr,0.3768737723560426,0.8210585585585586
+reincidencia,Árvore de decisão,volta,pr,0.3817843481856715,0.8153217794458549
+reincidencia,Árvore de decisão,volta,pr,0.39413832316757985,0.8011978564673742
+reincidencia,Árvore de decisão,volta,pr,0.39527550914917814,0.799143066151113
+reincidencia,Árvore de decisão,volta,pr,0.39739481029670215,0.7951184196917985
+reincidencia,Árvore de decisão,volta,pr,0.39853199627830044,0.7928835870012341
+reincidencia,Árvore de decisão,volta,pr,0.4016334125917502,0.7885923069116005
+reincidencia,Árvore de decisão,volta,pr,0.4157965470898377,0.7745041401887156
+reincidencia,Árvore de decisão,volta,pr,0.4173472552465626,0.7724098344972735
+reincidencia,Árvore de decisão,volta,pr,0.4180192287811434,0.7710717009916095
+reincidencia,Árvore de decisão,volta,pr,0.41843275095627,0.7697061899781307
+reincidencia,Árvore de decisão,volta,pr,0.4214307867259382,0.7656836964688204
+reincidencia,Árvore de decisão,volta,pr,0.426651504186912,0.7592677766534818
+reincidencia,Árvore de decisão,volta,pr,0.43099348702574175,0.7521197907270432
+reincidencia,Árvore de decisão,volta,pr,0.43197560219166753,0.7508535489667565
+reincidencia,Árvore de decisão,volta,pr,0.43424997415486405,0.7482853834506101
+reincidencia,Árvore de decisão,volta,pr,0.4367311072056239,0.7468399186776276
+reincidencia,Árvore de decisão,volta,pr,0.4385919569936938,0.7439067157636332
+reincidencia,Árvore de decisão,volta,pr,0.44014266515041867,0.7421772858014469
+reincidencia,Árvore de decisão,volta,pr,0.44339915227954096,0.737131563117642
+reincidencia,Árvore de decisão,volta,pr,0.44980874599400394,0.7252875479246541
+reincidencia,Árvore de decisão,volta,pr,0.4514628346945105,0.7228337333443681
+reincidencia,Árvore de decisão,volta,pr,0.45203142768530963,0.7215346534653465
+reincidencia,Árvore de decisão,volta,pr,0.45358213584203455,0.7178501308900523
+reincidencia,Árvore de decisão,volta,pr,0.45740721596195594,0.7132264044491013
+reincidencia,Árvore de decisão,volta,pr,0.45859609221544506,0.7116387262372664
+reincidencia,Árvore de decisão,volta,pr,0.46205934043213065,0.7093881437981112
+reincidencia,Árvore de decisão,volta,pr,0.46712498707743205,0.7034327080252198
+reincidencia,Árvore de decisão,volta,pr,0.4679003411557945,0.7021953300752463
+reincidencia,Árvore de decisão,volta,pr,0.4720872531789517,0.6972287960913047
+reincidencia,Árvore de decisão,volta,pr,0.4789103690685413,0.6934361200508944
+reincidencia,Árvore de decisão,volta,pr,0.48102967021606535,0.6921532168092227
+reincidencia,Árvore de decisão,volta,pr,0.48237361728522693,0.690594242581218
+reincidencia,Árvore de decisão,volta,pr,0.4830455908198077,0.68997341996456
+reincidencia,Árvore de decisão,volta,pr,0.49317688411041044,0.6779167258775046
+reincidencia,Árvore de decisão,volta,pr,0.4965884420552052,0.6757403108954069
+reincidencia,Árvore de decisão,volta,pr,0.5031014163134498,0.6667808453791875
+reincidencia,Árvore de decisão,volta,pr,0.5055825493642097,0.6647410629332609
+reincidencia,Árvore de decisão,volta,pr,0.5062545228987905,0.6631008801624916
+reincidencia,Árvore de decisão,volta,pr,0.5081670629587511,0.6603304674905964
+reincidencia,Árvore de decisão,volta,pr,0.5122505944381267,0.6537370538953757
+reincidencia,Árvore de decisão,volta,pr,0.5138013025948517,0.6516323587255802
+reincidencia,Árvore de decisão,volta,pr,0.517057789723974,0.6429076418792982
+reincidencia,Árvore de decisão,volta,pr,0.5250180915951618,0.6400126023944549
+reincidencia,Árvore de decisão,volta,pr,0.5265687997518866,0.6380833072345756
+reincidencia,Árvore de decisão,volta,pr,0.5271373927426858,0.6373351665520905
+reincidencia,Árvore de decisão,volta,pr,0.530135428512354,0.6324617661568821
+reincidencia,Árvore de decisão,volta,pr,0.5357179778765636,0.6279689772176442
+reincidencia,Árvore de decisão,volta,pr,0.53923291636514,0.6250449370880767
+reincidencia,Árvore de decisão,volta,pr,0.54047348289052,0.6217148293495065
+reincidencia,Árvore de decisão,volta,pr,0.5450739170888039,0.6148329543466853
+reincidencia,Árvore de decisão,volta,pr,0.5466763155174196,0.613563845216685
+reincidencia,Árvore de decisão,volta,pr,0.5548433784761708,0.6077798539154068
+reincidencia,Árvore de decisão,volta,pr,0.5560839450015507,0.6059479553903345
+reincidencia,Árvore de decisão,volta,pr,0.5569109893518039,0.604025340584179
+reincidencia,Árvore de decisão,volta,pr,0.5578414142458389,0.6032757560512046
+reincidencia,Árvore de decisão,volta,pr,0.5669905923705159,0.5930792105974588
+reincidencia,Árvore de decisão,volta,pr,0.5680243978083325,0.5909335340933534
+reincidencia,Árvore de decisão,volta,pr,0.5694717254212757,0.5886407351998291
+reincidencia,Árvore de decisão,volta,pr,0.5742789207071229,0.5806721371452465
+reincidencia,Árvore de decisão,volta,pr,0.5750025845135945,0.580039628741266
+reincidencia,Árvore de decisão,volta,pr,0.5898376925462628,0.5687300637958532
+reincidencia,Árvore de decisão,volta,pr,0.5920086839656776,0.5677672020622645
+reincidencia,Árvore de decisão,volta,pr,0.5953168613666908,0.5665027053615347
+reincidencia,Árvore de decisão,volta,pr,0.6007960301871188,0.564579589061058
+reincidencia,Árvore de decisão,volta,pr,0.6028119507908611,0.5615640198391679
+reincidencia,Árvore de decisão,volta,pr,0.6072573141734725,0.558471192241871
+reincidencia,Árvore de decisão,volta,pr,0.6106171818463765,0.5556966788973563
+reincidencia,Árvore de decisão,volta,pr,0.6133567662565905,0.5527038986445573
+reincidencia,Árvore de decisão,volta,pr,0.6179055101829836,0.5468435498627631
+reincidencia,Árvore de decisão,volta,pr,0.6226093249250491,0.541591726618705
+reincidencia,Árvore de decisão,volta,pr,0.6263827147730797,0.5398975272889285
+reincidencia,Árvore de decisão,volta,pr,0.6278300423860229,0.5379096545615589
+reincidencia,Árvore de decisão,volta,pr,0.6307246976119094,0.5327918959042879
+reincidencia,Árvore de decisão,volta,pr,0.6336710431096868,0.5302794359373648
+reincidencia,Árvore de decisão,volta,pr,0.6403390881836039,0.5213146488238017
+reincidencia,Árvore de decisão,volta,pr,0.6437506461283986,0.5168707200664038
+reincidencia,Árvore de decisão,volta,pr,0.6455598056445777,0.5120751158309074
+reincidencia,Árvore de decisão,volta,pr,0.6502636203866432,0.5071149272382796
+reincidencia,Árvore de decisão,volta,pr,0.6521244701747131,0.505307005246926
+reincidencia,Árvore de decisão,volta,pr,0.653054895068748,0.5048551448551448
+reincidencia,Árvore de decisão,volta,pr,0.6608601261242634,0.4960232783705141
+reincidencia,Árvore de decisão,volta,pr,0.6664943657603639,0.48789163008929926
+reincidencia,Árvore de decisão,volta,pr,0.6672180295668355,0.4874070158214704
+reincidencia,Árvore de decisão,volta,pr,0.6678900031014163,0.4866666666666667
+reincidencia,Árvore de decisão,volta,pr,0.6818463765119405,0.4711744534933562
+reincidencia,Árvore de decisão,volta,pr,0.6857748371756436,0.4679222657214404
+reincidencia,Árvore de decisão,volta,pr,0.6874289258761501,0.4671232876712329
+reincidencia,Árvore de decisão,volta,pr,0.7008167062958751,0.4513165340701042
+reincidencia,Árvore de decisão,volta,pr,0.7061408043006306,0.4486665790856542
+reincidencia,Árvore de decisão,volta,pr,0.7077948930011372,0.44774704074292065
+reincidencia,Árvore de decisão,volta,pr,0.7179778765636308,0.43632594081799336
+reincidencia,Árvore de decisão,volta,pr,0.7183397084668666,0.4353833140135969
+reincidencia,Árvore de decisão,volta,pr,0.719115062545229,0.43510352161130916
+reincidencia,Árvore de decisão,volta,pr,0.722164788586788,0.4327396623819111
+reincidencia,Árvore de decisão,volta,pr,0.733123126227644,0.429020841525757
+reincidencia,Árvore de decisão,volta,pr,0.7439263930528275,0.41950622321975106
+reincidencia,Árvore de decisão,volta,pr,0.7452186498500982,0.4190379305333527
+reincidencia,Árvore de decisão,volta,pr,0.7473379509976222,0.41740285235868124
+reincidencia,Árvore de decisão,volta,pr,0.7487852786105655,0.414442251022802
+reincidencia,Árvore de decisão,volta,pr,0.7525586684585961,0.4122961033076575
+reincidencia,Árvore de decisão,volta,pr,0.7531272614493952,0.4115702946244456
+reincidencia,Árvore de decisão,volta,pr,0.7595368551638582,0.4050723638869745
+reincidencia,Árvore de decisão,volta,pr,0.7607257314173472,0.40276409414340447
+reincidencia,Árvore de decisão,volta,pr,0.7612943244081464,0.4025693590269236
+reincidencia,Árvore de decisão,volta,pr,0.776904786519177,0.3970413419627526
+reincidencia,Árvore de decisão,volta,pr,0.8026465419208105,0.3753353798554543
+reincidencia,Árvore de decisão,volta,pr,0.8273028016127365,0.37075216011489726
+reincidencia,Árvore de decisão,volta,pr,0.8315414039077845,0.36787102675508804
+reincidencia,Árvore de decisão,volta,pr,0.8483407422723044,0.36245583038869256
+reincidencia,Árvore de decisão,volta,pr,0.85180399048899,0.361049033784672
+reincidencia,Árvore de decisão,volta,pr,0.853613150005169,0.3592030277983208
+reincidencia,Árvore de decisão,volta,pr,0.8833867466142872,0.3302415458937198
+reincidencia,Árvore de decisão,volta,pr,0.8898997208725318,0.3263696682464455
+reincidencia,Árvore de decisão,volta,pr,0.8902098625038768,0.3262174909552403
+reincidencia,Árvore de decisão,volta,pr,0.8910369068541301,0.3259648658359019
+reincidencia,Árvore de decisão,volta,pr,0.8918122609324926,0.3255651583198098
+reincidencia,Árvore de decisão,volta,pr,0.8993590406285537,0.32112733245971836
+reincidencia,Árvore de decisão,volta,pr,0.9022536958544402,0.3166669690317665
+reincidencia,Árvore de decisão,volta,pr,0.9038044040111651,0.31569919653335743
+reincidencia,Árvore de decisão,volta,pr,0.9066990592370516,0.3125011134667118
+reincidencia,Árvore de decisão,volta,pr,0.9074227230435232,0.31174527631765875
+reincidencia,Árvore de decisão,volta,pr,0.9090768117440298,0.31149486362026213
+reincidencia,Árvore de decisão,volta,pr,0.911144422619663,0.30910461894574404
+reincidencia,Árvore de decisão,volta,pr,0.9126951307763879,0.30894266267737475
+reincidencia,Árvore de decisão,volta,pr,0.9265481236431303,0.29989459771461074
+reincidencia,Árvore de decisão,volta,pr,0.9271167166339295,0.29951239062186896
+reincidencia,Árvore de decisão,volta,pr,0.9346118060580999,0.2976884322829201
+reincidencia,Árvore de decisão,volta,pr,0.9361625142148248,0.2972622525686899
+reincidencia,Árvore de decisão,volta,pr,0.9374030807402047,0.2949595823235691
+reincidencia,Árvore de decisão,volta,pr,0.9397291429752921,0.2940843430013426
+reincidencia,Árvore de decisão,volta,pr,0.9419001343947069,0.2907193796965491
+reincidencia,Árvore de decisão,volta,pr,0.9463454977773184,0.2879340714645194
+reincidencia,Árvore de decisão,volta,pr,0.9467073296805542,0.28736173217227584
+reincidencia,Árvore de decisão,volta,pr,0.9481546572934973,0.2864795639475862
+reincidencia,Árvore de decisão,volta,pr,0.951617905510183,0.28657264717785874
+reincidencia,Árvore de decisão,volta,pr,0.9609221544505324,0.28454662340047754
+reincidencia,Árvore de decisão,volta,pr,0.9620076501602398,0.28382108489774754
+reincidencia,Árvore de decisão,volta,pr,0.9654192081050347,0.28281344639612355
+reincidencia,Árvore de decisão,volta,pr,0.9664530135428512,0.282287042908476
+reincidencia,Árvore de decisão,volta,pr,0.9679003411557945,0.2813251201923077
+reincidencia,Árvore de decisão,volta,pr,0.9681071022433578,0.28095466682667786
+reincidencia,Árvore de decisão,volta,pr,0.9715703504600435,0.27757923029211096
+reincidencia,Árvore de decisão,volta,pr,0.9738964126951308,0.27635824923726826
+reincidencia,Árvore de decisão,volta,pr,0.9758089527550915,0.27554699245376657
+reincidencia,Árvore de decisão,volta,pr,0.9816499534787553,0.2719799498746867
+reincidencia,Árvore de decisão,volta,pr,0.9824253075571178,0.2713824713710484
+reincidencia,Árvore de decisão,volta,pr,0.9830455908198077,0.27068418280931983
+reincidencia,Árvore de decisão,volta,pr,0.9846479892484234,0.26978147261680524
+reincidencia,Árvore de decisão,volta,pr,1.0,0.261825170187714
+reincidencia,Random forest,não volta,roc,0.0,0.0
+reincidencia,Random forest,não volta,roc,0.0012405665253799234,0.013493940560658562
+reincidencia,Random forest,não volta,roc,0.002842964953995658,0.023779403406486627
+reincidencia,Random forest,não volta,roc,0.004548743926393053,0.03441321526135343
+reincidencia,Random forest,não volta,roc,0.006306213170681278,0.04477201474066333
+reincidencia,Random forest,não volta,roc,0.007753540783624522,0.055680838971087034
+reincidencia,Random forest,não volta,roc,0.009562700299803576,0.06398621271290542
+reincidencia,Random forest,não volta,roc,0.011165098728419311,0.07262160130539208
+reincidencia,Random forest,não volta,roc,0.012560736069471725,0.08155033643180609
+reincidencia,Random forest,não volta,roc,0.01411144422619663,0.08959903195643804
+reincidencia,Random forest,não volta,roc,0.015507081567249044,0.0973177126304017
+reincidencia,Random forest,não volta,roc,0.01772976325855474,0.10512806409621767
+reincidencia,Random forest,não volta,roc,0.019177090871497986,0.11312175714573823
+reincidencia,Random forest,não volta,roc,0.02114132120334953,0.12274719029022972
+reincidencia,Random forest,não volta,roc,0.023002170991419414,0.13053920759767523
+reincidencia,Random forest,não volta,roc,0.02506978186705262,0.13996296500009167
+reincidencia,Random forest,não volta,roc,0.027344153830249147,0.14836000953376235
+reincidencia,Random forest,não volta,roc,0.029825286881008994,0.15541866050638944
+reincidencia,Random forest,não volta,roc,0.03209965884420552,0.16330234860568726
+reincidencia,Random forest,não volta,roc,0.03483924325441952,0.17114936838824413
+reincidencia,Random forest,não volta,roc,0.03690685413005272,0.17857470252828045
+reincidencia,Random forest,não volta,roc,0.0394396774527034,0.1846799772656436
+reincidencia,Random forest,não volta,roc,0.04186912023157242,0.19062024457767265
+reincidencia,Random forest,não volta,roc,0.0438850408353148,0.19777056634215207
+reincidencia,Random forest,não volta,roc,0.045952651710948,0.2038941752378857
+reincidencia,Random forest,não volta,roc,0.04802026258658121,0.2114111801697743
+reincidencia,Random forest,não volta,roc,0.050759846996795206,0.2192948682690721
+reincidencia,Random forest,não volta,roc,0.0529825286881009,0.22527180389784207
+reincidencia,Random forest,não volta,roc,0.055205210379406594,0.23234878902883963
+reincidencia,Random forest,não volta,roc,0.05742789207071229,0.2386374053499074
+reincidencia,Random forest,não volta,roc,0.05970226403390882,0.24532937315512532
+reincidencia,Random forest,não volta,roc,0.061924945725214516,0.25163632363456356
+reincidencia,Random forest,não volta,roc,0.06404424687273855,0.2575399226298517
+reincidencia,Random forest,não volta,roc,0.06595678693269927,0.2643785637020333
+reincidencia,Random forest,não volta,roc,0.06823115889589579,0.2712905414076967
+reincidencia,Random forest,não volta,roc,0.07040215031531066,0.27781750178758047
+reincidencia,Random forest,não volta,roc,0.07272821255039802,0.2846011403846506
+reincidencia,Random forest,não volta,roc,0.0751059650573762,0.29090809086408886
+reincidencia,Random forest,não volta,roc,0.0773286467486819,0.29657334580056105
+reincidencia,Random forest,não volta,roc,0.07960301871187843,0.30275195717140607
+reincidencia,Random forest,não volta,roc,0.08187739067507495,0.30957226408521715
+reincidencia,Random forest,não volta,roc,0.08404838209448982,0.3152741873384302
+reincidencia,Random forest,não volta,roc,0.08611599297012303,0.321122783858607
+reincidencia,Random forest,não volta,roc,0.08828698438953789,0.3281080981977522
+reincidencia,Random forest,não volta,roc,0.09009614390571695,0.3335716773921493
+reincidencia,Random forest,não volta,roc,0.09216375478135015,0.3402819793557377
+reincidencia,Random forest,não volta,roc,0.09454150728832833,0.34640558825147133
+reincidencia,Random forest,não volta,roc,0.09645404734828905,0.3524191921969822
+reincidencia,Random forest,não volta,roc,0.09831489713635894,0.35830445703389985
+reincidencia,Random forest,não volta,roc,0.10043419828388297,0.36459307335496766
+reincidencia,Random forest,não volta,roc,0.10250180915951618,0.37049667235025574
+reincidencia,Random forest,não volta,roc,0.10493125193838519,0.3759235832279119
+reincidencia,Random forest,não volta,roc,0.10689548227023674,0.38241387529105475
+reincidencia,Random forest,não volta,roc,0.10896309314586995,0.38824413765286103
+reincidencia,Random forest,não volta,roc,0.11103070402150315,0.3938727242725923
+reincidencia,Random forest,não volta,roc,0.11289155380957304,0.4004363529692169
+reincidencia,Random forest,não volta,roc,0.11547606740411455,0.40571659057990944
+reincidencia,Random forest,não volta,roc,0.11790551018298356,0.4120968776928295
+reincidencia,Random forest,não volta,roc,0.11976635997105345,0.4188071796564179
+reincidencia,Random forest,não volta,roc,0.12229918329370412,0.4246557761765946
+reincidencia,Random forest,não volta,roc,0.12421172335366484,0.43085272170581007
+reincidencia,Random forest,não volta,roc,0.12648609531686136,0.43655464495902313
+reincidencia,Random forest,não volta,roc,0.1289672283676212,0.4419448875199384
+reincidencia,Random forest,não volta,roc,0.13139667114649023,0.4478301523568561
+reincidencia,Random forest,não volta,roc,0.13330921120645095,0.4530553874924372
+reincidencia,Random forest,não volta,roc,0.13568696371342914,0.45949067708046865
+reincidencia,Random forest,não volta,roc,0.13811640649229814,0.4647342463744202
+reincidencia,Random forest,não volta,roc,0.14054584927116717,0.47067451368644925
+reincidencia,Random forest,não volta,roc,0.1431820531375995,0.4768714592156647
+reincidencia,Random forest,não volta,roc,0.14555980564457768,0.48277505821095285
+reincidencia,Random forest,não volta,roc,0.14793755815155588,0.4877436151293475
+reincidencia,Random forest,não volta,roc,0.14990178848340743,0.4934088700658196
+reincidencia,Random forest,não volta,roc,0.15269306316551226,0.49887244926021673
+reincidencia,Random forest,não volta,roc,0.15563940866328957,0.5044460334048365
+reincidencia,Random forest,não volta,roc,0.15786209035459525,0.5099462809159746
+reincidencia,Random forest,não volta,roc,0.1608084358523726,0.5155565333773353
+reincidencia,Random forest,não volta,roc,0.16328956890313243,0.5208734393047687
+reincidencia,Random forest,não volta,roc,0.1666494365760364,0.5272170581009479
+reincidencia,Random forest,não volta,roc,0.16980254316137702,0.5332123278880883
+reincidencia,Random forest,não volta,roc,0.17290395947482684,0.5391159268833764
+reincidencia,Random forest,não volta,roc,0.17616044660394914,0.5450928625121464
+reincidencia,Random forest,não volta,roc,0.17931355318928976,0.5513814788332142
+reincidencia,Random forest,não volta,roc,0.18251835004652125,0.557871770896357
+reincidencia,Random forest,não volta,roc,0.1855163858161894,0.5638670406834975
+reincidencia,Random forest,não volta,roc,0.1900134394706916,0.5704856718552335
+reincidencia,Random forest,não volta,roc,0.19373513904683137,0.5759125827328897
+reincidencia,Random forest,não volta,roc,0.19678486508839035,0.5816145059861028
+reincidencia,Random forest,não volta,roc,0.199937971673731,0.5877014465650954
+reincidencia,Random forest,não volta,roc,0.20396981288121577,0.594100067836386
+reincidencia,Random forest,não volta,roc,0.208156724904373,0.5997286544561172
+reincidencia,Random forest,não volta,roc,0.2112581412178228,0.6054305777093303
+reincidencia,Random forest,não volta,roc,0.21528998242530756,0.6114441816548412
+reincidencia,Random forest,não volta,roc,0.21937351390468313,0.6158260455053811
+reincidencia,Random forest,não volta,roc,0.22278507184947793,0.6210512806409622
+reincidencia,Random forest,não volta,roc,0.2256280368034736,0.6262948499349137
+reincidencia,Random forest,não volta,roc,0.22883283366070506,0.6316117558623472
+reincidencia,Random forest,não volta,roc,0.23276129432440815,0.6363419687219258
+reincidencia,Random forest,não volta,roc,0.2362762328129846,0.6414755330656546
+reincidencia,Random forest,não volta,roc,0.23994624211723353,0.6472141246356086
+reincidencia,Random forest,não volta,roc,0.24284089734312003,0.652769374621858
+reincidencia,Random forest,não volta,roc,0.24651090664736897,0.6581962854995141
+reincidencia,Random forest,não volta,roc,0.2496640132327096,0.663494857268577
+reincidencia,Random forest,não volta,roc,0.25317895172128607,0.6684817483453422
+reincidencia,Random forest,não volta,roc,0.25653881939419,0.6746603597161872
+reincidencia,Random forest,não volta,roc,0.2601054481546573,0.6799405973268797
+reincidencia,Random forest,não volta,roc,0.2634653158275613,0.6853675082045358
+reincidencia,Random forest,não volta,roc,0.26692856404424686,0.691271107199824
+reincidencia,Random forest,não volta,roc,0.27101209552362243,0.6970280329281484
+reincidencia,Random forest,não volta,roc,0.2741135118370723,0.7020882606383954
+reincidencia,Random forest,não volta,roc,0.2783004238602295,0.7080651962671654
+reincidencia,Random forest,não volta,roc,0.28197043316447845,0.7126304017014099
+reincidencia,Random forest,não volta,roc,0.28626072573141736,0.7187906789138845
+reincidencia,Random forest,não volta,roc,0.2902925669389021,0.7248042828593954
+reincidencia,Random forest,não volta,roc,0.2941693373307144,0.7310195625469813
+reincidencia,Random forest,não volta,roc,0.29789103690685415,0.7359697853070055
+reincidencia,Random forest,não volta,roc,0.30166442675488475,0.7409750105421411
+reincidencia,Random forest,não volta,roc,0.3053344360591337,0.7466952679537245
+reincidencia,Random forest,não volta,roc,0.30941796753850925,0.7516088223970079
+reincidencia,Random forest,não volta,roc,0.31329473793032153,0.7565407109986616
+reincidencia,Random forest,não volta,roc,0.3178951721286054,0.7618026144509836
+reincidencia,Random forest,não volta,roc,0.32172025224852685,0.766679500577526
+reincidencia,Random forest,não volta,roc,0.3254936420965574,0.7716847258126616
+reincidencia,Random forest,não volta,roc,0.3293704124883697,0.7762315970885356
+reincidencia,Random forest,não volta,roc,0.3340225369585444,0.7805034559888528
+reincidencia,Random forest,não volta,roc,0.3381577587098108,0.7858753643913976
+reincidencia,Random forest,não volta,roc,0.3421895999172956,0.7903122307170489
+reincidencia,Random forest,não volta,roc,0.3465832730280161,0.7943824138752911
+reincidencia,Random forest,não volta,roc,0.35051173369171923,0.7992593000018334
+reincidencia,Random forest,não volta,roc,0.3547503359867673,0.8043561960288212
+reincidencia,Random forest,não volta,roc,0.3587304869223612,0.8094714262141797
+reincidencia,Random forest,não volta,roc,0.3629690892174093,0.8141283024402765
+reincidencia,Random forest,não volta,roc,0.367621213687584,0.8188585152998552
+reincidencia,Random forest,não volta,roc,0.37216995761397703,0.823955411326843
+reincidencia,Random forest,não volta,roc,0.3766670112684793,0.8281906019104193
+reincidencia,Random forest,não volta,roc,0.38147420655432646,0.8328108098197752
+reincidencia,Random forest,não volta,roc,0.3855577380337021,0.8370460004033515
+reincidencia,Random forest,não volta,roc,0.3907267652227851,0.8416295399959665
+reincidencia,Random forest,não volta,roc,0.3952238188772873,0.8461030746383588
+reincidencia,Random forest,não volta,roc,0.4005996071539336,0.849898245421044
+reincidencia,Random forest,não volta,roc,0.4052517316241083,0.8537850869955814
+reincidencia,Random forest,não volta,roc,0.4098004755505014,0.8581852850044919
+reincidencia,Random forest,não volta,roc,0.41481443192391193,0.8624204755880681
+reincidencia,Random forest,não volta,roc,0.41905303421896,0.8657022899363804
+reincidencia,Random forest,não volta,roc,0.4235500878734622,0.8694607924023248
+reincidencia,Random forest,não volta,roc,0.4282022123436369,0.87325596318501
+reincidencia,Random forest,não volta,roc,0.43321616871704743,0.8768311240672497
+reincidencia,Random forest,não volta,roc,0.43838519590613045,0.8800762700988212
+reincidencia,Random forest,não volta,roc,0.4428822495606327,0.8835230918724676
+reincidencia,Random forest,não volta,roc,0.44830972810916986,0.8875382725555984
+reincidencia,Random forest,não volta,roc,0.45280678176367206,0.8911867700713199
+reincidencia,Random forest,não volta,roc,0.4577690478651918,0.8945052527363732
+reincidencia,Random forest,não volta,roc,0.462886384782384,0.8978604037181673
+reincidencia,Random forest,não volta,roc,0.467435128708777,0.9012522230167024
+reincidencia,Random forest,não volta,roc,0.47265584616975087,0.9044973690482738
+reincidencia,Random forest,não volta,roc,0.4778248733588339,0.9075408393377702
+reincidencia,Random forest,não volta,roc,0.4832006616354802,0.9108959903195644
+reincidencia,Random forest,não volta,roc,0.48878321099968985,0.9138477898172085
+reincidencia,Random forest,não volta,roc,0.4948826630828078,0.9171112700071503
+reincidencia,Random forest,não volta,roc,0.500310141631345,0.9202830794052399
+reincidencia,Random forest,não volta,roc,0.5059960715393363,0.9237115670205159
+reincidencia,Random forest,não volta,roc,0.5116303111754368,0.9267550373100123
+reincidencia,Random forest,não volta,roc,0.5175746924428822,0.9293951561153585
+reincidencia,Random forest,não volta,roc,0.5223818877287294,0.9323286214546321
+reincidencia,Random forest,não volta,roc,0.5277576760053758,0.935390425902499
+reincidencia,Random forest,não volta,roc,0.5326165615631139,0.9383788937168839
+reincidencia,Random forest,não volta,roc,0.5381991109273235,0.9409090075720075
+reincidencia,Random forest,não volta,roc,0.5439367311072056,0.9435124580606127
+reincidencia,Random forest,não volta,roc,0.5497777318308694,0.946152576865959
+reincidencia,Random forest,não volta,roc,0.556290706089114,0.9487560273545643
+reincidencia,Random forest,não volta,roc,0.5628553706192495,0.9512678070513173
+reincidencia,Random forest,não volta,roc,0.5692649643337124,0.9536695817978476
+reincidencia,Random forest,não volta,roc,0.5748992039698129,0.9559613515941551
+reincidencia,Random forest,não volta,roc,0.5814121782280575,0.958509799607649
+reincidencia,Random forest,não volta,roc,0.5875633205830663,0.961259923363218
+reincidencia,Random forest,não volta,roc,0.5935077018505117,0.9637717030599711
+reincidencia,Random forest,não volta,roc,0.6006409593714463,0.966320151073465
+reincidencia,Random forest,não volta,roc,0.6072573141734725,0.9687769282951066
+reincidencia,Random forest,não volta,roc,0.6135635273441539,0.9712703738334891
+reincidencia,Random forest,não volta,roc,0.6210069264964334,0.9735621436297967
+reincidencia,Random forest,não volta,roc,0.6274165202108963,0.9757805767926223
+reincidencia,Random forest,não volta,roc,0.6341362555567043,0.9778340025301139
+reincidencia,Random forest,não volta,roc,0.6420965574278921,0.9799240965843463
+reincidencia,Random forest,não volta,roc,0.6490747441331541,0.9820508589553196
+reincidencia,Random forest,não volta,roc,0.6566732141011061,0.9841042846928112
+reincidencia,Random forest,não volta,roc,0.6653571797787656,0.9861027079551913
+reincidencia,Random forest,não volta,roc,0.6746097384472243,0.9881561336926828
+reincidencia,Random forest,não volta,roc,0.6843275095627003,0.9898612104211356
+reincidencia,Random forest,não volta,roc,0.6933216168717048,0.9916396237830702
+reincidencia,Random forest,não volta,roc,0.7028843171715083,0.9931613589278184
+reincidencia,Random forest,não volta,roc,0.7152382921534167,0.9948114331811598
+reincidencia,Random forest,não volta,roc,0.7290395947482684,0.9960948242670921
+reincidencia,Random forest,não volta,roc,0.7452186498500982,0.9973598811946538
+reincidencia,Random forest,não volta,roc,0.7701850511733692,0.9983682599050291
+reincidencia,Random forest,não volta,roc,0.7978910369068541,0.9989366188145133
+reincidencia,Random forest,não volta,roc,0.8339708466866536,0.9994866435656271
+reincidencia,Random forest,não volta,roc,0.8707226300010338,0.9996883193077022
+reincidencia,Random forest,não volta,roc,0.9088183603845756,0.9998349925746659
+reincidencia,Random forest,não volta,roc,0.94582859505841,0.9999816658416295
+reincidencia,Random forest,não volta,roc,0.9734828905200041,1.0
+reincidencia,Random forest,não volta,roc,1.0,1.0
+reincidencia,Random forest,não volta,pr,0.0,1.0
+reincidencia,Random forest,não volta,pr,0.0059402673120290414,0.9788519637462235
+reincidencia,Random forest,não volta,pr,0.012412225216801423,0.9671428571428572
+reincidencia,Random forest,não volta,pr,0.018700841537869203,0.9577464788732394
+reincidencia,Random forest,não volta,pr,0.025062794492418824,0.9592982456140351
+reincidencia,Random forest,não volta,pr,0.031149735071411548,0.9571830985915493
+reincidencia,Random forest,não volta,pr,0.03727334396714519,0.9544600938967136
+reincidencia,Random forest,não volta,pr,0.04341528702124929,0.9533011272141707
+reincidencia,Random forest,não volta,pr,0.04961223255046477,0.9528169014084507
+reincidencia,Random forest,não volta,pr,0.05553416570412335,0.9528153507392262
+reincidencia,Random forest,não volta,pr,0.06160277212474562,0.9504950495049505
+reincidencia,Random forest,não volta,pr,0.06818473497974076,0.9479989803721641
+reincidencia,Random forest,não volta,pr,0.07460169040940176,0.9487059920727442
+reincidencia,Random forest,não volta,pr,0.08092697504721046,0.9480240549828178
+reincidencia,Random forest,não volta,pr,0.08763727701079882,0.9472849782005549
+reincidencia,Random forest,não volta,pr,0.09442091560786903,0.9470393527031997
+reincidencia,Random forest,não volta,pr,0.10063619529545496,0.9450757575757576
+reincidencia,Random forest,não volta,pr,0.10697981409163412,0.9435640362225097
+reincidencia,Random forest,não volta,pr,0.11328676457107237,0.9432147763700198
+reincidencia,Random forest,não volta,pr,0.11952037841702877,0.9427331887201735
+reincidencia,Random forest,não volta,pr,0.12557065067928055,0.9423500275178867
+reincidencia,Random forest,não volta,pr,0.13167592541664375,0.9412844036697248
+reincidencia,Random forest,não volta,pr,0.13816621747978658,0.9410589410589411
+reincidencia,Random forest,não volta,pr,0.1440331481583338,0.939712918660287
+reincidencia,Random forest,não volta,pr,0.14988174467851054,0.9381455129676383
+reincidencia,Random forest,não volta,pr,0.1554919971398713,0.9361960481289325
+reincidencia,Random forest,não volta,pr,0.1613955961351594,0.9356930272108843
+reincidencia,Random forest,não volta,pr,0.1671341877051134,0.9342078294732528
+reincidencia,Random forest,não volta,pr,0.17276277432484463,0.9325086590796635
+reincidencia,Random forest,não volta,pr,0.17910639312102378,0.9314454614797865
+reincidencia,Random forest,não volta,pr,0.18484498469097776,0.9295592845288586
+reincidencia,Random forest,não volta,pr,0.1905102396274499,0.9277678571428571
+reincidencia,Random forest,não volta,pr,0.19659718020644262,0.9271139546947951
+reincidencia,Random forest,não volta,pr,0.20259244999358306,0.926081126382836
+reincidencia,Random forest,não volta,pr,0.20926608364043048,0.9256345795150434
+reincidencia,Random forest,não volta,pr,0.21516968263571862,0.9246769618657422
+reincidencia,Random forest,não volta,pr,0.2213116256898227,0.923777454656769
+reincidencia,Random forest,não volta,pr,0.22763691032763142,0.9227110582639715
+reincidencia,Random forest,não volta,pr,0.23399886328218103,0.9221154540856874
+reincidencia,Random forest,não volta,pr,0.24036081623673064,0.9212283044058746
+reincidencia,Random forest,não volta,pr,0.2470344498835781,0.9202923297588963
+reincidencia,Random forest,não volta,pr,0.2536347468969437,0.9194470291107271
+reincidencia,Random forest,não volta,pr,0.26030838054379113,0.9187265432897632
+reincidencia,Random forest,não volta,pr,0.26676200429019303,0.9186185996590693
+reincidencia,Random forest,não volta,pr,0.2728856131859267,0.9176891300326777
+reincidencia,Random forest,não volta,pr,0.2798892616834424,0.9171522979873836
+reincidencia,Random forest,não volta,pr,0.2859578681040647,0.9166617690273289
+reincidencia,Random forest,não volta,pr,0.2924114918504666,0.9154517277006085
+reincidencia,Random forest,não volta,pr,0.29923179876427775,0.9152646926873037
+reincidencia,Random forest,não volta,pr,0.3060521056780888,0.9144844965487017
+reincidencia,Random forest,não volta,pr,0.3125240635828612,0.9139456329419334
+reincidencia,Random forest,não volta,pr,0.3189960214876336,0.9132853918429479
+reincidencia,Random forest,não volta,pr,0.32590799919329705,0.9127599486521181
+reincidencia,Random forest,não volta,pr,0.3329849843242946,0.9125257498869517
+reincidencia,Random forest,não volta,pr,0.34015364024714445,0.9123678387017458
+reincidencia,Random forest,não volta,pr,0.34845901398896284,0.9117336659311139
+reincidencia,Random forest,não volta,pr,0.3562326971380379,0.9113080999953098
+reincidencia,Random forest,não volta,pr,0.36367636543644466,0.9109529276693455
+reincidencia,Random forest,não volta,pr,0.3726417688795996,0.9103735554958344
+reincidencia,Random forest,não volta,pr,0.38045212034541553,0.9098123465450719
+reincidencia,Random forest,não volta,pr,0.38921584804649545,0.9092427616926503
+reincidencia,Random forest,não volta,pr,0.39860293713217093,0.9093228491363085
+reincidencia,Random forest,não volta,pr,0.4066883009735438,0.9080191575586393
+reincidencia,Random forest,não volta,pr,0.41497534055699176,0.9080113932683436
+reincidencia,Random forest,não volta,pr,0.42295069944814184,0.9077280239238216
+reincidencia,Random forest,não volta,pr,0.4314944172487762,0.9071461609620721
+reincidencia,Random forest,não volta,pr,0.4397264543571127,0.9062193002342628
+reincidencia,Random forest,não volta,pr,0.44828850631611755,0.9057603259862937
+reincidencia,Random forest,não volta,pr,0.45650220926608365,0.9052206791245546
+reincidencia,Random forest,não volta,pr,0.46420255578167685,0.9047670097198399
+reincidencia,Random forest,não volta,pr,0.4724529270483838,0.903985125938399
+reincidencia,Random forest,não volta,pr,0.4797315879214565,0.9035845016921058
+reincidencia,Random forest,não volta,pr,0.48737693196193826,0.902985835116682
+reincidencia,Random forest,não volta,pr,0.494820600260345,0.9025214018191546
+reincidencia,Random forest,não volta,pr,0.5018609170746017,0.9017327711160891
+reincidencia,Random forest,não volta,pr,0.508607887354931,0.9011206756537274
+reincidencia,Random forest,não volta,pr,0.5149698403094806,0.9004873044370352
+reincidencia,Random forest,não volta,pr,0.5213501274224007,0.8999018956296085
+reincidencia,Random forest,não volta,pr,0.5275470729516162,0.8991032090741493
+reincidencia,Random forest,não volta,pr,0.5344590506572796,0.8983635859348517
+reincidencia,Random forest,não volta,pr,0.5410043451955338,0.8976909738066989
+reincidencia,Random forest,não volta,pr,0.5479529912179382,0.8969957081545065
+reincidencia,Random forest,não volta,pr,0.5549933080321948,0.896360782920257
+reincidencia,Random forest,não volta,pr,0.5621436297966742,0.8957085682568432
+reincidencia,Random forest,não volta,pr,0.5691656124525604,0.8944851034403273
+reincidencia,Random forest,não volta,pr,0.5749958748143666,0.8936061089582858
+reincidencia,Random forest,não volta,pr,0.5811928203435821,0.8928571428571429
+reincidencia,Random forest,não volta,pr,0.5882148029994683,0.8922353857277935
+reincidencia,Random forest,não volta,pr,0.5949251049630566,0.8913336080208762
+reincidencia,Random forest,não volta,pr,0.6011220504922722,0.8902495316191045
+reincidencia,Random forest,não volta,pr,0.6074106668133399,0.8894437285223368
+reincidencia,Random forest,não volta,pr,0.6132775974918871,0.888469813275253
+reincidencia,Random forest,não volta,pr,0.6186678400528024,0.887392836480303
+reincidencia,Random forest,não volta,pr,0.6244247657811268,0.8869039868753418
+reincidencia,Random forest,não volta,pr,0.6300350182424875,0.886401155592241
+reincidencia,Random forest,não volta,pr,0.6352785875364392,0.8852157473877833
+reincidencia,Random forest,não volta,pr,0.640613827622243,0.8845374917725685
+reincidencia,Random forest,não volta,pr,0.6462424142419743,0.8837407546696753
+reincidencia,Random forest,não volta,pr,0.6516876592780009,0.883478736360699
+reincidencia,Random forest,não volta,pr,0.6569678968886933,0.8828253960432629
+reincidencia,Random forest,não volta,pr,0.6622848028161267,0.8825340206689306
+reincidencia,Random forest,não volta,pr,0.6672350255761509,0.8817201695941853
+reincidencia,Random forest,não volta,pr,0.6724419265533615,0.881298507821323
+reincidencia,Random forest,não volta,pr,0.6780338448563519,0.880859375
+reincidencia,Random forest,não volta,pr,0.6830390700914875,0.8802542352857784
+reincidencia,Random forest,não volta,pr,0.6883559760189208,0.8798715755431089
+reincidencia,Random forest,não volta,pr,0.6936178794712429,0.8793231684641131
+reincidencia,Random forest,não volta,pr,0.6987331096566012,0.878599257671116
+reincidencia,Random forest,não volta,pr,0.7039950131089232,0.8782507261956497
+reincidencia,Random forest,não volta,pr,0.7089452358689474,0.8773227453204765
+reincidencia,Random forest,não volta,pr,0.7139137927873421,0.8767280587202233
+reincidencia,Random forest,não volta,pr,0.719487376931962,0.8762140799785653
+reincidencia,Random forest,não volta,pr,0.7245476046422089,0.8757090941322461
+reincidencia,Random forest,não volta,pr,0.7297361714610491,0.8753656337284743
+reincidencia,Random forest,não volta,pr,0.7345213867957392,0.8746425062766073
+reincidencia,Random forest,não volta,pr,0.7393799387639111,0.8739029622727371
+reincidencia,Random forest,não volta,pr,0.7445501714243807,0.8734836100834552
+reincidencia,Random forest,não volta,pr,0.7493720550758117,0.8729070562104904
+reincidencia,Random forest,não volta,pr,0.7542306070439836,0.8722515531242712
+reincidencia,Random forest,não volta,pr,0.7588324807949691,0.8714024043623808
+reincidencia,Random forest,não volta,pr,0.7637093669215115,0.8708969266150951
+reincidencia,Random forest,não volta,pr,0.768549584731313,0.8703027031516007
+reincidencia,Random forest,não volta,pr,0.7731514584822984,0.8696100468108799
+reincidencia,Random forest,não volta,pr,0.7777349980749134,0.8687816167284494
+reincidencia,Random forest,não volta,pr,0.7823735401426397,0.8680254673419987
+reincidencia,Random forest,não volta,pr,0.787085418843848,0.8672902482878442
+reincidencia,Random forest,não volta,pr,0.7917422950699449,0.8666439222139718
+reincidencia,Random forest,não volta,pr,0.7960691564453733,0.865664500179433
+reincidencia,Random forest,não volta,pr,0.8008543717800635,0.8652272952362088
+reincidencia,Random forest,não volta,pr,0.8054379113726784,0.864562218329955
+reincidencia,Random forest,não volta,pr,0.8101131217571458,0.8639189770461033
+reincidencia,Random forest,não volta,pr,0.8147149955081312,0.8633405218472537
+reincidencia,Random forest,não volta,pr,0.8190785252003007,0.8626182660745317
+reincidencia,Random forest,não volta,pr,0.8237537355847679,0.8619829637019415
+reincidencia,Random forest,não volta,pr,0.8280439286434557,0.8611360039659084
+reincidencia,Random forest,não volta,pr,0.8322791192270319,0.8602262606355764
+reincidencia,Random forest,não volta,pr,0.8368626588196468,0.8596045197740113
+reincidencia,Random forest,não volta,pr,0.84096951029463,0.858664520114566
+reincidencia,Random forest,não volta,pr,0.8454063766202813,0.8580067731011127
+reincidencia,Random forest,não volta,pr,0.8493482206699301,0.8568733353063036
+reincidencia,Random forest,não volta,pr,0.8534550721449132,0.8559345407741105
+reincidencia,Random forest,não volta,pr,0.8577452652036008,0.8551739265541887
+reincidencia,Random forest,não volta,pr,0.8618337825202134,0.8542999418435592
+reincidencia,Random forest,não volta,pr,0.8659773023119374,0.8533822360338224
+reincidencia,Random forest,não volta,pr,0.8700658196285499,0.8524978892341962
+reincidencia,Random forest,não volta,pr,0.8741910052619034,0.8516137098358606
+reincidencia,Random forest,não volta,pr,0.8780411785197001,0.8503977555224093
+reincidencia,Random forest,não volta,pr,0.8820013567277194,0.849451733088482
+reincidencia,Random forest,não volta,pr,0.8859432007773683,0.848394402795091
+reincidencia,Random forest,não volta,pr,0.8900683864107218,0.847538407821229
+reincidencia,Random forest,não volta,pr,0.8940652329354821,0.8466145833333333
+reincidencia,Random forest,não volta,pr,0.8978237354014263,0.8454619222734414
+reincidencia,Random forest,não volta,pr,0.9018389160845571,0.8444753467930229
+reincidencia,Random forest,não volta,pr,0.905579084392131,0.8433300892963854
+reincidencia,Random forest,não volta,pr,0.9092092477494821,0.8421240320608613
+reincidencia,Random forest,não volta,pr,0.912912747740315,0.841026940292205
+reincidencia,Random forest,não volta,pr,0.9163595695139615,0.8396216906329794
+reincidencia,Random forest,não volta,pr,0.9199713987129421,0.8384380169432052
+reincidencia,Random forest,não volta,pr,0.9236382303870341,0.8373306739798886
+reincidencia,Random forest,não volta,pr,0.9270667180023101,0.8359785735542109
+reincidencia,Random forest,não volta,pr,0.9307152155180316,0.8347969084032232
+reincidencia,Random forest,não volta,pr,0.93423537392516,0.833595079178118
+reincidencia,Random forest,não volta,pr,0.9380672130245861,0.832587505898817
+reincidencia,Random forest,não volta,pr,0.941294024897787,0.8311101758021174
+reincidencia,Random forest,não volta,pr,0.9447041783546927,0.8298091633786939
+reincidencia,Random forest,não volta,pr,0.9479126560695231,0.8283452960779287
+reincidencia,Random forest,não volta,pr,0.9508644555671671,0.8266732550169756
+reincidencia,Random forest,não volta,pr,0.9539445941734045,0.8251030764351411
+reincidencia,Random forest,não volta,pr,0.9567863887208258,0.8233957620031872
+reincidencia,Random forest,não volta,pr,0.9600682030691381,0.8221081386586285
+reincidencia,Random forest,não volta,pr,0.9634966906844141,0.8208813008638061
+reincidencia,Random forest,não volta,pr,0.9665034926571696,0.8193093158434614
+reincidencia,Random forest,não volta,pr,0.9694919604715545,0.8177502165037733
+reincidencia,Random forest,não volta,pr,0.9725170966026805,0.8162499038239593
+reincidencia,Random forest,não volta,pr,0.975248886199879,0.8144694533762058
+reincidencia,Random forest,não volta,pr,0.978035678272189,0.8127771090762269
+reincidencia,Random forest,não volta,pr,0.9805657921273124,0.8109136671013131
+reincidencia,Random forest,não volta,pr,0.9832425792493995,0.8091767759068139
+reincidencia,Random forest,não volta,pr,0.9856993564710412,0.8072401315295566
+reincidencia,Random forest,não volta,pr,0.9880094604257191,0.8053110569810362
+reincidencia,Random forest,não volta,pr,0.989916212896247,0.8030251200975653
+reincidencia,Random forest,não volta,pr,0.9920063069504794,0.8008732978093547
+reincidencia,Random forest,não volta,pr,0.9936380470454503,0.7983383908316884
+reincidencia,Random forest,não volta,pr,0.9952331188236804,0.7958217270194986
+reincidencia,Random forest,não volta,pr,0.9964981757512421,0.7930546436127526
+reincidencia,Random forest,não volta,pr,0.997488220303247,0.7900958466453674
+reincidencia,Random forest,não volta,pr,0.9980565792127313,0.786821033156997
+reincidencia,Random forest,não volta,pr,0.9985332673303632,0.7834373831237953
+reincidencia,Random forest,não volta,pr,0.9988999504977724,0.779832534173048
+reincidencia,Random forest,não volta,pr,0.9992299653484407,0.7763232864224261
+reincidencia,Random forest,não volta,pr,0.9994499752488862,0.7726969907440219
+reincidencia,Random forest,não volta,pr,0.9995783143574795,0.768981226815611
+reincidencia,Random forest,não volta,pr,0.9996699851493317,0.7652201981643136
+reincidencia,Random forest,não volta,pr,0.9997066534660727,0.7614226665921913
+reincidencia,Random forest,não volta,pr,0.9997983242579249,0.757799363544142
+reincidencia,Random forest,não volta,pr,0.9999449975248886,0.7542733860706976
+reincidencia,Random forest,não volta,pr,0.9999633316832591,0.7505917648354068
+reincidencia,Random forest,não volta,pr,0.9999816658416295,0.7465881869824105
+reincidencia,Random forest,não volta,pr,1.0,0.7426474592887098
+reincidencia,Random forest,não volta,pr,1.0,0.738174829812286
+reincidencia,Random forest,volta,roc,0.0,0.0
+reincidencia,Random forest,volta,roc,0.0,0.026362038664323375
+reincidencia,Random forest,volta,roc,1.8334158370460003e-05,0.05334436059133671
+reincidencia,Random forest,volta,roc,0.00016500742533414003,0.09050966608084358
+reincidencia,Random forest,volta,roc,0.0003116806922978201,0.1291222991832937
+reincidencia,Random forest,volta,roc,0.0005133564343728801,0.1642716840690582
+reincidencia,Random forest,volta,roc,0.0010450470271162202,0.2016437506461284
+reincidencia,Random forest,volta,roc,0.0016317400949709404,0.22903959474826838
+reincidencia,Random forest,volta,roc,0.0026217846469757805,0.2546262793342293
+reincidencia,Random forest,volta,roc,0.0038868415745375207,0.27085702470795
+reincidencia,Random forest,volta,roc,0.005151898502099261,0.2845032564871291
+reincidencia,Random forest,volta,roc,0.006820306913811121,0.29659878010958335
+reincidencia,Random forest,volta,roc,0.008342042058559302,0.3065750025845136
+reincidencia,Random forest,volta,roc,0.010120455420493923,0.31556910989351805
+reincidencia,Random forest,volta,roc,0.011825532148946702,0.32533857128088495
+reincidencia,Random forest,volta,roc,0.013878957886438222,0.33459112994934354
+reincidencia,Random forest,volta,roc,0.015895715307188824,0.34317171508322136
+reincidencia,Random forest,volta,roc,0.017930806886309884,0.3508218753230642
+reincidencia,Random forest,volta,roc,0.019984232623801404,0.3577483717564354
+reincidencia,Random forest,volta,roc,0.022129329153145225,0.36581205417140494
+reincidencia,Random forest,volta,roc,0.024182754890636746,0.3725317895172129
+reincidencia,Random forest,volta,roc,0.026419522211832865,0.3789413832316758
+reincidencia,Random forest,volta,roc,0.028674623691399448,0.38638478238395535
+reincidencia,Random forest,volta,roc,0.031204737546522927,0.392587615010855
+reincidencia,Random forest,volta,roc,0.03362484645142365,0.39915227954099036
+reincidencia,Random forest,volta,roc,0.03620996278165851,0.4063889176057066
+reincidencia,Random forest,volta,roc,0.03868507416167061,0.41217822805747956
+reincidencia,Random forest,volta,roc,0.04147186623398053,0.4185361315000517
+reincidencia,Random forest,volta,roc,0.04403864840584493,0.4249457252145146
+reincidencia,Random forest,volta,roc,0.04629374988541151,0.4305799648506151
+reincidencia,Random forest,volta,roc,0.04871385879031223,0.4370929391088597
+reincidencia,Random forest,volta,roc,0.05118897017032433,0.44365760363899515
+reincidencia,Random forest,volta,roc,0.05381075481730011,0.45017057789723974
+reincidencia,Random forest,volta,roc,0.05645087362264635,0.45595988834901274
+reincidencia,Random forest,volta,roc,0.05905432411125167,0.461645818257004
+reincidencia,Random forest,volta,roc,0.06152943549126377,0.4672800578931045
+reincidencia,Random forest,volta,roc,0.06459123993913059,0.47213894345084256
+reincidencia,Random forest,volta,roc,0.06752470527840419,0.4775664219993797
+reincidencia,Random forest,volta,roc,0.07056817556790056,0.48237361728522693
+reincidencia,Random forest,volta,roc,0.0732082943732468,0.48826630828078155
+reincidencia,Random forest,volta,roc,0.07621509634600224,0.4939522381887729
+reincidencia,Random forest,volta,roc,0.07969858643638963,0.4996381680967642
+reincidencia,Random forest,volta,roc,0.08287039583447922,0.5050139563734105
+reincidencia,Random forest,volta,roc,0.08611554186605064,0.5111134084565285
+reincidencia,Random forest,volta,roc,0.0890673413636947,0.516747648092629
+reincidencia,Random forest,volta,roc,0.09240415818711842,0.5221234363692753
+reincidencia,Random forest,volta,roc,0.09546596263498525,0.5272924635583583
+reincidencia,Random forest,volta,roc,0.09872944282492713,0.5325131810193322
+reincidencia,Random forest,volta,roc,0.1020845938067213,0.5370619249457252
+reincidencia,Random forest,volta,roc,0.10545807894688594,0.5421275715910265
+reincidencia,Random forest,volta,roc,0.10875822745356874,0.547141527964437
+reincidencia,Random forest,volta,roc,0.11227838586069706,0.5515868913470485
+reincidencia,Random forest,volta,roc,0.11640357149405056,0.5571177504393673
+reincidencia,Random forest,volta,roc,0.11990539574280842,0.5615631138219787
+reincidencia,Random forest,volta,roc,0.12315054177437984,0.5667321410110617
+reincidencia,Random forest,volta,roc,0.1266523660231377,0.5717460973844722
+reincidencia,Random forest,volta,roc,0.1305025392809343,0.5762948413108653
+reincidencia,Random forest,volta,roc,0.1341327026382854,0.5807402046934766
+reincidencia,Random forest,volta,roc,0.13756119025356142,0.5851338778041972
+reincidencia,Random forest,volta,roc,0.14179638083713766,0.5901478341776077
+reincidencia,Random forest,volta,roc,0.14601323726234347,0.5946965781040008
+reincidencia,Random forest,volta,roc,0.14991841299525147,0.5993487025741755
+reincidencia,Random forest,volta,roc,0.15387859120327083,0.6045694200351494
+reincidencia,Random forest,volta,roc,0.15829712337055168,0.6091181639615424
+reincidencia,Random forest,volta,roc,0.16284399464642577,0.6143905716944071
+reincidencia,Random forest,volta,roc,0.16717085602185433,0.6184741031737827
+reincidencia,Random forest,volta,roc,0.17179106393121024,0.6232296081877391
+reincidencia,Random forest,volta,roc,0.1760262545147865,0.6277783521141321
+reincidencia,Random forest,volta,roc,0.181068148066663,0.6322754057686344
+reincidencia,Random forest,volta,roc,0.18568835597601893,0.6369792205106999
+reincidencia,Random forest,volta,roc,0.19043690299396807,0.6412178228057479
+reincidencia,Random forest,volta,roc,0.19560713565443777,0.645146283469451
+reincidencia,Random forest,volta,roc,0.2006306950479438,0.6494365760363899
+reincidencia,Random forest,volta,roc,0.2055442494912271,0.653365036700093
+reincidencia,Random forest,volta,roc,0.20952276185761692,0.6577587098108136
+reincidencia,Random forest,volta,roc,0.21408796729186147,0.6617388607464075
+reincidencia,Random forest,volta,roc,0.21923986579396074,0.6659257727695648
+reincidencia,Random forest,volta,roc,0.2237500687530939,0.6705778972397395
+reincidencia,Random forest,volta,roc,0.22829694002896797,0.6744546676315517
+reincidencia,Random forest,volta,roc,0.23321049447225126,0.6781763672076915
+reincidencia,Random forest,volta,roc,0.2381790513906459,0.6820531375995038
+reincidencia,Random forest,volta,roc,0.24344095484296793,0.6866535717977876
+reincidencia,Random forest,volta,roc,0.24824450433602846,0.6905303421896
+reincidencia,Random forest,volta,roc,0.2531030563042004,0.6946138736689755
+reincidencia,Random forest,volta,roc,0.258988321141118,0.6982838829732244
+reincidencia,Random forest,volta,roc,0.26393854390114224,0.7020572728212551
+reincidencia,Random forest,volta,roc,0.2689804374530187,0.7056755918536132
+reincidencia,Random forest,volta,roc,0.2749023706066773,0.7096557427892071
+reincidencia,Random forest,volta,roc,0.2811359844526337,0.7136875839966919
+reincidencia,Random forest,volta,roc,0.2872779275067378,0.7179778765636308
+reincidencia,Random forest,volta,roc,0.2918981354160937,0.7216478858678796
+reincidencia,Random forest,volta,roc,0.2978567368864932,0.7258347978910369
+reincidencia,Random forest,volta,roc,0.30289863043836973,0.7288845239325958
+reincidencia,Random forest,volta,roc,0.3085455512164714,0.7330197456838623
+reincidencia,Random forest,volta,roc,0.3145591551619823,0.7364829939005479
+reincidencia,Random forest,volta,roc,0.32002273435637935,0.7398428615734519
+reincidencia,Random forest,volta,roc,0.32530297196707186,0.7433061097901374
+reincidencia,Random forest,volta,roc,0.3314632491795464,0.7467693580068231
+reincidencia,Random forest,volta,roc,0.3364134719395706,0.7503359867672904
+reincidencia,Random forest,volta,roc,0.341730377867004,0.753489093352631
+reincidencia,Random forest,volta,roc,0.3471756229030306,0.7571074123849891
+reincidencia,Random forest,volta,roc,0.3526392020974277,0.7600020676108756
+reincidencia,Random forest,volta,roc,0.35843279614249307,0.7637237671870154
+reincidencia,Random forest,volta,roc,0.36363969711970373,0.767187015403701
+reincidencia,Random forest,volta,roc,0.3683332416625415,0.7711154760674042
+reincidencia,Random forest,volta,roc,0.3736868159067158,0.7743202729246356
+reincidencia,Random forest,volta,roc,0.37880204609207413,0.7771115476067404
+reincidencia,Random forest,volta,roc,0.38415562033624845,0.7804714152796444
+reincidencia,Random forest,volta,roc,0.38846414755330655,0.7846583273028016
+reincidencia,Random forest,volta,roc,0.3944777514988174,0.7886901685102864
+reincidencia,Random forest,volta,roc,0.4002346772271419,0.7917915848237361
+reincidencia,Random forest,volta,roc,0.40580826137176174,0.7960301871187843
+reincidencia,Random forest,volta,roc,0.4122068826430523,0.8000103380543782
+reincidencia,Random forest,volta,roc,0.41834882569715637,0.8031634446397188
+reincidencia,Random forest,volta,roc,0.424032414791999,0.8062131706812777
+reincidencia,Random forest,volta,roc,0.4294409915112847,0.8099348702574175
+reincidencia,Random forest,volta,roc,0.4359312835744275,0.8144319239119198
+reincidencia,Random forest,volta,roc,0.4419998899950498,0.8174299596815879
+reincidencia,Random forest,volta,roc,0.448545184533304,0.8206864468107102
+reincidencia,Random forest,volta,roc,0.4546871275874081,0.8237878631241601
+reincidencia,Random forest,volta,roc,0.4608657389582531,0.8269926599813915
+reincidencia,Random forest,volta,roc,0.4667143354784299,0.8301457665667321
+reincidencia,Random forest,volta,roc,0.47269127110719983,0.8333505634239636
+reincidencia,Random forest,volta,roc,0.4789432191115267,0.8367104310968676
+reincidencia,Random forest,volta,roc,0.4843334616724419,0.8391915641476274
+reincidencia,Random forest,volta,roc,0.4899070458170618,0.8419311485578415
+reincidencia,Random forest,volta,roc,0.4954439616449407,0.8443605913367105
+reincidencia,Random forest,volta,roc,0.5011092165814128,0.8472552465625969
+reincidencia,Random forest,volta,roc,0.5064811249839576,0.8500982115165926
+reincidencia,Random forest,volta,roc,0.5119997066534661,0.8520107515765533
+reincidencia,Random forest,volta,roc,0.5171332709971949,0.8544401943554223
+reincidencia,Random forest,volta,roc,0.5229268650422603,0.8568179468624005
+reincidencia,Random forest,volta,roc,0.5291421447298462,0.8594541507288328
+reincidencia,Random forest,volta,roc,0.5351557486753571,0.8618835935077018
+reincidencia,Random forest,volta,roc,0.5403443154941973,0.8643130362865709
+reincidencia,Random forest,volta,roc,0.546871275874081,0.8666907887935491
+reincidencia,Random forest,volta,roc,0.5520415085345507,0.8686033288535098
+reincidencia,Random forest,volta,roc,0.5580001100049502,0.8709810813604879
+reincidencia,Random forest,volta,roc,0.563372018407495,0.8735139046831386
+reincidencia,Random forest,volta,roc,0.5690006050272263,0.8756848961025535
+reincidencia,Random forest,volta,roc,0.5752708871899236,0.8776491264344051
+reincidencia,Random forest,volta,roc,0.5811194837101002,0.8802336400289466
+reincidencia,Random forest,volta,roc,0.5877747831985772,0.8819911092732348
+reincidencia,Random forest,volta,roc,0.5941734044698678,0.8844205520521038
+reincidencia,Random forest,volta,roc,0.5994719762389308,0.887108446190427
+reincidencia,Random forest,volta,roc,0.6060906074106668,0.888917605706606
+reincidencia,Random forest,volta,roc,0.6116275232385457,0.8909335263103484
+reincidencia,Random forest,volta,roc,0.6175311222338339,0.8931045177297633
+reincidencia,Random forest,volta,roc,0.6239847459802358,0.8950687480616148
+reincidencia,Random forest,volta,roc,0.6294299910162624,0.8974981908404838
+reincidencia,Random forest,volta,roc,0.6353702583282914,0.8995141114442262
+reincidencia,Random forest,volta,roc,0.6414571989072841,0.901685102863641
+reincidencia,Random forest,volta,roc,0.647470802852795,0.9035459526517109
+reincidencia,Random forest,volta,roc,0.6535394092734172,0.9054068024397808
+reincidencia,Random forest,volta,roc,0.6596080156940396,0.9078362452186498
+reincidencia,Random forest,volta,roc,0.6663549859743688,0.909903856094283
+reincidencia,Random forest,volta,roc,0.6718002310103954,0.9117130156104621
+reincidencia,Random forest,volta,roc,0.6787488770327998,0.9138840070298769
+reincidencia,Random forest,volta,roc,0.6846341418697175,0.9158999276336194
+reincidencia,Random forest,volta,roc,0.690354399281301,0.9181226093249251
+reincidencia,Random forest,volta,roc,0.6971747061951121,0.9203969812881215
+reincidencia,Random forest,volta,roc,0.7034083200410686,0.9226196629794273
+reincidencia,Random forest,volta,roc,0.7090735749775406,0.9247906543988421
+reincidencia,Random forest,volta,roc,0.7152888546651266,0.9272200971777111
+reincidencia,Random forest,volta,roc,0.7221641640540492,0.9295461594127985
+reincidencia,Random forest,volta,roc,0.7285444511669692,0.9317171508322134
+reincidencia,Random forest,volta,roc,0.7353830922391508,0.9340432130673008
+reincidencia,Random forest,volta,roc,0.7424234090534074,0.9359040628553706
+reincidencia,Random forest,volta,roc,0.7481986689401023,0.9380750542747854
+reincidencia,Random forest,volta,roc,0.7546156243697633,0.9402977359660912
+reincidencia,Random forest,volta,roc,0.7612159213831289,0.9425721079292877
+reincidencia,Random forest,volta,roc,0.7675778743376785,0.9447947896205934
+reincidencia,Random forest,volta,roc,0.7745998569935647,0.9470174713118991
+reincidencia,Random forest,volta,roc,0.7805584584639642,0.9492401530032047
+reincidencia,Random forest,volta,roc,0.7885338173551143,0.951928047141528
+reincidencia,Random forest,volta,roc,0.796050822287003,0.954047348289052
+reincidencia,Random forest,volta,roc,0.8021744311827366,0.9561149591646853
+reincidencia,Random forest,volta,roc,0.809324752947216,0.9580791894965367
+reincidencia,Random forest,volta,roc,0.8152283519425041,0.9605603225472966
+reincidencia,Random forest,volta,roc,0.8213152925214968,0.9630931458699473
+reincidencia,Random forest,volta,roc,0.8287956291366445,0.9651090664736897
+reincidencia,Random forest,volta,roc,0.83658764644409,0.9678486508839036
+reincidencia,Random forest,volta,roc,0.8445080028601287,0.9701230228471002
+reincidencia,Random forest,volta,roc,0.8516216563078672,0.9725524656259692
+reincidencia,Random forest,volta,roc,0.859945364208056,0.9749302181329473
+reincidencia,Random forest,volta,roc,0.8693874557688429,0.9769978290085806
+reincidencia,Random forest,volta,roc,0.8771061364428065,0.9788069885247597
+reincidencia,Random forest,volta,roc,0.8867132354289277,0.9807712188566112
+reincidencia,Random forest,volta,roc,0.8947435967951891,0.9822185464695544
+reincidencia,Random forest,volta,roc,0.9025539482610051,0.9843895378889693
+reincidencia,Random forest,volta,roc,0.9102176264598574,0.9858368655019125
+reincidencia,Random forest,volta,roc,0.918412995251453,0.9873875736586375
+reincidencia,Random forest,volta,roc,0.927103386319051,0.9888349012715807
+reincidencia,Random forest,volta,roc,0.93583044570339,0.9903856094283056
+reincidencia,Random forest,volta,roc,0.9442641585538016,0.9921430786725938
+reincidencia,Random forest,volta,roc,0.9552096511009662,0.9935904062855371
+reincidencia,Random forest,volta,roc,0.9655317822635352,0.9953995658017161
+reincidencia,Random forest,volta,roc,0.9760189208514383,0.9971053447741135
+reincidencia,Random forest,volta,roc,0.9863960544891187,0.99875943347462
+reincidencia,Random forest,volta,roc,1.0,1.0
+reincidencia,Random forest,volta,pr,0.0,1.0
+reincidencia,Random forest,volta,pr,0.022950480719528585,1.0
+reincidencia,Random forest,volta,pr,0.043006306213170684,0.9987995198079231
+reincidencia,Random forest,volta,pr,0.06316551225059444,0.9983660130718954
+reincidencia,Random forest,volta,pr,0.08151555877183914,0.9981012658227848
+reincidencia,Random forest,volta,pr,0.09903856094283056,0.99429164504411
+reincidencia,Random forest,volta,pr,0.11682001447327613,0.9929701230228472
+reincidencia,Random forest,volta,pr,0.13522175126641167,0.9931662870159453
+reincidencia,Random forest,volta,pr,0.1533133464282022,0.992305118768819
+reincidencia,Random forest,volta,pr,0.17104310968675696,0.9910152740341419
+reincidencia,Random forest,volta,pr,0.1882559702264034,0.988599348534202
+reincidencia,Random forest,volta,pr,0.2049002377752507,0.9853343276162068
+reincidencia,Random forest,volta,pr,0.22169957613977048,0.9816891737239642
+reincidencia,Random forest,volta,pr,0.23756848961025534,0.9774564015312633
+reincidencia,Random forest,volta,pr,0.25286881008994105,0.9729514717581543
+reincidencia,Random forest,volta,pr,0.2668251835004652,0.9643190734167756
+reincidencia,Random forest,volta,pr,0.28005789310451773,0.9542092286016203
+reincidencia,Random forest,volta,pr,0.2923084875426445,0.9421859380206598
+reincidencia,Random forest,volta,pr,0.3045590819807712,0.9310998735777497
+reincidencia,Random forest,volta,pr,0.31541403907784554,0.9174560216508796
+reincidencia,Random forest,volta,pr,0.326527447534374,0.9061827571367093
+reincidencia,Random forest,volta,pr,0.33634859919363175,0.8929600658707287
+reincidencia,Random forest,volta,pr,0.3462214411247803,0.8799264319495533
+reincidencia,Random forest,volta,pr,0.35537061924945723,0.8665238215276028
+reincidencia,Random forest,volta,pr,0.36477824873358833,0.8548758328285887
+reincidencia,Random forest,volta,pr,0.3736172852269203,0.8426206574959197
+reincidencia,Random forest,volta,pr,0.38276646335159725,0.8317421094013254
+reincidencia,Random forest,volta,pr,0.3908301457665667,0.8197094535993061
+reincidencia,Random forest,volta,pr,0.39904889899720875,0.8087156924366227
+reincidencia,Random forest,volta,pr,0.4072676522278507,0.7983584963015503
+reincidencia,Random forest,volta,pr,0.4142458389331128,0.7863029827315542
+reincidencia,Random forest,volta,pr,0.4214307867259382,0.775811209439528
+reincidencia,Random forest,volta,pr,0.4298563010441435,0.7680088659032139
+reincidencia,Random forest,volta,pr,0.437919983459113,0.7597524885660479
+reincidencia,Random forest,volta,pr,0.446138736689755,0.7523535564853556
+reincidencia,Random forest,volta,pr,0.453737206657707,0.744339862630374
+reincidencia,Random forest,volta,pr,0.46066370309107824,0.7356777282483078
+reincidencia,Random forest,volta,pr,0.4681587925152486,0.7283474065138721
+reincidencia,Random forest,volta,pr,0.47420655432647574,0.7189655172413794
+reincidencia,Random forest,volta,pr,0.48071952858472033,0.7111722872218399
+reincidencia,Random forest,volta,pr,0.4871291222991833,0.7031786300552156
+reincidencia,Random forest,volta,pr,0.49405561873255455,0.6964949355097282
+reincidencia,Random forest,volta,pr,0.5002067610875633,0.6891959262160815
+reincidencia,Random forest,volta,pr,0.5065129742582446,0.6823816155988858
+reincidencia,Random forest,volta,pr,0.5134394706916159,0.6764966287543418
+reincidencia,Random forest,volta,pr,0.5194355422309521,0.6699333333333334
+reincidencia,Random forest,volta,pr,0.5256900651297426,0.6638814544030289
+reincidencia,Random forest,volta,pr,0.5317378269409697,0.6577365728900256
+reincidencia,Random forest,volta,pr,0.5372686860332886,0.6509676207177303
+reincidencia,Random forest,volta,pr,0.5432647575726248,0.6452603143418467
+reincidencia,Random forest,volta,pr,0.5485888555773804,0.6390293834296724
+reincidencia,Random forest,volta,pr,0.5536545022226816,0.6326265430275826
+reincidencia,Random forest,volta,pr,0.5592887418587822,0.6270646189510287
+reincidencia,Random forest,volta,pr,0.564509459319756,0.6215001138174369
+reincidencia,Random forest,volta,pr,0.5705572211309832,0.6166824962288396
+reincidencia,Random forest,volta,pr,0.5755194872325028,0.6110531803962461
+reincidencia,Random forest,volta,pr,0.5804817533340225,0.6057173678532902
+reincidencia,Random forest,volta,pr,0.5855990902512147,0.6005619168787107
+reincidencia,Random forest,volta,pr,0.5904579758089528,0.5955372504040457
+reincidencia,Random forest,volta,pr,0.5950067197353458,0.5902168897092755
+reincidencia,Random forest,volta,pr,0.6000206761087563,0.5855528652138822
+reincidencia,Random forest,volta,pr,0.6054998449291843,0.581455375756974
+reincidencia,Random forest,volta,pr,0.6097384472242324,0.5762860911622454
+reincidencia,Random forest,volta,pr,0.6146490230538613,0.5720126996344045
+reincidencia,Random forest,volta,pr,0.6187325545332368,0.5668418809489985
+reincidencia,Random forest,volta,pr,0.623539749819084,0.5626136840632433
+reincidencia,Random forest,volta,pr,0.6280368034735863,0.5582870008730414
+reincidencia,Random forest,volta,pr,0.6322237154967435,0.5534890035297312
+reincidencia,Random forest,volta,pr,0.6364106275199007,0.5492260338136236
+reincidencia,Random forest,volta,pr,0.6402357076398222,0.5446310790607686
+reincidencia,Random forest,volta,pr,0.644267548847307,0.5401516793066089
+reincidencia,Random forest,volta,pr,0.6482476997829009,0.5358714694697261
+reincidencia,Random forest,volta,pr,0.6517109479995865,0.5313105773282765
+reincidencia,Random forest,volta,pr,0.6565181432854337,0.527910553223326
+reincidencia,Random forest,volta,pr,0.6603949136772459,0.523842715978515
+reincidencia,Random forest,volta,pr,0.664633515972294,0.5199983823350993
+reincidencia,Random forest,volta,pr,0.6687687377235604,0.5162603248074698
+reincidencia,Random forest,volta,pr,0.6731107205623902,0.5127781059263634
+reincidencia,Random forest,volta,pr,0.6770908714979841,0.5092527797216391
+reincidencia,Random forest,volta,pr,0.6808125710741239,0.5054493821475171
+reincidencia,Random forest,volta,pr,0.6842758192908095,0.5016103974839907
+reincidencia,Random forest,volta,pr,0.6885661118577484,0.4984471468662301
+reincidencia,Random forest,volta,pr,0.692339501705779,0.4949009754655631
+reincidencia,Random forest,volta,pr,0.6959061304662463,0.49142210541684916
+reincidencia,Random forest,volta,pr,0.6992143078672594,0.48763518385003607
+reincidencia,Random forest,volta,pr,0.7031944588028533,0.484421180073354
+reincidencia,Random forest,volta,pr,0.7070195389227747,0.4812977233540941
+reincidencia,Random forest,volta,pr,0.7100175746924429,0.4776077885952712
+reincidencia,Random forest,volta,pr,0.7133774423653468,0.47424487131026427
+reincidencia,Random forest,volta,pr,0.7169957613977049,0.4706181719481577
+reincidencia,Random forest,volta,pr,0.7205106998862814,0.4675477140844598
+reincidencia,Random forest,volta,pr,0.7248526827251112,0.4648456923127921
+reincidencia,Random forest,volta,pr,0.7277990282228884,0.46147291140900004
+reincidencia,Random forest,volta,pr,0.7316241083428099,0.45859253499222397
+reincidencia,Random forest,volta,pr,0.7350356662876046,0.4555210302078995
+reincidencia,Random forest,volta,pr,0.7380337020572728,0.4523364485981308
+reincidencia,Random forest,volta,pr,0.7414452600020676,0.4495987963891675
+reincidencia,Random forest,volta,pr,0.7446500568592991,0.44640699079669055
+reincidencia,Random forest,volta,pr,0.7476480926289673,0.4435177235373482
+reincidencia,Random forest,volta,pr,0.7514214824769978,0.44108990502776346
+reincidencia,Random forest,volta,pr,0.7541610668872119,0.43815129583470974
+reincidencia,Random forest,volta,pr,0.7576760053757883,0.43555000891424495
+reincidencia,Random forest,volta,pr,0.7603122092422206,0.43257947828132814
+reincidencia,Random forest,volta,pr,0.7642406699059237,0.4299715000290816
+reincidencia,Random forest,volta,pr,0.7677556083945002,0.42748596920420207
+reincidencia,Random forest,volta,pr,0.772356042592784,0.42545558086560364
+reincidencia,Random forest,volta,pr,0.7755091491781246,0.4227745371544509
+reincidencia,Random forest,volta,pr,0.7786622557634653,0.4200546539512576
+reincidencia,Random forest,volta,pr,0.7829008580585134,0.4179475151080328
+reincidencia,Random forest,volta,pr,0.7871394603535614,0.41561135371179037
+reincidencia,Random forest,volta,pr,0.7910162307453737,0.4129361288755768
+reincidencia,Random forest,volta,pr,0.7955132843998759,0.4105861323800123
+reincidencia,Random forest,volta,pr,0.7997001964230331,0.4078829422620617
+reincidencia,Random forest,volta,pr,0.8033702057272821,0.4049082951229679
+reincidencia,Random forest,volta,pr,0.8069368344877494,0.4024283357393277
+reincidencia,Random forest,volta,pr,0.81071022433578,0.4002960618667211
+reincidencia,Random forest,volta,pr,0.8154657293497364,0.3978112313084701
+reincidencia,Random forest,volta,pr,0.8190840483820945,0.3950143337903527
+reincidencia,Random forest,volta,pr,0.8225989868706709,0.3922699598215386
+reincidencia,Random forest,volta,pr,0.8261656156311382,0.38969620129711807
+reincidencia,Random forest,volta,pr,0.8295254833040422,0.3872680325297425
+reincidencia,Random forest,volta,pr,0.8330921120645095,0.3847916915363495
+reincidencia,Random forest,volta,pr,0.8365036700093043,0.3826763460947291
+reincidencia,Random forest,volta,pr,0.8395017057789724,0.3803869214914746
+reincidencia,Random forest,volta,pr,0.842654812364313,0.37821033338746723
+reincidencia,Random forest,volta,pr,0.8458079189496537,0.3758844068731048
+reincidencia,Random forest,volta,pr,0.8493228574382301,0.3735676609676246
+reincidencia,Random forest,volta,pr,0.8523725834797891,0.37099532037437005
+reincidencia,Random forest,volta,pr,0.8556807608808022,0.3684397952370354
+reincidencia,Random forest,volta,pr,0.8585237258347979,0.3659821074434798
+reincidencia,Random forest,volta,pr,0.8622454254109376,0.3633888114325549
+reincidencia,Random forest,volta,pr,0.865191770908715,0.3608727523608296
+reincidencia,Random forest,volta,pr,0.8684999483097281,0.35830507751690016
+reincidencia,Random forest,volta,pr,0.8717047451669596,0.35566053652775437
+reincidencia,Random forest,volta,pr,0.8754781350149902,0.35328841701257796
+reincidencia,Random forest,volta,pr,0.8787863124160034,0.35072409951726696
+reincidencia,Random forest,volta,pr,0.8814742065543265,0.3482976246400196
+reincidencia,Random forest,volta,pr,0.8838519590613046,0.3457206979518389
+reincidencia,Random forest,volta,pr,0.8879354905406802,0.34371811033075217
+reincidencia,Random forest,volta,pr,0.8904683138633309,0.34085872576177284
+reincidencia,Random forest,volta,pr,0.8936731107205624,0.33848232115587923
+reincidencia,Random forest,volta,pr,0.8965677659464488,0.3364041892940264
+reincidencia,Random forest,volta,pr,0.8997725628036803,0.33403054958550815
+reincidencia,Random forest,volta,pr,0.9022536958544402,0.3320524283295604
+reincidencia,Random forest,volta,pr,0.9048898997208725,0.3300403453866747
+reincidencia,Random forest,volta,pr,0.9078879354905407,0.32797415644314976
+reincidencia,Random forest,volta,pr,0.9100072366380647,0.3261091043808465
+reincidencia,Random forest,volta,pr,0.9121782280574796,0.32431588039622883
+reincidencia,Random forest,volta,pr,0.9145559805644577,0.3226471178219086
+reincidencia,Random forest,volta,pr,0.9170371136152177,0.32117964407914984
+reincidencia,Random forest,volta,pr,0.9192597953065234,0.3196606391774814
+reincidencia,Random forest,volta,pr,0.9218959991729556,0.3181639788782646
+reincidencia,Random forest,volta,pr,0.9238602295048072,0.3165267594658733
+reincidencia,Random forest,volta,pr,0.9267031944588029,0.3152286673817101
+reincidencia,Random forest,volta,pr,0.9286674247906544,0.31385496916653566
+reincidencia,Random forest,volta,pr,0.9309934870257418,0.3123168426711058
+reincidencia,Random forest,volta,pr,0.9333712395327199,0.3110647900911299
+reincidencia,Random forest,volta,pr,0.9350770185051174,0.3095800390183797
+reincidencia,Random forest,volta,pr,0.9373513904683138,0.30818123109343665
+reincidencia,Random forest,volta,pr,0.9396774527034012,0.3068341013047074
+reincidencia,Random forest,volta,pr,0.9420552052103794,0.3054964212079052
+reincidencia,Random forest,volta,pr,0.9442778869016851,0.30422835445567636
+reincidencia,Random forest,volta,pr,0.9462421172335367,0.3029189833200953
+reincidencia,Random forest,volta,pr,0.9484647989248424,0.3016935218678066
+reincidencia,Random forest,volta,pr,0.9505841000723664,0.30050983724426433
+reincidencia,Random forest,volta,pr,0.9526000206761087,0.29938106145523663
+reincidencia,Random forest,volta,pr,0.9544091801922878,0.29801794822131833
+reincidencia,Random forest,volta,pr,0.9564251007960302,0.296893552838484
+reincidencia,Random forest,volta,pr,0.9581825700403184,0.29570724392617287
+reincidencia,Random forest,volta,pr,0.9605086322754057,0.29475587703435807
+reincidencia,Random forest,volta,pr,0.9628346945104931,0.293801261829653
+reincidencia,Random forest,volta,pr,0.9647472345704539,0.2926217428114515
+reincidencia,Random forest,volta,pr,0.9668148454460871,0.2916575705598004
+reincidencia,Random forest,volta,pr,0.9687273855060478,0.2906482630272953
+reincidencia,Random forest,volta,pr,0.9701230228471002,0.2895000694133798
+reincidencia,Random forest,volta,pr,0.9721389434508425,0.2885704202660611
+reincidencia,Random forest,volta,pr,0.9738964126951308,0.2875259431082896
+reincidencia,Random forest,volta,pr,0.9756021916675282,0.28649058894960533
+reincidencia,Random forest,volta,pr,0.9767910679210172,0.2852032962057412
+reincidencia,Random forest,volta,pr,0.9782900858058513,0.28408886220354246
+reincidencia,Random forest,volta,pr,0.9794789620593405,0.28293491406984905
+reincidencia,Random forest,volta,pr,0.9807195285847203,0.28176188425382775
+reincidencia,Random forest,volta,pr,0.9819600951101003,0.28059317903194836
+reincidencia,Random forest,volta,pr,0.9835108032668252,0.27948002350176265
+reincidencia,Random forest,volta,pr,0.9851132016954409,0.2784222059897736
+reincidencia,Random forest,volta,pr,0.9862503876770392,0.27715638708927687
+reincidencia,Random forest,volta,pr,0.9874909542024191,0.2759417610353594
+reincidencia,Random forest,volta,pr,0.9886281401840173,0.2748027988907887
+reincidencia,Random forest,volta,pr,0.9894551845342706,0.2735939398270564
+reincidencia,Random forest,volta,pr,0.9909542024191047,0.27249726379827444
+reincidencia,Random forest,volta,pr,0.9922464592163754,0.2714827176557108
+reincidencia,Random forest,volta,pr,0.9930735035666287,0.2704087377547573
+reincidencia,Random forest,volta,pr,0.9940039284606637,0.269312643549381
+reincidencia,Random forest,volta,pr,0.9949860436265895,0.2682488363666769
+reincidencia,Random forest,volta,pr,0.9960715393362969,0.2672195027248901
+reincidencia,Random forest,volta,pr,0.9970019642303318,0.26617722147854767
+reincidencia,Random forest,volta,pr,0.9976739377649126,0.2650398912431512
+reincidencia,Random forest,volta,pr,0.9988111237465109,0.2640222990421796
+reincidencia,Random forest,volta,pr,0.9996381680967642,0.2629117555093329
+reincidencia,Random forest,volta,pr,1.0,0.261825170187714

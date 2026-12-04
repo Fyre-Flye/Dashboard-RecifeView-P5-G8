@@ -1,0 +1,1004 @@
+{
+ "fonte": "Dataset do grupo (dados abertos do 156/Emlurb), pedidos com número no endereço",
+ "ultimo_dia_na_base": "2026-06-19",
+ "janela_dias": [
+  30,
+  365
+ ],
+ "pedidos_com_numero": 776668,
+ "pedidos_com_rotulo": 685956,
+ "treino": 450574,
+ "teste": 73889,
+ "anos_treino": [
+  2016,
+  2022
+ ],
+ "ano_teste": 2024,
+ "modelo_final_pedidos": 622935,
+ "modelo_final_ate": "2025-06-19",
+ "taxa_por_ano": [
+  {
+   "ano": 2015,
+   "pedidos": 63021,
+   "taxa": 0.21530918265340124
+  },
+  {
+   "ano": 2016,
+   "pedidos": 61986,
+   "taxa": 0.20924079630884393
+  },
+  {
+   "ano": 2017,
+   "pedidos": 64347,
+   "taxa": 0.23276920446951685
+  },
+  {
+   "ano": 2018,
+   "pedidos": 61736,
+   "taxa": 0.24505960865621357
+  },
+  {
+   "ano": 2019,
+   "pedidos": 68127,
+   "taxa": 0.234297708691121
+  },
+  {
+   "ano": 2020,
+   "pedidos": 67131,
+   "taxa": 0.23752066854359388
+  },
+  {
+   "ano": 2021,
+   "pedidos": 65897,
+   "taxa": 0.2647313231254837
+  },
+  {
+   "ano": 2022,
+   "pedidos": 61350,
+   "taxa": 0.24671556642216788
+  },
+  {
+   "ano": 2023,
+   "pedidos": 56066,
+   "taxa": 0.20170870046017195
+  },
+  {
+   "ano": 2024,
+   "pedidos": 73889,
+   "taxa": 0.261825170187714
+  },
+  {
+   "ano": 2025,
+   "pedidos": 42406,
+   "taxa": 0.2744894590388153
+  }
+ ],
+ "limites_faixas_avaliacao": {
+  "volta": {
+   "medio": 0.358226745175063,
+   "alto": 0.5852879313396879
+  }
+ },
+ "limites_faixas": {
+  "volta": {
+   "medio": 0.36752951590073807,
+   "alto": 0.5768561417734422
+  }
+ },
+ "sem_historico": {
+  "pedidos": 46135,
+  "voltaram": 6000,
+  "pct_das_reincidencias": 0.31014163134498085,
+  "auc": 0.6258676902952536,
+  "marcados_medio_ou_alto": 2624,
+  "reincidencias_marcadas": 635,
+  "taxa_real_nos_marcados": 0.2419969512195122,
+  "taxa_real_nos_nao_marcados": 0.12330215347843074
+ },
+ "enderecos_no_ano_anterior": [
+  {
+   "ano": 2016,
+   "fracao": 0.2723836210314838
+  },
+  {
+   "ano": 2017,
+   "fracao": 0.26886330554452825
+  },
+  {
+   "ano": 2018,
+   "fracao": 0.2732941337344455
+  },
+  {
+   "ano": 2019,
+   "fracao": 0.2506003602161297
+  },
+  {
+   "ano": 2020,
+   "fracao": 0.25994243851386706
+  },
+  {
+   "ano": 2021,
+   "fracao": 0.2576741358826292
+  },
+  {
+   "ano": 2022,
+   "fracao": 0.26022447952142624
+  },
+  {
+   "ano": 2023,
+   "fracao": 0.24518815545959285
+  },
+  {
+   "ano": 2024,
+   "fracao": 0.1695431937472782
+  },
+  {
+   "ano": 2025,
+   "fracao": 0.24065726334157336
+  },
+  {
+   "ano": 2026,
+   "fracao": 0.3096153846153846
+  }
+ ],
+ "oob_acuracia_avaliacao": 0.7876064752959558,
+ "oob_acuracia_final": 0.7828826442566239,
+ "fila_aberta_total": 35663,
+ "opcoes_simulador": {
+  "servicos": [
+   {
+    "servico": "MANUTENCAO EM LAMPADA APAGADA",
+    "n": 201151,
+    "categoria": "ILUMINACAO PUBLICA",
+    "taxa": 0.289195678868114
+   },
+   {
+    "servico": "REMOCAO DE ENTULHOS",
+    "n": 50338,
+    "categoria": "LIMPEZA URBANA",
+    "taxa": 0.2616115062179665
+   },
+   {
+    "servico": "MUDANCA DE PONTO DE CONFINAMENTO DE LIXO",
+    "n": 35683,
+    "categoria": "ARBORIZACAO",
+    "taxa": 0.2543508113107082
+   },
+   {
+    "servico": "LIMPEZA DE GALERIAS E VALETAS",
+    "n": 33213,
+    "categoria": "ARBORIZACAO",
+    "taxa": 0.17405835064583144
+   },
+   {
+    "servico": "ACENDER CIRCUITO",
+    "n": 28558,
+    "categoria": "ILUMINACAO PUBLICA",
+    "taxa": 0.5587926325372925
+   },
+   {
+    "servico": "RECUP. EM PAV DE CONCRETO",
+    "n": 26823,
+    "categoria": "DRENAGEM",
+    "taxa": 0.1908063974946874
+   },
+   {
+    "servico": "IMPLANTACAO DE VAO DE REDE",
+    "n": 23839,
+    "categoria": "PAVIMENTACAO",
+    "taxa": 0.3017324552204371
+   },
+   {
+    "servico": "RECUP. DE ABATIMENTO GALERIA",
+    "n": 23296,
+    "categoria": "DRENAGEM",
+    "taxa": 0.2409426510989011
+   },
+   {
+    "servico": "TRATAMENTO FITOSSANITARIO",
+    "n": 13853,
+    "categoria": "DRENAGEM",
+    "taxa": 0.16465747491518082
+   },
+   {
+    "servico": "LIMPEZA DE CANAL",
+    "n": 13642,
+    "categoria": "ILUMINACAO RELUZ",
+    "taxa": 0.10636270341592143
+   },
+   {
+    "servico": "REPOSICAO TAMPA DE POCO, GALERIAS,MEIO FIO E PRE-MOLDADOS",
+    "n": 12676,
+    "categoria": "LIMPEZA URBANA",
+    "taxa": 0.2927579678131903
+   },
+   {
+    "servico": "APAGAR LAMPADA",
+    "n": 11212,
+    "categoria": "ILUMINACAO PUBLICA",
+    "taxa": 0.118712094184802
+   },
+   {
+    "servico": "RECUPERACAO DE PAVIMENTO PARALELEPIPEDO",
+    "n": 10054,
+    "categoria": "PAVIMENTACAO",
+    "taxa": 0.11577481599363437
+   },
+   {
+    "servico": "VISTORIA DE ARVORES",
+    "n": 9656,
+    "categoria": "ARBORIZACAO",
+    "taxa": 0.2646023198011599
+   },
+   {
+    "servico": "REMOCAO DE PODA DO CIDADAO",
+    "n": 7937,
+    "categoria": "LIMPEZA URBANA",
+    "taxa": 0.17626307168955524
+   },
+   {
+    "servico": "PODA DE ARVORES",
+    "n": 7160,
+    "categoria": "ARBORIZACAO",
+    "taxa": 0.17318435754189945
+   },
+   {
+    "servico": "IMPLANTACAO DE LUMINARIAS",
+    "n": 7129,
+    "categoria": "LUMINARIAS",
+    "taxa": 0.08528545378033385
+   },
+   {
+    "servico": "CAPINACAO EM VIA PAVIMENTADA",
+    "n": 6338,
+    "categoria": "LIMPEZA URBANA",
+    "taxa": 0.23792994635531714
+   },
+   {
+    "servico": "INST. E RET. PROV.",
+    "n": 5388,
+    "categoria": "ILUMINACAO PROVISORIA",
+    "taxa": 0.3374164810690423
+   },
+   {
+    "servico": "REGULARIZAR COLETA DOMICILIAR",
+    "n": 5313,
+    "categoria": "COLETA URBANA",
+    "taxa": 0.0860154338415208
+   },
+   {
+    "servico": "ERRADICACAO DE ARVORES",
+    "n": 4249,
+    "categoria": "ARBORIZACAO",
+    "taxa": 0.05389503412567663
+   },
+   {
+    "servico": "IMPLANTAR LUMINARIA LED",
+    "n": 4186,
+    "categoria": "ILUMINACAO PUBLICA",
+    "taxa": 0.1939799331103679
+   },
+   {
+    "servico": "LIMPEZA DE ESCADARIAS",
+    "n": 3736,
+    "categoria": "LIMPEZA URBANA",
+    "taxa": 0.16541755888650964
+   },
+   {
+    "servico": "LIMPEZA DE CANALETAS",
+    "n": 3712,
+    "categoria": "DRENAGEM",
+    "taxa": 0.06627155172413793
+   },
+   {
+    "servico": "TERRAPLANAGEM DE RUAS",
+    "n": 3486,
+    "categoria": "TERRAPLENAGEM",
+    "taxa": 0.1572002294893861
+   },
+   {
+    "servico": "RECAPEAMENTO ASFALTICO",
+    "n": 3306,
+    "categoria": "PAVIMENTACAO",
+    "taxa": 0.1119177253478524
+   },
+   {
+    "servico": "RECUP.DE CANALETAS DE DRENAGEM",
+    "n": 3164,
+    "categoria": "DRENAGEM",
+    "taxa": 0.07300884955752213
+   },
+   {
+    "servico": "QUEDA DE ARVORE",
+    "n": 3064,
+    "categoria": "ARBORIZACAO",
+    "taxa": 0.02251958224543081
+   },
+   {
+    "servico": "REMOCAO DE ANIMAIS MORTOS PEQUENOS",
+    "n": 2834,
+    "categoria": "LIMPEZA URBANA",
+    "taxa": 0.15666901905434016
+   },
+   {
+    "servico": "INSTALACAO DE CONTENEDORES DE LIXO",
+    "n": 2699,
+    "categoria": "LUMINARIAS",
+    "taxa": 0.06261578362356428
+   },
+   {
+    "servico": "PLANTIO DE ARVORES OU ARBUSTO",
+    "n": 2628,
+    "categoria": "SEMENTEIRA",
+    "taxa": 0.1354642313546423
+   },
+   {
+    "servico": "REMOCAO DE ANIMAIS MORTOS DE GRANDE PORTE",
+    "n": 2474,
+    "categoria": "LIMPEZA URBANA",
+    "taxa": 0.22392886014551333
+   },
+   {
+    "servico": "REMOCAO DE UTILITARIOS DOMESTICOS GELADEIRA,SOFA,ETC",
+    "n": 2336,
+    "categoria": "LIMPEZA URBANA",
+    "taxa": 0.11772260273972603
+   },
+   {
+    "servico": "DENUNCIA DE ARBOVIROSES (DENGUE, CHIKUNGUNYA, ZIKA VIRUS)",
+    "n": 2291,
+    "categoria": "DENUNCIAS",
+    "taxa": 0.08555216062854648
+   },
+   {
+    "servico": "REPOSICAO VAO DE REDE",
+    "n": 2277,
+    "categoria": "VAO DE REDE",
+    "taxa": 0.33201581027667987
+   },
+   {
+    "servico": "COLETA IRREGULAR DE LIXO",
+    "n": 2237,
+    "categoria": "COLETA URBANA",
+    "taxa": 0.07197139025480555
+   },
+   {
+    "servico": "DENUNCIAS EMLURB",
+    "n": 2077,
+    "categoria": "DENUNCIAS",
+    "taxa": 0.02599903707270101
+   },
+   {
+    "servico": "CAPINACAO EM VIA NAO PAVIMENTADA",
+    "n": 2026,
+    "categoria": "LIMPEZA URBANA",
+    "taxa": 0.23297137216189537
+   },
+   {
+    "servico": "RECUP. DE ESCADARIA",
+    "n": 1996,
+    "categoria": "ESCADARIA",
+    "taxa": 0.11322645290581163
+   },
+   {
+    "servico": "PROJETO DE PAVIMENTACAO E DRENAGEM",
+    "n": 1940,
+    "categoria": "PROJETOS",
+    "taxa": 0.10309278350515463
+   },
+   {
+    "servico": "INST. E RET. PROV. TABLADOS E PALANQUES",
+    "n": 1786,
+    "categoria": "TABLADOS",
+    "taxa": 0.21668533034714446
+   },
+   {
+    "servico": "LUMINARIAS",
+    "n": 1601,
+    "categoria": "ILUMINACAO PUBLICA",
+    "taxa": 0.10056214865708932
+   },
+   {
+    "servico": "INST. E RET. PROV. ILUMINACAO PROJETORES",
+    "n": 1593,
+    "categoria": "ILUMINACAO PROVISORIA",
+    "taxa": 0.28185812931575643
+   },
+   {
+    "servico": "POSICIONAR LUMINARIA",
+    "n": 1575,
+    "categoria": "LUMINARIAS",
+    "taxa": 0.050793650793650794
+   },
+   {
+    "servico": "OPERACAO TAPA-BURACO",
+    "n": 1453,
+    "categoria": "PAVIMENTACAO",
+    "taxa": 0.07364074328974536
+   },
+   {
+    "servico": "MANUTENCAO RECUPERACAO DE ESCADARIA, CANALETA E CORRIMAO",
+    "n": 1443,
+    "categoria": "ESCADARIA",
+    "taxa": 0.12127512127512127
+   },
+   {
+    "servico": "LIMPEZA DE CANALETA",
+    "n": 1336,
+    "categoria": "DRENAGEM",
+    "taxa": 0.07934131736526946
+   },
+   {
+    "servico": "RECUP. DE BRINQUEDOS EM PRACAS",
+    "n": 1212,
+    "categoria": "ESCADARIA",
+    "taxa": 0.05198019801980198
+   },
+   {
+    "servico": "RECUP.E MANUT. DE PRACA",
+    "n": 1149,
+    "categoria": "PRACAS",
+    "taxa": 0.12358572671888599
+   },
+   {
+    "servico": "LIMPEZA DE PRACAS",
+    "n": 1101,
+    "categoria": "PRACAS",
+    "taxa": 0.24977293369663942
+   },
+   {
+    "servico": "QUEDA PARCIAL ARVORE",
+    "n": 1067,
+    "categoria": "ARBORIZACAO",
+    "taxa": 0.04217432052483599
+   },
+   {
+    "servico": "RECUP.EM MUROS DE ARRIMO",
+    "n": 1027,
+    "categoria": "MANUT. URBANA",
+    "taxa": 0.03602726387536514
+   },
+   {
+    "servico": "IMPLANTACAO DE POSTE",
+    "n": 1003,
+    "categoria": "POSTE",
+    "taxa": 0.11465603190428714
+   },
+   {
+    "servico": "REPOSICAO DESL. E RET. DE POSTE",
+    "n": 996,
+    "categoria": "POSTE",
+    "taxa": 0.178714859437751
+   },
+   {
+    "servico": "RETIRADA DE MATERIAIS - SERVICOS",
+    "n": 977,
+    "categoria": "PAVIMENTACAO",
+    "taxa": 0.037871033776867964
+   },
+   {
+    "servico": "RECUPERACAO E MANUTENCAO DAS CALCADAS PUBLICAS DO RECIFE",
+    "n": 967,
+    "categoria": "MANUT. URBANA",
+    "taxa": 0.07238883143743537
+   },
+   {
+    "servico": "AVAL. INST. DE CESTAS DE LIXO",
+    "n": 738,
+    "categoria": "ARBORIZACAO",
+    "taxa": 0.04607046070460705
+   },
+   {
+    "servico": "CAPINACAO DE PRACAS AREAS VERD",
+    "n": 721,
+    "categoria": "PRACAS",
+    "taxa": 0.14285714285714285
+   },
+   {
+    "servico": "RECLAMACAO LIMPEZA URBANA",
+    "n": 673,
+    "categoria": "LIMPEZA URBANA",
+    "taxa": 0.03714710252600297
+   },
+   {
+    "servico": "IMPLANTACAO DE VARRICAO DE VIAS PAVIMENTADA",
+    "n": 565,
+    "categoria": "FISCALIZACAO URBANA",
+    "taxa": 0.035398230088495575
+   },
+   {
+    "servico": "CONSERTO DE CALCADAS E MUROS",
+    "n": 555,
+    "categoria": "CALCADAS ARVORES",
+    "taxa": 0.016216216216216217
+   },
+   {
+    "servico": "FISCALIZACAO DE DESCARTE IRREGULAR DE PODA",
+    "n": 519,
+    "categoria": "FISCALIZACAO URBANA",
+    "taxa": 0.03468208092485549
+   },
+   {
+    "servico": "PALESTRA COLETA SELETIVA",
+    "n": 514,
+    "categoria": "COLETA SELETIVA",
+    "taxa": 0.04669260700389105
+   },
+   {
+    "servico": "INST. PLACA PROIBITIVA",
+    "n": 513,
+    "categoria": "FISCALIZACAO URBANA",
+    "taxa": 0.04678362573099415
+   },
+   {
+    "servico": "REMOCAO DE AREIA OU BARRO DE ENXURRADA",
+    "n": 489,
+    "categoria": "LIMPEZA URBANA",
+    "taxa": 0.06339468302658487
+   },
+   {
+    "servico": "ERRADICACAO PONTO CRITICO LIXO - ACAO SOCIOAMBIENTAL",
+    "n": 485,
+    "categoria": "ACAO EDUCATIVA",
+    "taxa": 0.088659793814433
+   },
+   {
+    "servico": "REPOSICAO DE LUMINARIA",
+    "n": 481,
+    "categoria": "ILUMINACAO PUBLICA",
+    "taxa": 0.13097713097713098
+   },
+   {
+    "servico": "IDENTIF.PROPIETARIO TERRENO",
+    "n": 453,
+    "categoria": "FISCALIZACAO URBANA",
+    "taxa": 0.05739514348785872
+   },
+   {
+    "servico": "REGULARIZACAO DE VARRICAO DE VIA OU ESVAZIAR PAPELEIRA",
+    "n": 412,
+    "categoria": "FISCALIZACAO URBANA",
+    "taxa": 0.18689320388349515
+   },
+   {
+    "servico": "MANUTENCAO RECUPERACAO EM MUROS DE ARRIMO",
+    "n": 369,
+    "categoria": "MANUT. URBANA",
+    "taxa": 0.07317073170731707
+   },
+   {
+    "servico": "VISTORIA INTERVENCAO INDEVIDA EM VIAS PUBLICAS",
+    "n": 346,
+    "categoria": "PAVIMENTACAO",
+    "taxa": 0.011560693641618497
+   },
+   {
+    "servico": "REMOCAO DE PONTO CRITICO",
+    "n": 341,
+    "categoria": "PLANEJAMENTO DE LIMPEZA URBANA",
+    "taxa": 0.05571847507331378
+   },
+   {
+    "servico": "DANO CAUSADO COLETA/LIXO",
+    "n": 319,
+    "categoria": "FISCALIZACAO URBANA",
+    "taxa": 0.05329153605015674
+   },
+   {
+    "servico": "PINTURA DE MEIO FIO",
+    "n": 306,
+    "categoria": "LIMPEZA URBANA",
+    "taxa": 0.07516339869281045
+   },
+   {
+    "servico": "MANUT. EM CAMPOS QUADRAS POLIESPORTIVAS",
+    "n": 300,
+    "categoria": "MANUT. URBANA",
+    "taxa": 0.13333333333333333
+   },
+   {
+    "servico": "INSTALACAO DE PAPELEIRAS",
+    "n": 269,
+    "categoria": "FISCALIZACAO URBANA",
+    "taxa": 0.08921933085501858
+   },
+   {
+    "servico": "INST. E RET. PROV. DE PONTO DE AC",
+    "n": 247,
+    "categoria": "ILUMINACAO PROVISORIA",
+    "taxa": 0.18218623481781376
+   },
+   {
+    "servico": "RECUP. DE CANALETA DE ESCADARIA",
+    "n": 238,
+    "categoria": "ESCADARIA",
+    "taxa": 0.025210084033613446
+   },
+   {
+    "servico": "DESTOCA DE ARVORE",
+    "n": 226,
+    "categoria": "ARBORIZACAO",
+    "taxa": 0.06637168141592921
+   }
+  ],
+  "bairros": [
+   {
+    "bairro": "AFLITOS",
+    "rpa": "3"
+   },
+   {
+    "bairro": "AFOGADOS",
+    "rpa": "5"
+   },
+   {
+    "bairro": "AGUA FRIA",
+    "rpa": "2"
+   },
+   {
+    "bairro": "ALTO DO MANDU",
+    "rpa": "3"
+   },
+   {
+    "bairro": "ALTO JOSE BONIFACIO",
+    "rpa": "3"
+   },
+   {
+    "bairro": "ALTO JOSE DO PINHO",
+    "rpa": "3"
+   },
+   {
+    "bairro": "ALTO SANTA TEREZINHA",
+    "rpa": "2"
+   },
+   {
+    "bairro": "APIPUCOS",
+    "rpa": "3"
+   },
+   {
+    "bairro": "AREIAS",
+    "rpa": "5"
+   },
+   {
+    "bairro": "ARRUDA",
+    "rpa": "2"
+   },
+   {
+    "bairro": "BARRO",
+    "rpa": "5"
+   },
+   {
+    "bairro": "BEBERIBE",
+    "rpa": "2"
+   },
+   {
+    "bairro": "BOA VIAGEM",
+    "rpa": "6"
+   },
+   {
+    "bairro": "BOA VISTA",
+    "rpa": "1"
+   },
+   {
+    "bairro": "BOMBA DO HEMETERIO",
+    "rpa": "2"
+   },
+   {
+    "bairro": "BONGI",
+    "rpa": "5"
+   },
+   {
+    "bairro": "BRASILIA TEIMOSA",
+    "rpa": "6"
+   },
+   {
+    "bairro": "BREJO DA GUABIRABA",
+    "rpa": "3"
+   },
+   {
+    "bairro": "BREJO DE BEBERIBE",
+    "rpa": "3"
+   },
+   {
+    "bairro": "CABANGA",
+    "rpa": "1"
+   },
+   {
+    "bairro": "CACOTE",
+    "rpa": "5"
+   },
+   {
+    "bairro": "CAJUEIRO",
+    "rpa": "2"
+   },
+   {
+    "bairro": "CAMPINA DO BARRETO",
+    "rpa": "2"
+   },
+   {
+    "bairro": "CAMPO GRANDE",
+    "rpa": "2"
+   },
+   {
+    "bairro": "CASA AMARELA",
+    "rpa": "3"
+   },
+   {
+    "bairro": "CASA FORTE",
+    "rpa": "3"
+   },
+   {
+    "bairro": "CAXANGA",
+    "rpa": "4"
+   },
+   {
+    "bairro": "CIDADE UNIVERSITARIA",
+    "rpa": "4"
+   },
+   {
+    "bairro": "COELHOS",
+    "rpa": "1"
+   },
+   {
+    "bairro": "COHAB",
+    "rpa": "6"
+   },
+   {
+    "bairro": "COQUEIRAL",
+    "rpa": "5"
+   },
+   {
+    "bairro": "CORDEIRO",
+    "rpa": "4"
+   },
+   {
+    "bairro": "CORREGO DO JENIPAPO",
+    "rpa": "3"
+   },
+   {
+    "bairro": "CURADO",
+    "rpa": "5"
+   },
+   {
+    "bairro": "DERBY",
+    "rpa": "3"
+   },
+   {
+    "bairro": "DOIS IRMAOS",
+    "rpa": "3"
+   },
+   {
+    "bairro": "DOIS UNIDOS",
+    "rpa": "2"
+   },
+   {
+    "bairro": "ENCRUZILHADA",
+    "rpa": "2"
+   },
+   {
+    "bairro": "ENGENHO DO MEIO",
+    "rpa": "4"
+   },
+   {
+    "bairro": "ESPINHEIRO",
+    "rpa": "3"
+   },
+   {
+    "bairro": "ESTANCIA",
+    "rpa": "5"
+   },
+   {
+    "bairro": "FUNDAO",
+    "rpa": "2"
+   },
+   {
+    "bairro": "GRACAS",
+    "rpa": "3"
+   },
+   {
+    "bairro": "GUABIRABA",
+    "rpa": "3"
+   },
+   {
+    "bairro": "HIPODROMO",
+    "rpa": "2"
+   },
+   {
+    "bairro": "IBURA",
+    "rpa": "6"
+   },
+   {
+    "bairro": "ILHA DO LEITE",
+    "rpa": "1"
+   },
+   {
+    "bairro": "ILHA DO RETIRO",
+    "rpa": "4"
+   },
+   {
+    "bairro": "ILHA JOANA BEZERRA",
+    "rpa": "1"
+   },
+   {
+    "bairro": "IMBIRIBEIRA",
+    "rpa": "6"
+   },
+   {
+    "bairro": "IPSEP",
+    "rpa": "6"
+   },
+   {
+    "bairro": "IPUTINGA",
+    "rpa": "4"
+   },
+   {
+    "bairro": "JAQUEIRA",
+    "rpa": "3"
+   },
+   {
+    "bairro": "JARDIM SAO PAULO",
+    "rpa": "5"
+   },
+   {
+    "bairro": "JIQUIA",
+    "rpa": "5"
+   },
+   {
+    "bairro": "JORDAO",
+    "rpa": "6"
+   },
+   {
+    "bairro": "LINHA DO TIRO",
+    "rpa": "2"
+   },
+   {
+    "bairro": "MACAXEIRA",
+    "rpa": "3"
+   },
+   {
+    "bairro": "MADALENA",
+    "rpa": "4"
+   },
+   {
+    "bairro": "MANGABEIRA",
+    "rpa": "3"
+   },
+   {
+    "bairro": "MANGUEIRA",
+    "rpa": "5"
+   },
+   {
+    "bairro": "MONTEIRO",
+    "rpa": "3"
+   },
+   {
+    "bairro": "MORRO DA CONCEICAO",
+    "rpa": "3"
+   },
+   {
+    "bairro": "MUSTARDINHA",
+    "rpa": "5"
+   },
+   {
+    "bairro": "NOVA DESCOBERTA",
+    "rpa": "3"
+   },
+   {
+    "bairro": "PAISSANDU",
+    "rpa": "1"
+   },
+   {
+    "bairro": "PARNAMIRIM",
+    "rpa": "3"
+   },
+   {
+    "bairro": "PASSARINHO",
+    "rpa": "3"
+   },
+   {
+    "bairro": "PAU FERRO",
+    "rpa": "3"
+   },
+   {
+    "bairro": "PEIXINHOS",
+    "rpa": "2"
+   },
+   {
+    "bairro": "PINA",
+    "rpa": "6"
+   },
+   {
+    "bairro": "POCO",
+    "rpa": "3"
+   },
+   {
+    "bairro": "PONTO DE PARADA",
+    "rpa": "2"
+   },
+   {
+    "bairro": "PORTO DA MADEIRA",
+    "rpa": "2"
+   },
+   {
+    "bairro": "PRADO",
+    "rpa": "4"
+   },
+   {
+    "bairro": "RECIFE",
+    "rpa": "1"
+   },
+   {
+    "bairro": "ROSARINHO",
+    "rpa": "2"
+   },
+   {
+    "bairro": "SAN MARTIN",
+    "rpa": "5"
+   },
+   {
+    "bairro": "SANCHO",
+    "rpa": "5"
+   },
+   {
+    "bairro": "SANTANA",
+    "rpa": "3"
+   },
+   {
+    "bairro": "SANTO AMARO",
+    "rpa": "1"
+   },
+   {
+    "bairro": "SANTO ANTONIO",
+    "rpa": "1"
+   },
+   {
+    "bairro": "SAO JOSE",
+    "rpa": "1"
+   },
+   {
+    "bairro": "SITIO DOS PINTOS - SAO BRAS",
+    "rpa": "3"
+   },
+   {
+    "bairro": "SOLEDADE",
+    "rpa": "1"
+   },
+   {
+    "bairro": "TAMARINEIRA",
+    "rpa": "3"
+   },
+   {
+    "bairro": "TEJIPIO",
+    "rpa": "5"
+   },
+   {
+    "bairro": "TORRE",
+    "rpa": "4"
+   },
+   {
+    "bairro": "TORREAO",
+    "rpa": "2"
+   },
+   {
+    "bairro": "TORROES",
+    "rpa": "4"
+   },
+   {
+    "bairro": "TOTO",
+    "rpa": "5"
+   },
+   {
+    "bairro": "VARZEA",
+    "rpa": "4"
+   },
+   {
+    "bairro": "VASCO DA GAMA",
+    "rpa": "3"
+   },
+   {
+    "bairro": "ZUMBI",
+    "rpa": "4"
+   }
+  ]
+ },
+ "minutos": 1.7
+}
