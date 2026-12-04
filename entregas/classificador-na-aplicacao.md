@@ -1,7 +1,13 @@
-# Classificador de Desfecho na Aplicação do RecifeView
+# Classificadores na Aplicação do RecifeView
 
 Nota do painel para a aplicação (Mateus). É uma **proposta para depois do SR2**: nada aqui está decidido na
 arquitetura da aplicação, e cada ponto pode virar ADR se o grupo concordar.
+
+São três peças, em ordem de facilidade para a aplicação:
+
+1. **Previsão de reincidência** (base aberta do 156): roda com o que a aplicação já carrega. Seção própria abaixo.
+2. **Classificador de desfecho** (dados da LAI): precisa de tipo de entrada e de quem pediu, que a base aberta não tem.
+3. **Triagem pelo texto** (protótipo, SEDEC): sugere o tipo de ocorrência a partir do texto; o órgão sai de uma tabela.
 
 ## O Que Já Existe no Painel
 
@@ -37,9 +43,11 @@ só faz sentido onde o pedido chega com esses campos:
 
 1. pelo conector da Prefeitura ou por um novo layout de importação com as colunas do sistema da Emlurb
    ([ADR 0012](https://github.com/Mateus-Ribeir0/RecifeView/blob/main/docs/adr/0012-origens-de-dados-alem-do-arquivo.md));
-2. com o código de serviço e o nome do bairro **iguais aos do sistema da Emlurb** (falta conferir se o
-   `servico_codigo` da base aberta usa os mesmos códigos). Categoria nova ou escrita diferente não quebra o modelo
-   (o encoding usa a média do histórico), mas perde informação.
+2. com o código de serviço e o nome do bairro **iguais aos do sistema da Emlurb**. **Conferido em 04/12: a partir de
+   2024 a base aberta usa outros códigos.** O sistema da Emlurb (LAI) manteve o 25 para "manutenção em lâmpada apagada"
+   de 2021 a 2025; a base aberta passou a usar 55 em 2024. Para ligar as duas, use o **nome** do serviço ou uma tabela
+   de-para. Categoria nova ou escrita diferente não quebra o modelo (o encoding usa a média do histórico), mas perde
+   informação.
 
 ## Como Poderia Encaixar nas Camadas
 
@@ -85,6 +93,45 @@ Com alguns meses de uso, esse histórico vira o rótulo de um classificador de d
 órgão), medido contra a regra atual. Até lá, a regra explicável continua; cada confirmação ou troca da gestão é um
 exemplo a mais (aprendizagem ativa).
 
+## Previsão de Reincidência na Aplicação
+
+- **Página:** Previsão de Reincidência. **Passo a passo:** `notebooks/classificador_reincidencia.ipynb`. **Código:**
+  `pipeline/reincidencia.py` e `src/reincidencia.py`.
+- **O que prevê:** se aparece outro pedido do mesmo serviço no mesmo endereço entre 30 e 365 dias depois. Só para
+  pedidos com número no endereço.
+- **Modelos:** `data/clean/reincidencia/arvore.joblib` (130 KB) e `floresta.joblib` (15 MB), scikit-learn **1.9.1**.
+  Entra um `DataFrame` com 9 colunas: `categoria`, `rpa`, `mes`, `dia_semana`, `servico` (o **nome**), `bairro` (o
+  `bairro_oficial`) e três números de histórico:
+
+| Coluna | Como calcular na aplicação (SQL) |
+|---|---|
+| `pedidos_antes_servico` | `rank() OVER (PARTITION BY id_local, servico ORDER BY data_abertura::date) - 1` |
+| `pedidos_antes_endereco` | o mesmo, com `PARTITION BY id_local` |
+| `dias_desde_anterior` | dias até o dia distinto anterior da mesma chave; vazio (NULL) se não houver |
+
+- **Resultado no teste (2024):** AUC 0,80; faixa alta com 69% de reincidência real (12% na baixa), metade das
+  reincidências em 19% dos pedidos. Cortes em `resumo.json` → `limites_faixas`.
+- **Por que é a mais fácil:** a aplicação já tem `id_local`, serviço, bairro e data. Um caso de uso em lote depois de
+  cada importação grava probabilidade, faixa e versão do modelo numa tabela própria; a fila de Prioridade mostra o selo
+  "risco de voltar: alto".
+- **Atenção à chave:** a `mv_reincidencia_156` da aplicação (migração 0003) particiona por `id_local, servico_codigo`,
+  como o painel fazia. Como os códigos mudaram em 2024, a chave pelo código parte o histórico na virada de 2023 para
+  2024; pelo nome, a reincidência de 2015–2025 sobe de 53,3% para 56,0%. Decisão do grupo, porque o número aparece nas
+  entregas.
+
+## Triagem pelo Texto (Protótipo)
+
+- **O que é:** `pipeline/triagem_texto.py` prevê o tipo de ocorrência da SEDEC (imóvel com dano, deslizamento, árvore,
+  muro, desabamento, alagamento) a partir do texto do chamado. TF-IDF + regressão logística: 81% de acerto em
+  2022–2024 (F1 macro 0,72), contra 67% da regra de palavras-chave.
+- **Do tipo ao órgão:** uma tabela tipo → órgão que a Prefeitura define. É o mesmo desenho da
+  [ADR 0011](https://github.com/Mateus-Ribeir0/RecifeView/blob/main/docs/adr/0011-encaminhamento-ao-orgao-e-retorno.md):
+  o modelo sugere, a gestão confirma, e cada confirmação ou troca vira exemplo.
+- **Não usar a Câmara para isso:** lá o órgão foi inferido por palavra-chave na ementa; o modelo só reaprenderia as
+  palavras-chave do grupo.
+- **Privacidade:** o modelo e o vocabulário saem do texto dos cidadãos. **Não podem ir para um repositório público**:
+  na aplicação, o treino rodaria no ambiente da Prefeitura, com o texto que ela já guarda.
+
 ## Cuidados
 
 - **Retreinar a cada ano.** As faixas de atraso, calibradas para pegar 80% dos atrasados de 2021 a 2024, pegam 51% dos
@@ -97,7 +144,9 @@ exemplo a mais (aprendizagem ativa).
 
 ## Ordem Sugerida
 
-1. Porta, implementação, caso de uso em lote e tabela de previsões (com migração).
+1. Porta, implementação, caso de uso em lote e tabela de previsões (com migração), começando pela **reincidência**,
+   que já tem todos os dados.
 2. Router Modelos e o selo na fila.
-3. Fonte com tipo de entrada e quem pediu.
-4. Classificador de destino, quando houver encaminhamentos resolvidos e devolvidos suficientes por órgão.
+3. Fonte com tipo de entrada e quem pediu, para o desfecho.
+4. Triagem pelo texto com a tabela tipo → órgão, treinada fora do repositório público.
+5. Classificador de destino, quando houver encaminhamentos resolvidos e devolvidos suficientes por órgão.
