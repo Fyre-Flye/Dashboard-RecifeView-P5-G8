@@ -11,7 +11,7 @@ from src import metricas
 from src.classificador import (ATRASADO, CANCELADO, CLASSES, DIAS_DA_SEMANA, MESES, NO_PRAZO, NOMES_VARIAVEIS,
                                VARIAVEIS, caminho_na_arvore, faixa_de_risco)
 from src.componentes import kpi, leitura, regua
-from src.config import AZUL, CINZA, CLARO, DESTAQUE, NAVY, TEXTO, TEXTO_TEMA
+from src.config import AZUL, AZUL25, AZUL70, CINZA, CLARO, DESTAQUE, NAVY, TEXTO, TEXTO_TEMA
 
 PASTA = Path(__file__).resolve().parents[1] / "data" / "clean" / "classificador"
 COR_MODELO = {"Random forest": AZUL, "Árvore de decisão": CINZA}
@@ -51,7 +51,20 @@ resumo, metr, matriz, curvas, imp, faixas = (_resumo(), _csv("metricas"), _csv("
 arvore, floresta = _modelos()
 dist = pd.DataFrame(resumo["distribuicao"])
 
+tab_desfecho = metr[metr.analise == "desfecho"]
+rf_cl = tab_desfecho[tab_desfecho.modelo == "Random forest"].set_index("classe")
+dt_cl = tab_desfecho[tab_desfecho.modelo == "Árvore de decisão"].set_index("classe")
+ref = tab_desfecho[tab_desfecho.modelo.str.startswith("Sempre")].iloc[0]
+rf = rf_cl.loc["média macro"]
+fa = faixas.set_index(["classe", "faixa"])
+
 st.title("Classificador de Desfecho")
+with st.container(border=True):
+    st.markdown(f"**Só com o que se sabe no cadastro, a random forest encontra {pct(rf_cl.loc[CANCELADO, 'recall'])} "
+                f"dos pedidos que vão ser cancelados.** Dos pedidos de 2025 que ela pôs na faixa alta de cancelamento, "
+                f"{pct(fa.loc[(CANCELADO, 'alto'), 'taxa_real'])} foram cancelados de fato, contra "
+                f"{pct(fa.loc[(CANCELADO, 'baixo'), 'taxa_real'])} na faixa baixa. Serve para a triagem saber onde "
+                "olhar primeiro, não para decidir sozinha.")
 st.markdown(
     "Com o que se sabe **no momento do cadastro** de um pedido do 156, dá para prever como ele vai terminar? "
     "O modelo responde com três desfechos: **no prazo**, **atrasado ou parado** e **cancelado**. Os rótulos vêm do "
@@ -60,15 +73,17 @@ st.markdown(
     "fórmula do grupo. É o bônus de modelagem preditiva do projeto (caminho de classificação).")
 
 c1, c2, c3, c4 = st.columns(4)
-kpi(c1, "Pedidos com desfecho", metricas.numero(resumo["pedidos_com_desfecho"]),
-    f"de {metricas.numero(resumo['pedidos_na_base'])} cadastrados de 2021 a 2025",
-    "Fica sem rótulo o pedido ainda aberto e dentro do prazo típico: não se sabe como vai terminar.")
-kpi(c2, "Treino", metricas.numero(resumo["treino"]), "pedidos de 2021 a 2024")
-kpi(c3, "Teste", metricas.numero(resumo["teste"]), "pedidos de 2025, que o modelo nunca viu",
+kpi(c1, "Cancelados encontrados", pct(rf_cl.loc[CANCELADO, "recall"]),
+    f"árvore de decisão: {pct(dt_cl.loc[CANCELADO, 'recall'])}",
+    "Recall em 2025: dos pedidos que terminaram cancelados, quantos a random forest marcou como cancelado.")
+kpi(c2, "Atrasados encontrados", pct(rf_cl.loc[ATRASADO, "recall"]),
+    f"árvore de decisão: {pct(dt_cl.loc[ATRASADO, 'recall'])}",
+    "Recall em 2025: dos pedidos que terminaram atrasados ou parados, quantos a random forest encontrou.")
+kpi(c3, "F1 médio dos desfechos", metricas.numero(rf.f1, 2),
+    f"árvore {metricas.numero(dt_cl.loc['média macro', 'f1'], 2)} · sempre 'no prazo' {metricas.numero(ref.f1, 2)}",
+    "Equilíbrio entre precisão e recall, na média dos três desfechos. Não se deixa enganar pela classe comum.")
+kpi(c4, "Teste", metricas.numero(resumo["teste"]), f"pedidos de 2025 · treino: {metricas.numero(resumo['treino'])} (2021–2024)",
     "Treino no passado, teste no futuro (Aula 26): é assim que o modelo seria usado.")
-rf = metr[(metr.analise == "desfecho") & (metr.modelo == "Random forest") & (metr.classe == "média macro")].iloc[0]
-kpi(c4, "AUC da random forest", metricas.numero(rf.auc_roc, 2), "0,5 = sorteio; 1 = separação perfeita",
-    "Média das três classes, cada uma contra as outras.")
 
 aba_res, aba_curvas, aba_faixas, aba_sim, aba_bin, aba_metodo = st.tabs(
     ["Resultado", "Curvas e Variáveis", "Faixas de Risco", "Simulador e Auditoria", "Vai Atrasar?", "Como Foi Feito"])
@@ -97,24 +112,30 @@ with aba_res:
     leitura("Leia por linha: dos pedidos que de fato terminaram cancelados em 2025 (última linha), que fração cada "
             "modelo previu como cancelado (a diagonal, os acertos). A cor mostra a fração dentro da linha.")
 
-    st.subheader("Métricas por Desfecho", help="Aula 26: precisão, recall, F1 e área sob as curvas ROC e PR.")
-    tab = metr[metr.analise == "desfecho"].copy()
-    tab["Desfecho"] = tab["classe"]
-    exib = pd.DataFrame({
-        "Modelo": tab["modelo"], "Desfecho": tab["Desfecho"],
-        "Precisão": tab["precisao"].map(pct), "Recall": tab["recall"].map(pct), "F1": tab["f1"].map(lambda v: metricas.numero(v, 2)),
-        "AUC ROC": tab["auc_roc"].map(lambda v: metricas.numero(v, 2)),
-        "Área PR": tab["area_pr"].map(lambda v: metricas.numero(v, 2)),
-        "Frequência real": tab["prevalencia"].map(pct), "Acurácia (teste)": tab["acuracia_teste"].map(pct),
-        "Acurácia (treino)": tab["acuracia_treino"].map(pct)})
-    st.dataframe(exib, hide_index=True, width="stretch", column_config={
-        "Precisão": st.column_config.Column(help="Dos pedidos que o modelo marcou com este desfecho, quantos de fato terminaram assim."),
-        "Recall": st.column_config.Column(help="Dos pedidos que de fato terminaram assim, quantos o modelo encontrou."),
-        "Área PR": st.column_config.Column(help="Área sob a curva precisão × recall. Compare com a frequência real: é o que um sorteio teria."),
-        "Acurácia (treino)": st.column_config.Column(help="Treino muito acima do teste seria sobreajuste (overfitting)."),
-    })
-    ref = tab[tab.modelo.str.startswith("Sempre")].iloc[0]
-    rf_cl = tab[(tab.modelo == "Random forest")].set_index("classe")
+    tab = tab_desfecho
+    g1, g2 = st.container(), st.container()
+    with g1:
+        st.subheader("Por Modelo", help="Aula 26: acurácia, F1 e AUC na média dos três desfechos.")
+        geral = tab[tab.classe == "média macro"]
+        st.dataframe(pd.DataFrame({
+            "Modelo": geral["modelo"], "Acurácia (teste)": geral["acuracia_teste"].map(pct),
+            "F1 médio": geral["f1"].map(lambda v: metricas.numero(v, 2)),
+            "AUC média": geral["auc_roc"].map(lambda v: metricas.numero(v, 2)),
+            "Acurácia (treino)": geral["acuracia_treino"].map(pct)}), hide_index=True, width="stretch",
+            column_config={"Acurácia (treino)": st.column_config.Column(
+                help="Treino muito acima do teste seria sobreajuste (overfitting).")})
+    with g2:
+        st.subheader("Por Desfecho", help="Aula 26: precisão, recall, F1 e área sob a curva precisão × recall.")
+        por = tab[tab.classe != "média macro"]
+        st.dataframe(pd.DataFrame({
+            "Modelo": por["modelo"], "Desfecho": por["classe"], "Precisão": por["precisao"].map(pct),
+            "Recall": por["recall"].map(pct), "F1": por["f1"].map(lambda v: metricas.numero(v, 2)),
+            "Área PR": por["area_pr"].map(lambda v: metricas.numero(v, 2)),
+            "Frequência real": por["prevalencia"].map(pct)}), hide_index=True, width="stretch", column_config={
+            "Precisão": st.column_config.Column(help="Dos pedidos que o modelo marcou com este desfecho, quantos de fato terminaram assim."),
+            "Recall": st.column_config.Column(help="Dos pedidos que de fato terminaram assim, quantos o modelo encontrou."),
+            "Área PR": st.column_config.Column(help="Área sob a curva precisão × recall. Compare com a frequência real: é o que um sorteio teria."),
+        })
     leitura(f"Chutar sempre 'no prazo' acerta {pct(ref.acuracia_teste)} dos pedidos de 2025, mas nunca encontra um "
             f"atrasado ou um cancelado (F1 macro {metricas.numero(ref.f1, 2)}). A random forest acerta menos no total "
             f"({pct(rf.acuracia_teste)}) porque foi treinada para dar peso igual aos três desfechos: ela encontra "
@@ -175,16 +196,36 @@ with aba_faixas:
                  help="As faixas não são rótulos de treino: são cortes na probabilidade da random forest.")
     st.markdown("Os cortes foram escolhidos **só com o treino**, nas previsões que cada árvore fez para os pedidos que "
                 "ela não viu (out-of-bag): **alto** é o corte que equilibra precisão e recall (maior F1); **médio** "
-                "começa no corte em que médio + alto juntos pegam 80% dos casos. A tabela confere em 2025.")
-    for c in [ATRASADO, CANCELADO]:
+                "começa no corte em que médio + alto juntos pegam 80% dos casos. Os gráficos conferem em 2025.")
+    cor_faixa = {"baixo": AZUL25, "médio": AZUL70, "alto": AZUL}
+    for coluna, c in zip(st.columns(2), [CANCELADO, ATRASADO]):
         f = faixas[faixas.classe == c].copy()
-        st.markdown(f"**Risco de terminar {c}**")
+        f["txt"] = f["taxa_real"].map(pct)
+        f["detalhe"] = f.apply(lambda r: f"{metricas.numero(r.pedidos_teste)} pedidos ({pct(r.pct_dos_pedidos)} de "
+                                         f"2025); {pct(r.pct_dos_casos_reais)} de todos os {PLURAL[c]}", axis=1)
+        prev = rf_cl.loc[c, "prevalencia"]
+        with coluna:
+            st.markdown(f"**Risco de {'cancelamento' if c == CANCELADO else 'atraso'}:** quantos terminaram {c}")
+            base = alt.Chart(f).encode(
+                y=alt.Y("faixa:N", sort=["alto", "médio", "baixo"], title=None),
+                x=alt.X("taxa_real:Q", title=f"terminaram {c} em 2025", axis=alt.Axis(format="%"),
+                        scale=alt.Scale(domain=[0, max(0.7, f["taxa_real"].max() + 0.12)])),
+                tooltip=[alt.Tooltip("faixa:N", title="Faixa"), alt.Tooltip("txt:N", title=f"Terminaram {c}"),
+                         alt.Tooltip("detalhe:N", title="Na faixa")])
+            barras = base.mark_bar().encode(color=alt.Color("faixa:N", legend=None, scale=alt.Scale(
+                domain=list(cor_faixa), range=list(cor_faixa.values()))))
+            media = alt.Chart(pd.DataFrame({"x": [prev]})).mark_rule(strokeDash=[4, 4], color=CINZA).encode(x="x:Q")
+            st.altair_chart((barras + base.mark_text(align="left", dx=4, color=TEXTO_TEMA).encode(text="txt:N")
+                             + media).properties(height=alt.Step(42)), width="stretch")
+            st.caption(f"Tracejado: média de 2025 ({pct(prev)}). " + " · ".join(
+                f"{r.faixa}: {pct(r.pct_dos_pedidos)} dos pedidos, {pct(r.pct_dos_casos_reais)} dos {PLURAL[c]}"
+                for r in f.itertuples()))
+    with st.expander("Ver as faixas em tabela"):
         st.dataframe(pd.DataFrame({
-            "Faixa": f["faixa"], "Pedidos de 2025 na faixa": f["pedidos_teste"].map(metricas.numero),
-            "% dos pedidos": f["pct_dos_pedidos"].map(pct),
-            f"Terminaram {c}": f["taxa_real"].map(pct),
-            f"% de todos os {PLURAL[c]}": f["pct_dos_casos_reais"].map(pct)}), hide_index=True, width="stretch")
-    fa = faixas.set_index(["classe", "faixa"])
+            "Risco de": faixas["classe"], "Faixa": faixas["faixa"],
+            "Pedidos de 2025 na faixa": faixas["pedidos_teste"].map(metricas.numero),
+            "% dos pedidos": faixas["pct_dos_pedidos"].map(pct), "Terminaram assim": faixas["taxa_real"].map(pct),
+            "% de todos os casos": faixas["pct_dos_casos_reais"].map(pct)}), hide_index=True, width="stretch")
     leitura(f"Exemplo: entre os pedidos de 2025 que caíram na faixa alta de cancelamento, "
             f"{pct(fa.loc[(CANCELADO, 'alto'), 'taxa_real'])} terminaram de fato cancelados, contra "
             f"{pct(fa.loc[(CANCELADO, 'baixo'), 'taxa_real'])} na faixa baixa. É essa diferença que permite à triagem "
@@ -245,6 +286,45 @@ def _mostrar_previsao(linha: pd.DataFrame, real: str | None = None) -> None:
                     + f"\n\n**Folha:** a árvore prevê **{arvore.predict(linha)[0]}**.")
 
 
+CURTO = {NO_PRAZO: "no prazo", ATRASADO: "atrasado", CANCELADO: "cancelado"}
+
+
+def _cartao_do_perfil(i: int, r: pd.Series) -> None:
+    """Um perfil real de 2025 num cartão: ficha, como terminou, previsão dos dois modelos com selo e a auditoria."""
+    linha = r[VARIAVEIS].to_frame().T
+    st.markdown(f"**Perfil {i}** · mais comum: **{r.desfecho}**")
+    st.markdown(f"**{r.servico_nome.title()}**  \n{r.bairro} · RPA {r.rpa}  \nEntrada {r.tipo} · "
+                f"{r.demandante.title()}  \nCadastro em {MESES[int(r.mes) - 1]}, "
+                f"{_num_dia(DIAS_DA_SEMANA[int(r.dia_semana)])}")
+    st.caption(f"Em 2025, {metricas.numero(r.n)} pedidos com este perfil: "
+               + ", ".join(f"{pct(r[k] / r.n)} {PLURAL[k]}" for k in CLASSES) + ".")
+    probs = pd.DataFrame({"Random forest": floresta.predict_proba(linha)[0],
+                          "Árvore de decisão": arvore.predict_proba(linha)[0]}, index=floresta.classes_)
+    d = probs.reset_index(names="desfecho").melt("desfecho", var_name="modelo", value_name="p")
+    d["curto"], d["txt"] = d["desfecho"].map(CURTO), d["p"].map(pct)
+    st.altair_chart(alt.Chart(d).mark_bar().encode(
+        x=alt.X("p:Q", title=None, scale=alt.Scale(domain=[0, 1]), axis=alt.Axis(format="%", tickCount=3)),
+        y=alt.Y("curto:N", sort=[CURTO[k] for k in CLASSES], title=None, axis=alt.Axis(labelOverlap=False)),
+        yOffset=alt.YOffset("modelo:N", sort=list(COR_MODELO)),
+        color=alt.Color("modelo:N", scale=alt.Scale(domain=list(COR_MODELO), range=list(COR_MODELO.values())),
+                        legend=None),
+        tooltip=[alt.Tooltip("modelo:N", title="Modelo"), alt.Tooltip("desfecho:N", title="Desfecho"),
+                 alt.Tooltip("txt:N", title="Probabilidade")]).properties(height=170), width="stretch")
+    for nome, modelo in [("Random forest", floresta), ("Árvore de decisão", arvore)]:
+        previsto = modelo.predict(linha)[0]
+        selo = (":green-badge[:material/check: acertou]" if previsto == r.desfecho
+                else ":red-badge[:material/close: errou]")
+        st.markdown(f"{nome}: **{previsto}** {selo}")
+    p_rf = probs["Random forest"]
+    st.caption(" · ".join(f"risco de {'cancelamento' if k == CANCELADO else 'atraso'}: "
+                          f"{faixa_de_risco(p_rf[k], limites[k]['medio'], limites[k]['alto'])}"
+                          for k in (CANCELADO, ATRASADO)))
+    with st.expander("Perguntas da árvore"):
+        passos = caminho_na_arvore(arvore, linha)
+        st.markdown("\n".join(f"{j}. {p.pergunta} → **{p.resposta}**" for j, p in enumerate(passos, 1))
+                    + f"\n\n**Folha:** {arvore.predict(linha)[0]}.")
+
+
 with aba_sim:
     st.subheader("Simule um Pedido", help="Escolha o que se sabe no cadastro e veja o que os dois modelos preveem.")
     with st.form("clf_simulador"):
@@ -272,14 +352,14 @@ with aba_sim:
         st.session_state["clf_semente"] = st.session_state.get("clf_semente", 0) + 1
     perfis = _perfis()
     semente = st.session_state.get("clf_semente", 0)
-    for c in CLASSES:
+    st.caption(f"Nas barras de probabilidade: <span style='color:{AZUL}'>■</span> random forest · "
+               f"<span style='color:{CINZA}'>■</span> árvore de decisão.", unsafe_allow_html=True)
+    for i, (coluna, c) in enumerate(zip(st.columns(3), CLASSES), 1):
         r = perfis[perfis.desfecho == c].sample(1, random_state=semente).iloc[0]
-        st.markdown(f"**{r.servico_nome.title()}** · {r.bairro} · {r.tipo} · {r.demandante.title()} · "
-                    f"cadastro em {MESES[int(r.mes) - 1]}, {_num_dia(DIAS_DA_SEMANA[int(r.dia_semana)])}")
-        real = (f"Em 2025, **{metricas.numero(r.n)} pedidos** com este perfil: "
-                + ", ".join(f"{pct(r[k] / r.n)} {PLURAL[k]}" for k in CLASSES) + ".")
-        _mostrar_previsao(r[VARIAVEIS].to_frame().T, real=real)
-        st.divider()
+        with coluna, st.container(border=True, height="stretch"):
+            _cartao_do_perfil(i, r)
+    leitura("O selo compara a previsão com o desfecho mais comum do perfil em 2025. Um perfil reúne pedidos iguais nas "
+            "8 variáveis, por isso todos recebem a mesma previsão, mesmo quando terminaram de formas diferentes.")
 
 # --- Vai atrasar? ---------------------------------------------------------------------------------------------
 with aba_bin:
