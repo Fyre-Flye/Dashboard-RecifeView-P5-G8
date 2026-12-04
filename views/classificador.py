@@ -1,0 +1,358 @@
+import json
+from datetime import date
+from pathlib import Path
+
+import altair as alt
+import joblib
+import pandas as pd
+import streamlit as st
+
+from src import metricas
+from src.classificador import (ATRASADO, CANCELADO, CLASSES, DIAS_DA_SEMANA, MESES, NO_PRAZO, NOMES_VARIAVEIS,
+                               VARIAVEIS, caminho_na_arvore, faixa_de_risco)
+from src.componentes import kpi, leitura, regua
+from src.config import AZUL, CINZA, CLARO, DESTAQUE, NAVY, TEXTO, TEXTO_TEMA
+
+PASTA = Path(__file__).resolve().parents[1] / "data" / "clean" / "classificador"
+COR_MODELO = {"Random forest": AZUL, "Árvore de decisão": CINZA}
+COR_CLASSE = {NO_PRAZO: AZUL, ATRASADO: DESTAQUE, CANCELADO: NAVY}
+PLURAL = {NO_PRAZO: "no prazo", ATRASADO: "atrasados ou parados", CANCELADO: "cancelados"}
+DESCRICAO_CLASSE = {NO_PRAZO: "atendido dentro do prazo típico do serviço",
+                    ATRASADO: "atendido depois do prazo típico, ou ainda aberto depois dele",
+                    CANCELADO: "cancelado pela Emlurb"}
+
+
+@st.cache_data
+def _csv(nome: str) -> pd.DataFrame:
+    return pd.read_csv(PASTA / f"{nome}.csv", dtype={"servico": str})
+
+
+@st.cache_data
+def _resumo() -> dict:
+    return json.loads((PASTA / "resumo.json").read_text(encoding="utf-8"))
+
+
+@st.cache_data
+def _perfis() -> pd.DataFrame:
+    return pd.read_parquet(PASTA / "perfis_teste.parquet")
+
+
+@st.cache_resource
+def _modelos():
+    return joblib.load(PASTA / "arvore.joblib"), joblib.load(PASTA / "floresta.joblib")
+
+
+def pct(x: float, casas: int = 0) -> str:
+    return metricas.porcentagem(x * 100, casas)
+
+
+resumo, metr, matriz, curvas, imp, faixas = (_resumo(), _csv("metricas"), _csv("matriz_confusao"), _csv("curvas"),
+                                             _csv("importancia"), _csv("faixas_de_risco"))
+arvore, floresta = _modelos()
+dist = pd.DataFrame(resumo["distribuicao"])
+
+st.title("Classificador de Desfecho")
+st.markdown(
+    "Com o que se sabe **no momento do cadastro** de um pedido do 156, dá para prever como ele vai terminar? "
+    "O modelo responde com três desfechos: **no prazo**, **atrasado ou parado** e **cancelado**. Os rótulos vêm do "
+    "próprio sistema da Emlurb, nos dados que o grupo obteve pela **Lei de Acesso à Informação** (resposta da Emprel "
+    "em 13/11/2026), e não da nota do AHP: usar a nota como rótulo seria circular, porque o modelo só reaprenderia a "
+    "fórmula do grupo. É o bônus de modelagem preditiva do projeto (caminho de classificação).")
+
+c1, c2, c3, c4 = st.columns(4)
+kpi(c1, "Pedidos com desfecho", metricas.numero(resumo["pedidos_com_desfecho"]),
+    f"de {metricas.numero(resumo['pedidos_na_base'])} cadastrados de 2021 a 2025",
+    "Fica sem rótulo o pedido ainda aberto e dentro do prazo típico: não se sabe como vai terminar.")
+kpi(c2, "Treino", metricas.numero(resumo["treino"]), "pedidos de 2021 a 2024")
+kpi(c3, "Teste", metricas.numero(resumo["teste"]), "pedidos de 2025, que o modelo nunca viu",
+    "Treino no passado, teste no futuro (Aula 26): é assim que o modelo seria usado.")
+rf = metr[(metr.analise == "desfecho") & (metr.modelo == "Random forest") & (metr.classe == "média macro")].iloc[0]
+kpi(c4, "AUC da random forest", metricas.numero(rf.auc_roc, 2), "0,5 = sorteio; 1 = separação perfeita",
+    "Média das três classes, cada uma contra as outras.")
+
+aba_res, aba_curvas, aba_faixas, aba_sim, aba_bin, aba_metodo = st.tabs(
+    ["Resultado", "Curvas e Variáveis", "Faixas de Risco", "Simulador e Auditoria", "Vai Atrasar?", "Como Foi Feito"])
+
+# --- Resultado ----------------------------------------------------------------------------------------------
+with aba_res:
+    st.subheader("Quanto o Modelo Acerta em 2025",
+                 help="Matriz de confusão no teste: cada linha é o desfecho real, cada coluna o previsto.")
+    m = matriz[matriz.analise == "desfecho"].copy()
+    m["pct_linha"] = m["n"] / m.groupby(["modelo", "real"])["n"].transform("sum")
+    m["rotulo"] = m.apply(lambda r: f"{pct(r.pct_linha)} ({metricas.numero(r.n)})", axis=1)
+    ordem = list(CLASSES)
+    for coluna, nome in zip(st.columns(2), ["Árvore de decisão", "Random forest"]):
+        d = m[m.modelo == nome]
+        base = alt.Chart(d, title=nome).encode(
+            x=alt.X("previsto:N", sort=ordem, title="desfecho previsto",
+                    axis=alt.Axis(labelAngle=0, labelExpr="datum.label == 'atrasado ou parado' ? ['atrasado', 'ou parado'] : datum.label", labelOverlap=False)),
+            y=alt.Y("real:N", sort=ordem, title="desfecho real", axis=alt.Axis(labelLimit=160)))
+        celulas = base.mark_rect().encode(
+            color=alt.Color("pct_linha:Q", scale=alt.Scale(domain=[0, 1], range=[CLARO, AZUL]), legend=None),
+            tooltip=[alt.Tooltip("real:N", title="Real"), alt.Tooltip("previsto:N", title="Previsto"),
+                     alt.Tooltip("rotulo:N", title="% da linha (pedidos)")])
+        texto = base.mark_text(fontSize=13).encode(
+            text="rotulo:N", color=alt.condition("datum.pct_linha > 0.5", alt.value("white"), alt.value(TEXTO)))
+        coluna.altair_chart((celulas + texto).properties(height=280), width="stretch")
+    leitura("Leia por linha: dos pedidos que de fato terminaram cancelados em 2025 (última linha), que fração cada "
+            "modelo previu como cancelado (a diagonal, os acertos). A cor mostra a fração dentro da linha.")
+
+    st.subheader("Métricas por Desfecho", help="Aula 26: precisão, recall, F1 e área sob as curvas ROC e PR.")
+    tab = metr[metr.analise == "desfecho"].copy()
+    tab["Desfecho"] = tab["classe"]
+    exib = pd.DataFrame({
+        "Modelo": tab["modelo"], "Desfecho": tab["Desfecho"],
+        "Precisão": tab["precisao"].map(pct), "Recall": tab["recall"].map(pct), "F1": tab["f1"].map(lambda v: metricas.numero(v, 2)),
+        "AUC ROC": tab["auc_roc"].map(lambda v: metricas.numero(v, 2)),
+        "Área PR": tab["area_pr"].map(lambda v: metricas.numero(v, 2)),
+        "Frequência real": tab["prevalencia"].map(pct), "Acurácia (teste)": tab["acuracia_teste"].map(pct),
+        "Acurácia (treino)": tab["acuracia_treino"].map(pct)})
+    st.dataframe(exib, hide_index=True, width="stretch", column_config={
+        "Precisão": st.column_config.Column(help="Dos pedidos que o modelo marcou com este desfecho, quantos de fato terminaram assim."),
+        "Recall": st.column_config.Column(help="Dos pedidos que de fato terminaram assim, quantos o modelo encontrou."),
+        "Área PR": st.column_config.Column(help="Área sob a curva precisão × recall. Compare com a frequência real: é o que um sorteio teria."),
+        "Acurácia (treino)": st.column_config.Column(help="Treino muito acima do teste seria sobreajuste (overfitting)."),
+    })
+    ref = tab[tab.modelo.str.startswith("Sempre")].iloc[0]
+    rf_cl = tab[(tab.modelo == "Random forest")].set_index("classe")
+    leitura(f"Chutar sempre 'no prazo' acerta {pct(ref.acuracia_teste)} dos pedidos de 2025, mas nunca encontra um "
+            f"atrasado ou um cancelado (F1 macro {metricas.numero(ref.f1, 2)}). A random forest acerta menos no total "
+            f"({pct(rf.acuracia_teste)}) porque foi treinada para dar peso igual aos três desfechos: ela encontra "
+            f"{pct(rf_cl.loc[CANCELADO, 'recall'])} dos cancelados e {pct(rf_cl.loc[ATRASADO, 'recall'])} dos "
+            f"atrasados. Para triagem, é isso que importa: a área PR dos cancelados "
+            f"({metricas.numero(rf_cl.loc[CANCELADO, 'area_pr'], 2)}) é "
+            f"{metricas.numero(rf_cl.loc[CANCELADO, 'area_pr'] / rf_cl.loc[CANCELADO, 'prevalencia'], 1)} vezes a de um "
+            "sorteio. O modelo serve para apontar onde olhar, não para decidir sozinho.")
+
+# --- Curvas e variáveis ---------------------------------------------------------------------------------------
+with aba_curvas:
+    classe = st.segmented_control("Desfecho", list(CLASSES), default=CANCELADO, key="clf_classe_curva") or CANCELADO
+    c = curvas[(curvas.analise == "desfecho") & (curvas.classe == classe)]
+    cr, cp = st.columns(2)
+    with cr:
+        st.subheader("Curva ROC", help="Taxa de acerto nos casos reais × taxa de alarme falso, para cada corte.")
+        roc = alt.Chart(c[c.curva == "roc"]).mark_line(strokeWidth=2.5).encode(
+            x=alt.X("x:Q", title="alarmes falsos (FPR)", scale=alt.Scale(domain=[0, 1])),
+            y=alt.Y("y:Q", title="casos encontrados (recall)", scale=alt.Scale(domain=[0, 1])),
+            color=alt.Color("modelo:N", scale=alt.Scale(domain=list(COR_MODELO), range=list(COR_MODELO.values())),
+                            legend=alt.Legend(orient="bottom", title=None)))
+        diag = alt.Chart(pd.DataFrame({"x": [0, 1], "y": [0, 1]})).mark_line(strokeDash=[4, 4], color=CINZA).encode(x="x", y="y")
+        st.altair_chart((roc + diag).properties(height=320), width="stretch")
+    with cp:
+        st.subheader("Curva Precisão × Recall", help="Quanto se acerta ao marcar (precisão) para cada fração encontrada (recall).")
+        prev = metr[(metr.analise == "desfecho") & (metr.classe == classe)]["prevalencia"].dropna().iloc[0]
+        pr = alt.Chart(c[c.curva == "pr"]).mark_line(strokeWidth=2.5).encode(
+            x=alt.X("x:Q", title="casos encontrados (recall)", scale=alt.Scale(domain=[0, 1])),
+            y=alt.Y("y:Q", title="acerto ao marcar (precisão)", scale=alt.Scale(domain=[0, 1])),
+            color=alt.Color("modelo:N", scale=alt.Scale(domain=list(COR_MODELO), range=list(COR_MODELO.values())),
+                            legend=alt.Legend(orient="bottom", title=None)))
+        sorteio = alt.Chart(pd.DataFrame({"y": [prev]})).mark_rule(strokeDash=[4, 4], color=CINZA).encode(y="y:Q")
+        st.altair_chart((pr + sorteio).properties(height=320), width="stretch")
+    leitura(f"A linha tracejada é o sorteio. Na curva PR, o sorteio acerta {pct(prev)} (a frequência real de "
+            f"'{classe}' em 2025); quanto mais a curva fica acima dela, mais o modelo ajuda.")
+
+    st.subheader("O Que Mais Pesa na Decisão",
+                 help="Importância na random forest, somada por variável original (as colunas do encoding voltam para a variável).")
+    i = imp[(imp.analise == "desfecho") & (imp.modelo == "Random forest")].sort_values("importancia", ascending=False)
+    i["nome"] = i["variavel"].map(NOMES_VARIAVEIS).map(lambda n: n[0].upper() + n[1:])
+    i["txt"] = i["importancia"].map(lambda v: metricas.porcentagem(v, 1))
+    # Ordem em lista (e não sort="-x"): a régua não tem eixo x e o Vega-Lite quebra ao ordenar por ele.
+    barras = alt.Chart(i).mark_bar(color=AZUL).encode(
+        x=alt.X("importancia:Q", title="importância (%)", scale=alt.Scale(domain=[0, i["importancia"].max() + 8])),
+        y=alt.Y("nome:N", sort=i["nome"].tolist(), title=None, axis=alt.Axis(labelLimit=220)),
+        tooltip=[alt.Tooltip("nome:N", title="Variável"), alt.Tooltip("txt:N", title="Importância")])
+    st.altair_chart((barras + barras.mark_text(align="left", dx=4, color=TEXTO_TEMA).encode(text="txt:N")
+                     + regua(barras, "y")).properties(height=alt.Step(30)), width="stretch")
+    peso = i.set_index("variavel")["importancia"]
+    leitura(f"O serviço pedido e o grupo dele somam {metricas.porcentagem(peso['servico'] + peso['grupo'], 0)} do peso: "
+            "cada serviço tem o seu histórico de atraso e de cancelamento. Quem pediu (Câmara, cidadão, gerência "
+            f"interna) e o tipo de entrada vêm em seguida, com {metricas.porcentagem(peso['demandante'] + peso['tipo'], 0)}, "
+            "e essas duas variáveis só existem no sistema da Emlurb, não na base aberta do 156.")
+
+# --- Faixas de risco ------------------------------------------------------------------------------------------
+with aba_faixas:
+    st.subheader("Baixo, Médio e Alto Risco",
+                 help="As faixas não são rótulos de treino: são cortes na probabilidade da random forest.")
+    st.markdown("Os cortes foram escolhidos **só com o treino**, nas previsões que cada árvore fez para os pedidos que "
+                "ela não viu (out-of-bag): **alto** é o corte que equilibra precisão e recall (maior F1); **médio** "
+                "começa no corte em que médio + alto juntos pegam 80% dos casos. A tabela confere em 2025.")
+    for c in [ATRASADO, CANCELADO]:
+        f = faixas[faixas.classe == c].copy()
+        st.markdown(f"**Risco de terminar {c}**")
+        st.dataframe(pd.DataFrame({
+            "Faixa": f["faixa"], "Pedidos de 2025 na faixa": f["pedidos_teste"].map(metricas.numero),
+            "% dos pedidos": f["pct_dos_pedidos"].map(pct),
+            f"Terminaram {c}": f["taxa_real"].map(pct),
+            f"% de todos os {PLURAL[c]}": f["pct_dos_casos_reais"].map(pct)}), hide_index=True, width="stretch")
+    fa = faixas.set_index(["classe", "faixa"])
+    leitura(f"Exemplo: entre os pedidos de 2025 que caíram na faixa alta de cancelamento, "
+            f"{pct(fa.loc[(CANCELADO, 'alto'), 'taxa_real'])} terminaram de fato cancelados, contra "
+            f"{pct(fa.loc[(CANCELADO, 'baixo'), 'taxa_real'])} na faixa baixa. É essa diferença que permite à triagem "
+            "olhar primeiro para os pedidos com cara de classificação errada ou de duplicidade.")
+    pega = 1 - fa.loc[(ATRASADO, "baixo"), "pct_dos_casos_reais"]
+    leitura(f"O corte do atraso envelheceu: no treino, médio + alto pegavam 80% dos atrasados; em 2025, pegam "
+            f"{pct(pega)}. Boa parte dos atrasados de 2021 a 2024 é a fila que nunca saiu do cadastro, e os atrasos de "
+            "2025 se parecem menos com ela. Na prática, os cortes têm de ser refeitos a cada ano, com os dados novos.")
+
+# --- Simulador e auditoria ------------------------------------------------------------------------------------
+opcoes = resumo["opcoes_simulador"]
+servicos = pd.DataFrame(opcoes["servicos"])
+bairros = pd.DataFrame(opcoes["bairros"])
+limites = resumo["limites_faixas"]
+
+
+def _linha(servico: str, bairro: str, tipo: str, demandante: str, dia: date) -> pd.DataFrame:
+    s = servicos.set_index("servico").loc[servico]
+    return pd.DataFrame([{"tipo": tipo, "demandante": demandante,
+                          "rpa": bairros.set_index("bairro").loc[bairro, "rpa"], "grupo": s["grupo"],
+                          "mes": str(dia.month), "dia_semana": str(dia.weekday()), "servico": servico,
+                          "bairro": bairro}])[VARIAVEIS]
+
+
+def _num_dia(dia: str) -> str:
+    return f"num {dia}" if dia in ("sábado", "domingo") else f"numa {dia}"
+
+
+def _mostrar_previsao(linha: pd.DataFrame, real: str | None = None) -> None:
+    probs = pd.DataFrame({"Random forest": floresta.predict_proba(linha)[0],
+                          "Árvore de decisão": arvore.predict_proba(linha)[0]}, index=floresta.classes_)
+    ca, cb = st.columns([3, 2])
+    with ca:
+        d = probs.reset_index(names="desfecho").melt("desfecho", var_name="modelo", value_name="p")
+        d["txt"] = d["p"].map(pct)
+        g = alt.Chart(d).mark_bar().encode(
+            x=alt.X("p:Q", title="probabilidade", scale=alt.Scale(domain=[0, 1]), axis=alt.Axis(format="%")),
+            y=alt.Y("desfecho:N", sort=list(CLASSES), title=None, axis=alt.Axis(labelLimit=200)),
+            yOffset=alt.YOffset("modelo:N", sort=list(COR_MODELO)),
+            color=alt.Color("modelo:N", scale=alt.Scale(domain=list(COR_MODELO), range=list(COR_MODELO.values())),
+                            legend=alt.Legend(orient="bottom", title=None)),
+            tooltip=["modelo:N", "desfecho:N", alt.Tooltip("txt:N", title="Probabilidade")])
+        st.altair_chart(g.properties(height=210), width="stretch")
+    with cb:
+        for c in [ATRASADO, CANCELADO]:
+            p = probs.loc[c, "Random forest"]
+            faixa = faixa_de_risco(p, limites[c]["medio"], limites[c]["alto"])
+            taxa = faixas.set_index(["classe", "faixa"]).loc[(c, faixa), "taxa_real"]
+            st.markdown(f"Risco de **{c}**: **{faixa}**  \n"
+                        f"<span style='opacity:.8;font-size:.85rem'>em 2025, {pct(taxa)} dos pedidos nessa faixa "
+                        f"terminaram {c}</span>", unsafe_allow_html=True)
+        if real:
+            st.markdown(real)
+    alvo = "este pedido" if real is None else "os pedidos deste perfil"
+    with st.expander(f"Auditoria: as perguntas que a árvore de decisão fez para {alvo}", expanded=real is None):
+        passos = caminho_na_arvore(arvore, linha)
+        st.markdown("\n".join(f"{i}. {p.pergunta} → **{p.resposta}**" for i, p in enumerate(passos, 1))
+                    + f"\n\n**Folha:** a árvore prevê **{arvore.predict(linha)[0]}**.")
+
+
+with aba_sim:
+    st.subheader("Simule um Pedido", help="Escolha o que se sabe no cadastro e veja o que os dois modelos preveem.")
+    with st.form("clf_simulador"):
+        f1, f2 = st.columns(2)
+        servico = f1.selectbox("Serviço", servicos["servico"], index=0, key="clf_servico",
+                               format_func=lambda s: f"{servicos.set_index('servico').loc[s, 'servico_nome']} "
+                                                     f"({servicos.set_index('servico').loc[s, 'grupo']})")
+        bairro = f2.selectbox("Bairro", bairros["bairro"], key="clf_bairro")
+        f3, f4, f5 = st.columns(3)
+        tipo = f3.selectbox("Tipo de entrada", opcoes["tipos"], key="clf_tipo")
+        demandante = f4.selectbox("Quem pediu", opcoes["demandantes"], key="clf_demandante")
+        dia = f5.date_input("Data do cadastro", value=date(2025, 6, 2), format="DD/MM/YYYY", key="clf_data")
+        st.form_submit_button("Classificar", type="primary")
+    linha = _linha(servico, bairro, tipo, demandante, dia)
+    p90 = servicos.set_index("servico").loc[servico, "p90"]
+    st.caption(f"Prazo típico deste serviço (p90 dos atendidos de 2021 a 2024): {metricas.dias(p90)}. Passou disso, "
+               "o pedido conta como atrasado.")
+    _mostrar_previsao(linha)
+
+    st.subheader("Três Perfis Reais de 2025",
+                 help="Para não mostrar pedidos individuais, cada exemplo é um perfil: uma combinação das 8 variáveis "
+                      "que se repete em pelo menos 10 pedidos de 2025. Todos recebem a mesma previsão e a mesma "
+                      "trilha da árvore.")
+    if st.button("Sortear outros três", key="clf_sortear"):
+        st.session_state["clf_semente"] = st.session_state.get("clf_semente", 0) + 1
+    perfis = _perfis()
+    semente = st.session_state.get("clf_semente", 0)
+    for c in CLASSES:
+        r = perfis[perfis.desfecho == c].sample(1, random_state=semente).iloc[0]
+        st.markdown(f"**{r.servico_nome.title()}** · {r.bairro} · {r.tipo} · {r.demandante.title()} · "
+                    f"cadastro em {MESES[int(r.mes) - 1]}, {_num_dia(DIAS_DA_SEMANA[int(r.dia_semana)])}")
+        real = (f"Em 2025, **{metricas.numero(r.n)} pedidos** com este perfil: "
+                + ", ".join(f"{pct(r[k] / r.n)} {PLURAL[k]}" for k in CLASSES) + ".")
+        _mostrar_previsao(r[VARIAVEIS].to_frame().T, real=real)
+        st.divider()
+
+# --- Vai atrasar? ---------------------------------------------------------------------------------------------
+with aba_bin:
+    st.subheader("Análise Secundária: Este Pedido Vai Atrasar?",
+                 help="Binário, sem os cancelados: no prazo × atrasado ou parado.")
+    b = metr[metr.analise == "vai atrasar"].copy()
+    st.dataframe(pd.DataFrame({
+        "Modelo": b["modelo"], "Desfecho": b["classe"], "Precisão": b["precisao"].map(pct),
+        "Recall": b["recall"].map(pct), "F1": b["f1"].map(lambda v: metricas.numero(v, 2)),
+        "AUC ROC": b["auc_roc"].map(lambda v: metricas.numero(v, 2)),
+        "Área PR": b["area_pr"].map(lambda v: metricas.numero(v, 2)),
+        "Acurácia (teste)": b["acuracia_teste"].map(pct)}), hide_index=True, width="stretch")
+    cb = curvas[(curvas.analise == "vai atrasar") & (curvas.classe == ATRASADO)]
+    rb = b[(b.modelo == "Random forest") & (b.classe == ATRASADO)].iloc[0]
+    g1, g2 = st.columns(2)
+    for col, tipo, titulo, tx, ty in [
+            (g1, "roc", "Curva ROC", "alarmes falsos (FPR)", "atrasos encontrados (recall)"),
+            (g2, "pr", "Curva Precisão × Recall", "atrasos encontrados (recall)", "acerto ao marcar (precisão)")]:
+        with col:
+            st.markdown(f"**{titulo}**")
+            linhas = alt.Chart(cb[cb.curva == tipo]).mark_line(strokeWidth=2.5).encode(
+                x=alt.X("x:Q", title=tx, scale=alt.Scale(domain=[0, 1])),
+                y=alt.Y("y:Q", title=ty, scale=alt.Scale(domain=[0, 1])),
+                color=alt.Color("modelo:N", scale=alt.Scale(domain=list(COR_MODELO), range=list(COR_MODELO.values())),
+                                legend=alt.Legend(orient="bottom", title=None)))
+            ref = (alt.Chart(pd.DataFrame({"x": [0, 1], "y": [0, 1]})).mark_line(strokeDash=[4, 4], color=CINZA)
+                   .encode(x="x", y="y") if tipo == "roc" else
+                   alt.Chart(pd.DataFrame({"y": [rb.prevalencia]})).mark_rule(strokeDash=[4, 4], color=CINZA)
+                   .encode(y="y:Q"))
+            st.altair_chart((linhas + ref).properties(height=300), width="stretch")
+    leitura(f"Só com o que se sabe no cadastro, a random forest separa os pedidos que vão atrasar com AUC de "
+            f"{metricas.numero(rb.auc_roc, 2)}. Quando marca um pedido como atrasado, acerta {pct(rb.precisao)} das "
+            f"vezes, contra {pct(rb.prevalencia)} de um sorteio.")
+
+# --- Como foi feito -------------------------------------------------------------------------------------------
+with aba_metodo:
+    st.subheader("Dados, Rótulo e Divisão")
+    st.markdown(f"""
+- **Dados:** {resumo['fonte']}. Uma linha por pedido; as movimentações vão até {pd.Timestamp(resumo['data_referencia']):%d/%m/%Y}, a data de referência.
+- **Rótulo (desfecho):** *no prazo* = atendido até o prazo típico do serviço; *atrasado ou parado* = atendido depois dele
+  ou ainda aberto depois dele; *cancelado* = cancelado pela Emlurb. O prazo típico é o p90 dos dias até atender de cada
+  serviço, calculado **só com os atendidos do treino** (serviço com menos de 30 atendidos usa o do grupo). Pedido aberto
+  e ainda dentro do prazo fica sem rótulo, porque não se sabe como vai terminar.
+- **Variáveis (só o que se sabe no cadastro):** serviço, grupo, bairro, RPA, tipo de entrada, quem pediu, mês e dia da
+  semana. A **empresa executora ficou de fora**: ela é atribuída depois e entrega o resultado (com empresa, 92% são
+  atendidos; sem, 46% continuam só cadastrados). Seria vazamento.
+- **Divisão temporal:** treino com os pedidos de 2021 a 2024, teste com os de 2025 (Aula 26: treino no passado, teste no
+  futuro). Em 2025 os cancelamentos dobraram, então o teste mede o modelo diante de uma mudança real.
+- **Encoding (Aula 26):** one-hot em tipo, quem pediu, RPA, grupo, mês e dia (categoria com menos de 50 pedidos vira
+  "rara"); target encoding em serviço e bairro, com validação cruzada interna. Tudo dentro do Pipeline, ajustado só no treino.
+- **Modelos (Aula 25):** árvore de decisão (profundidade até 12, folhas com 50 pedidos ou mais), que serve de referência e
+  permite auditar cada decisão; random forest com 100 árvores (profundidade até 18, folhas com 50 ou mais). As duas dão
+  peso igual aos três desfechos (`class_weight`), porque os raros são os que interessam.
+""")
+    tab_dist = dist.pivot(index="desfecho", columns="conjunto", values="n").reindex(list(CLASSES))
+    st.dataframe(pd.DataFrame({
+        "Desfecho": tab_dist.index, "O que é": [DESCRICAO_CLASSE[c] for c in tab_dist.index],
+        "Treino (2021–2024)": [f"{metricas.numero(v)} ({pct(v / tab_dist['treino'].sum())})" for v in tab_dist["treino"]],
+        "Teste (2025)": [f"{metricas.numero(v)} ({pct(v / tab_dist['teste'].sum())})" for v in tab_dist["teste"]]}),
+        hide_index=True, width="stretch")
+    st.subheader("Limites")
+    st.markdown(f"""
+- **Tipo de entrada e quem pediu só existem no sistema da Emlurb.** Sem essas duas variáveis, a AUC do "vai atrasar?"
+  cai de {metricas.numero(rb.auc_roc, 2)} para {metricas.numero(resumo['auc_vai_atrasar_so_base_aberta'], 2)}. Por isso o
+  modelo não classifica a fila aberta do Painel Geral, que vem da base aberta; ele serve onde o sistema da Emlurb chega
+  inteiro, como na aplicação do RecifeView.
+- **As probabilidades não são calibradas:** o peso igual entre os desfechos infla as classes raras. Por isso a página
+  mostra as faixas de risco com a taxa real de cada uma em 2025.
+- **Triagem, não decisão:** quando a random forest marca um pedido como cancelado, acerta
+  {pct(rf_cl.loc[CANCELADO, 'precisao'])} das vezes (contra {pct(rf_cl.loc[CANCELADO, 'prevalencia'])} de um sorteio).
+  Serve para apontar onde olhar primeiro, ao lado do AHP (que diz o que importa para a gestão).
+- **Sem o texto do pedido:** o motivo do cancelamento "demanda não confere com o tipo de serviço" pede o texto que o
+  cidadão escreveu, que não veio na LAI.
+""")
+    st.caption("Código: `pipeline/classificador.py` (treino e avaliação) e `src/classificador.py` (auditoria e faixas). "
+               "Os dados da LAI não ficam no repositório; ficam só os resultados e os dois modelos treinados.")

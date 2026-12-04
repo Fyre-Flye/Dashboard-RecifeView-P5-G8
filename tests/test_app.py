@@ -40,6 +40,22 @@ def test_painel_geral_simula_sorteia_e_volta_para_hoje_sem_erro():
         assert at.session_state["wr_modo"] == modo
 
 
+def test_classificador_simula_sorteia_e_audita_sem_erro():
+    # Os filtros não se aplicam a esta página (base da LAI, cidade inteira): basta abrir uma vez e usar.
+    at = AppTest.from_file(APP, default_timeout=180)
+    at.switch_page("views/classificador.py").run()
+    assert not at.exception, [e.value for e in at.exception]
+    at.selectbox(key="clf_demandante").set_value("CAMARA DE VEREADORES")
+    at.selectbox(key="clf_tipo").set_value("EXTERNA")
+    next(b for b in at.button if b.label == "Classificar").click().run()
+    assert not at.exception, [e.value for e in at.exception]
+    textos = " ".join(m.value for m in at.markdown)
+    assert "Folha:" in textos and "→" in textos            # a auditoria da árvore aparece
+    at.button(key="clf_sortear").click().run()
+    assert not at.exception, [e.value for e in at.exception]
+    assert at.session_state["clf_semente"] == 1
+
+
 def test_paginas_nao_usam_correlacao_que_depende_do_scipy():
     # O Streamlit Cloud instala só o requirements.txt, sem scipy; corr(method="spearman") quebrava a página online.
     from pathlib import Path

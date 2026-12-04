@@ -1,0 +1,33 @@
+variavel,importancia,analise,modelo
+servico,62.62786397910176,desfecho,Árvore de decisão
+demandante,11.739581708279822,desfecho,Árvore de decisão
+tipo,9.667422955048016,desfecho,Árvore de decisão
+bairro,5.03173903125123,desfecho,Árvore de decisão
+mes,5.0005240826522845,desfecho,Árvore de decisão
+rpa,3.684917269437275,desfecho,Árvore de decisão
+grupo,2.055708460852891,desfecho,Árvore de decisão
+dia_semana,0.19224251337672674,desfecho,Árvore de decisão
+servico,53.328971652120046,desfecho,Random forest
+grupo,13.984820783909912,desfecho,Random forest
+demandante,12.552855485375,desfecho,Random forest
+tipo,7.3907984247298835,desfecho,Random forest
+bairro,5.587317953290396,desfecho,Random forest
+mes,4.061331813363502,desfecho,Random forest
+rpa,2.578522035659767,desfecho,Random forest
+dia_semana,0.5153818515514892,desfecho,Random forest
+servico,66.05002240369895,vai atrasar,Árvore de decisão
+demandante,14.20227467603027,vai atrasar,Árvore de decisão
+mes,5.17177931792149,vai atrasar,Árvore de decisão
+tipo,4.476284520237753,vai atrasar,Árvore de decisão
+grupo,3.9516529116089534,vai atrasar,Árvore de decisão
+bairro,3.231288892937346,vai atrasar,Árvore de decisão
+rpa,2.7170614703236935,vai atrasar,Árvore de decisão
+dia_semana,0.19963580724154784,vai atrasar,Árvore de decisão
+servico,42.58428152808833,vai atrasar,Random forest
+grupo,26.577405399333216,vai atrasar,Random forest
+demandante,16.051205753048713,vai atrasar,Random forest
+mes,5.466830152515205,vai atrasar,Random forest
+tipo,4.280210904098862,vai atrasar,Random forest
+rpa,2.341734218277086,vai atrasar,Random forest
+bairro,2.28787573238866,vai atrasar,Random forest
+dia_semana,0.41045631224993634,vai atrasar,Random forest

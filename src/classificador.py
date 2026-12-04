@@ -1,0 +1,109 @@
+"""Partes do classificador de desfecho usadas tanto pelo pipeline quanto pela página do painel.
+
+O classificador prevê, com o que se sabe no cadastro de um pedido do 156, como ele vai terminar:
+no prazo, atrasado ou parado, ou cancelado. Os rótulos vêm do sistema da Emlurb (dados da LAI de 13/11/2026),
+não do AHP: o AHP como rótulo seria circular (o modelo só reaprenderia a fórmula do grupo).
+
+Este módulo não importa o Streamlit, para o pipeline poder usá-lo.
+"""
+
+from dataclasses import dataclass
+
+import numpy as np
+import pandas as pd
+
+NO_PRAZO = "no prazo"
+ATRASADO = "atrasado ou parado"
+CANCELADO = "cancelado"
+CLASSES = (NO_PRAZO, ATRASADO, CANCELADO)
+CLASSES_DE_RISCO = (ATRASADO, CANCELADO)
+
+# Variáveis conhecidas no momento do cadastro (nada que dependa do que aconteceu depois).
+VARIAVEIS_BAIXA_CARDINALIDADE = ["tipo", "demandante", "rpa", "grupo", "mes", "dia_semana"]
+VARIAVEIS_ALTA_CARDINALIDADE = ["servico", "bairro"]
+VARIAVEIS = VARIAVEIS_BAIXA_CARDINALIDADE + VARIAVEIS_ALTA_CARDINALIDADE
+
+NOMES_VARIAVEIS = {
+    "tipo": "tipo de entrada",
+    "demandante": "quem pediu",
+    "rpa": "RPA",
+    "grupo": "grupo de serviço",
+    "mes": "mês do cadastro",
+    "dia_semana": "dia da semana do cadastro",
+    "servico": "serviço",
+    "bairro": "bairro",
+}
+DIAS_DA_SEMANA = ["segunda", "terça", "quarta", "quinta", "sexta", "sábado", "domingo"]
+MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro",
+         "novembro", "dezembro"]
+FAIXAS = ("baixo", "médio", "alto")
+
+
+@dataclass(frozen=True)
+class PassoDaArvore:
+    pergunta: str
+    resposta: str
+
+
+def faixa_de_risco(probabilidade: float, limite_medio: float, limite_alto: float) -> str:
+    """Faixa de risco a partir da probabilidade do modelo e dos dois cortes escolhidos no treino."""
+    if probabilidade >= limite_alto:
+        return "alto"
+    if probabilidade >= limite_medio:
+        return "médio"
+    return "baixo"
+
+
+def _variavel_e_categoria(nome_coluna: str) -> tuple[str, str]:
+    """'baixa__tipo_APP' -> ('tipo', 'APP'); 'alta__servico_cancelado' -> ('servico', 'cancelado')."""
+    sem_prefixo = nome_coluna.split("__", 1)[1]
+    variavel = max((v for v in VARIAVEIS if sem_prefixo == v or sem_prefixo.startswith(v + "_")), key=len)
+    return variavel, sem_prefixo[len(variavel) + 1:]
+
+
+def _rotulo_categoria(variavel: str, categoria: str) -> str:
+    if categoria == "infrequent_sklearn":
+        return "uma categoria rara no treino"
+    if variavel == "dia_semana":
+        return DIAS_DA_SEMANA[int(categoria)]
+    if variavel == "mes":
+        return MESES[int(categoria) - 1]
+    return categoria
+
+
+def _pergunta(nome_coluna: str, valor: float, limiar: float) -> PassoDaArvore:
+    variavel, categoria = _variavel_e_categoria(nome_coluna)
+    nome = NOMES_VARIAVEIS[variavel]
+    if nome_coluna.startswith("baixa__"):
+        return PassoDaArvore(f"{nome[0].upper() + nome[1:]} é {_rotulo_categoria(variavel, categoria)}?",
+                             "sim" if valor > limiar else "não")
+    # Target encoding: a coluna guarda a fração do histórico (treino) que terminou naquela classe.
+    acima = valor > limiar
+    casas = 0 if round(valor * 100) != round(limiar * 100) else 1   # 4,3% contra 4,1% não pode virar "4% > 4%"
+    return PassoDaArvore(
+        f"No histórico, os pedidos deste {nome} terminam '{categoria}' em mais de {_pct(limiar, casas)} dos casos?",
+        f"{'sim' if acima else 'não'} ({_pct(valor, casas)})")
+
+
+def _pct(fracao: float, casas: int) -> str:
+    return f"{fracao * 100:.{casas}f}%".replace(".", ",")
+
+
+def caminho_na_arvore(modelo_arvore, linha: pd.DataFrame) -> list[PassoDaArvore]:
+    """Perguntas que a árvore de decisão fez para esta linha, da raiz até a folha (auditoria da decisão)."""
+    preparo = modelo_arvore.named_steps["preparo"]
+    arvore = modelo_arvore.named_steps["modelo"]
+    x = np.asarray(preparo.transform(linha[VARIAVEIS]), dtype=float)
+    nomes = preparo.get_feature_names_out()
+    nos = arvore.decision_path(x).indices
+    estrutura = arvore.tree_
+    return [_pergunta(nomes[estrutura.feature[no]], x[0, estrutura.feature[no]], estrutura.threshold[no])
+            for no in nos[:-1]]   # o último nó é a folha, onde a decisão já foi tomada
+
+
+def importancia_por_variavel(modelo) -> pd.Series:
+    """Soma a importância das colunas geradas pelo encoding de volta na variável original, em %."""
+    nomes = modelo.named_steps["preparo"].get_feature_names_out()
+    importancias = modelo.named_steps["modelo"].feature_importances_
+    variaveis = [_variavel_e_categoria(n)[0] for n in nomes]
+    return (pd.Series(importancias, index=variaveis).groupby(level=0).sum() * 100).sort_values(ascending=False)

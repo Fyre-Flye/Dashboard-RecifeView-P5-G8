@@ -1,0 +1,1326 @@
+{
+ "fonte": "Resposta da LAI da Emprel (13/11/2026): pedidos do sistema da Emlurb cadastrados de 2021 a 2025",
+ "data_referencia": "2025-12-31",
+ "pedidos_na_base": 560373,
+ "pedidos_com_desfecho": 516837,
+ "treino": 410800,
+ "teste": 106037,
+ "distribuicao": [
+  {
+   "conjunto": "teste",
+   "desfecho": "atrasado ou parado",
+   "n": 13100
+  },
+  {
+   "conjunto": "teste",
+   "desfecho": "cancelado",
+   "n": 14456
+  },
+  {
+   "conjunto": "teste",
+   "desfecho": "no prazo",
+   "n": 78481
+  },
+  {
+   "conjunto": "treino",
+   "desfecho": "atrasado ou parado",
+   "n": 91175
+  },
+  {
+   "conjunto": "treino",
+   "desfecho": "cancelado",
+   "n": 28754
+  },
+  {
+   "conjunto": "treino",
+   "desfecho": "no prazo",
+   "n": 290871
+  }
+ ],
+ "limites_faixas": {
+  "atrasado ou parado": {
+   "medio": 0.280484224995599,
+   "alto": 0.40143472068019187
+  },
+  "cancelado": {
+   "medio": 0.33562032666938907,
+   "alto": 0.5855748914889161
+  }
+ },
+ "oob_acuracia_floresta": 0.7424074975657254,
+ "auc_vai_atrasar_so_base_aberta": 0.6465611781759596,
+ "opcoes_simulador": {
+  "servicos": [
+   {
+    "servico": "25",
+    "n": 138755,
+    "servico_nome": "MANUTENCAO EM LAMPADA APAGADA",
+    "grupo": "ILUMINACAO PUBLICA",
+    "p90": 12.0
+   },
+   {
+    "servico": "3",
+    "n": 35883,
+    "servico_nome": "REMOCAO DE ENTULHOS",
+    "grupo": "LIMPEZA URBANA",
+    "p90": 13.0
+   },
+   {
+    "servico": "16",
+    "n": 31724,
+    "servico_nome": "VISTORIA DE ARVORES",
+    "grupo": "ARBORIZACAO",
+    "p90": 71.0
+   },
+   {
+    "servico": "23",
+    "n": 24729,
+    "servico_nome": "ACENDER CIRCUITO",
+    "grupo": "ILUMINACAO PUBLICA",
+    "p90": 8.0
+   },
+   {
+    "servico": "41",
+    "n": 16668,
+    "servico_nome": "CAPINACAO EM VIA PAVIMENTADA",
+    "grupo": "LIMPEZA URBANA",
+    "p90": 100.0
+   },
+   {
+    "servico": "8",
+    "n": 14877,
+    "servico_nome": "PODA DE ARVORES",
+    "grupo": "ARBORIZACAO",
+    "p90": 192.0
+   },
+   {
+    "servico": "4",
+    "n": 13642,
+    "servico_nome": "LIMPEZA DE GALERIAS E VALETAS",
+    "grupo": "DRENAGEM",
+    "p90": 1144.0
+   },
+   {
+    "servico": "141",
+    "n": 10229,
+    "servico_nome": "CAPINACAO EM VIA NAO PAVIMENTADA",
+    "grupo": "LIMPEZA URBANA",
+    "p90": 85.0
+   },
+   {
+    "servico": "72",
+    "n": 8847,
+    "servico_nome": "RECUP. DE ABATIMENTO GALERIA",
+    "grupo": "DRENAGEM",
+    "p90": 434.79999999999836
+   },
+   {
+    "servico": "18",
+    "n": 8743,
+    "servico_nome": "REPOSICAO TAMPA DE POCO, GALERIAS,MEIO FIO E PRE-MOLDADOS",
+    "grupo": "DRENAGEM",
+    "p90": 799.1999999999998
+   },
+   {
+    "servico": "65",
+    "n": 6575,
+    "servico_nome": "OPERACAO TAPA-BURACO",
+    "grupo": "PAVIMENTACAO",
+    "p90": 104.0
+   },
+   {
+    "servico": "74",
+    "n": 6164,
+    "servico_nome": "RECUPERACAO DE PAVIMENTO PARALELEPIPEDO",
+    "grupo": "PAVIMENTACAO",
+    "p90": 972.6000000000004
+   },
+   {
+    "servico": "21",
+    "n": 6109,
+    "servico_nome": "APAGAR LAMPADA",
+    "grupo": "ILUMINACAO PUBLICA",
+    "p90": 9.0
+   },
+   {
+    "servico": "10",
+    "n": 5825,
+    "servico_nome": "LUMINARIAS",
+    "grupo": "ILUMINACAO PUBLICA",
+    "p90": 589.0
+   },
+   {
+    "servico": "51",
+    "n": 5721,
+    "servico_nome": "REGULARIZACAO DE VARRICAO DE VIA OU ESVAZIAR PAPELEIRA",
+    "grupo": "FISCALIZACAO URBANA",
+    "p90": 14.0
+   },
+   {
+    "servico": "700",
+    "n": 5705,
+    "servico_nome": "DENUNCIA DE ARBOVIROSES (DENGUE, CHIKUNGUNYA, ZIKA VIRUS)",
+    "grupo": "DENUNCIAS",
+    "p90": 496.0
+   },
+   {
+    "servico": "434",
+    "n": 4714,
+    "servico_nome": "IMPLANTAR LUMINARIA LED",
+    "grupo": "ILUMINACAO PUBLICA",
+    "p90": 167.0
+   },
+   {
+    "servico": "17",
+    "n": 4411,
+    "servico_nome": "TERRAPLANAGEM DE RUAS",
+    "grupo": "PAVIMENTACAO",
+    "p90": 314.0
+   },
+   {
+    "servico": "71",
+    "n": 4244,
+    "servico_nome": "RECAPEAMENTO ASFALTICO",
+    "grupo": "PAVIMENTACAO",
+    "p90": 959.4000000000003
+   },
+   {
+    "servico": "85",
+    "n": 3281,
+    "servico_nome": "LIMPEZA DE ESCADARIAS",
+    "grupo": "LIMPEZA URBANA",
+    "p90": 91.0
+   },
+   {
+    "servico": "50",
+    "n": 3159,
+    "servico_nome": "REGULARIZAR COLETA DOMICILIAR",
+    "grupo": "COLETA URBANA",
+    "p90": 8.0
+   },
+   {
+    "servico": "20",
+    "n": 3006,
+    "servico_nome": "IMPLANTACAO DE POSTE",
+    "grupo": "POSTE",
+    "p90": 450.8000000000004
+   },
+   {
+    "servico": "11",
+    "n": 2898,
+    "servico_nome": "LIMPEZA DE CANAL",
+    "grupo": "MACRODRENAGEM",
+    "p90": 541.1000000000023
+   },
+   {
+    "servico": "97",
+    "n": 2776,
+    "servico_nome": "RECUP.DE CANALETAS DE DRENAGEM",
+    "grupo": "DRENAGEM",
+    "p90": 558.0
+   },
+   {
+    "servico": "81",
+    "n": 2689,
+    "servico_nome": "LIMPEZA DE CANALETA",
+    "grupo": "DRENAGEM",
+    "p90": 575.8000000000004
+   },
+   {
+    "servico": "57",
+    "n": 2136,
+    "servico_nome": "MANUTENCAO RECUPERACAO DE ESCADARIA, CANALETA E CORRIMAO",
+    "grupo": "ESCADARIA",
+    "p90": 1323.0
+   },
+   {
+    "servico": "241",
+    "n": 1931,
+    "servico_nome": "REPOSICAO VAO DE REDE",
+    "grupo": "ILUMINACAO PUBLICA",
+    "p90": 36.0
+   },
+   {
+    "servico": "15",
+    "n": 1782,
+    "servico_nome": "ERRADICACAO DE ARVORES",
+    "grupo": "ARBORIZACAO",
+    "p90": 116.60000000000014
+   },
+   {
+    "servico": "28",
+    "n": 1690,
+    "servico_nome": "REPOSICAO DE LUMINARIA",
+    "grupo": "ILUMINACAO PUBLICA",
+    "p90": 450.0
+   },
+   {
+    "servico": "1",
+    "n": 1578,
+    "servico_nome": "REMOCAO DE ANIMAIS MORTOS PEQUENOS",
+    "grupo": "LIMPEZA URBANA",
+    "p90": 3.0
+   },
+   {
+    "servico": "217",
+    "n": 1573,
+    "servico_nome": "PROJETO DE PAVIMENTACAO E DRENAGEM",
+    "grupo": "PROJETOS",
+    "p90": 1342.1
+   },
+   {
+    "servico": "29",
+    "n": 1547,
+    "servico_nome": "REPOSICAO DESL. E RET. DE POSTE",
+    "grupo": "ILUMINACAO PUBLICA",
+    "p90": 34.0
+   },
+   {
+    "servico": "255",
+    "n": 1534,
+    "servico_nome": "QUEDA DE ARVORE",
+    "grupo": "ARBORIZACAO",
+    "p90": 4.0
+   },
+   {
+    "servico": "250",
+    "n": 1503,
+    "servico_nome": "DENUNCIAS EMLURB",
+    "grupo": "DENUNCIAS",
+    "p90": 102.59999999999997
+   },
+   {
+    "servico": "52",
+    "n": 1253,
+    "servico_nome": "REMOCAO DE ANIMAIS MORTOS DE GRANDE PORTE",
+    "grupo": "LIMPEZA URBANA",
+    "p90": 2.0
+   },
+   {
+    "servico": "83",
+    "n": 1238,
+    "servico_nome": "INST. E RET. PROV. GAMBIARRA",
+    "grupo": "ILUMINACAO PROVISORIA",
+    "p90": 0.0
+   },
+   {
+    "servico": "90",
+    "n": 1176,
+    "servico_nome": "LIMPEZA DE PRACAS",
+    "grupo": "PRACAS",
+    "p90": 40.0
+   },
+   {
+    "servico": "256",
+    "n": 1119,
+    "servico_nome": "QUEDA PARCIAL ARVORE",
+    "grupo": "ARBORIZACAO",
+    "p90": 4.0
+   },
+   {
+    "servico": "69",
+    "n": 1108,
+    "servico_nome": "RECUP.E MANUT. DE PRACA",
+    "grupo": "PRACAS",
+    "p90": 1024.1000000000008
+   },
+   {
+    "servico": "9",
+    "n": 1090,
+    "servico_nome": "PLANTIO DE ARVORES OU ARBUSTO",
+    "grupo": "SEMENTEIRA",
+    "p90": 278.60000000000014
+   },
+   {
+    "servico": "77",
+    "n": 1067,
+    "servico_nome": "REMOCAO DE PODA DO CIDADAO",
+    "grupo": "LIMPEZA URBANA",
+    "p90": 10.0
+   },
+   {
+    "servico": "43",
+    "n": 1057,
+    "servico_nome": "CAPINACAO DE PRACAS AREAS VERD",
+    "grupo": "PRACAS",
+    "p90": 327.9000000000007
+   },
+   {
+    "servico": "108",
+    "n": 1047,
+    "servico_nome": "RECLAMACAO LIMPEZA URBANA",
+    "grupo": "LIMPEZA URBANA",
+    "p90": 88.0
+   },
+   {
+    "servico": "242",
+    "n": 939,
+    "servico_nome": "POSICIONAR LUMINARIA",
+    "grupo": "ILUMINACAO PUBLICA",
+    "p90": 11.5
+   },
+   {
+    "servico": "22",
+    "n": 833,
+    "servico_nome": "APAGAR CIRCUITO",
+    "grupo": "ILUMINACAO PUBLICA",
+    "p90": 7.0
+   },
+   {
+    "servico": "84",
+    "n": 792,
+    "servico_nome": "INSTALACAO DE PAPELEIRAS",
+    "grupo": "FISCALIZACAO URBANA",
+    "p90": 186.00000000000006
+   },
+   {
+    "servico": "549",
+    "n": 714,
+    "servico_nome": "VISTORIA INTERVENCAO INDEVIDA EM VIAS PUBLICAS",
+    "grupo": "PAVIMENTACAO",
+    "p90": 294.0
+   },
+   {
+    "servico": "110",
+    "n": 589,
+    "servico_nome": "FISCALIZACAO DE DESCARTE IRREGULAR DE PODA",
+    "grupo": "FISCALIZACAO URBANA",
+    "p90": 8.0
+   },
+   {
+    "servico": "80",
+    "n": 550,
+    "servico_nome": "RECUPERACAO E MANUTENCAO DAS CALCADAS PUBLICAS DO RECIFE",
+    "grupo": "MANUT. URBANA",
+    "p90": 1153.8000000000002
+   },
+   {
+    "servico": "62",
+    "n": 501,
+    "servico_nome": "MANUTENCAO RECUPERACAO EM MUROS DE ARRIMO",
+    "grupo": "MANUT. URBANA",
+    "p90": 1153.8000000000002
+   },
+   {
+    "servico": "82",
+    "n": 497,
+    "servico_nome": "RECUP. DE CANALETA DE ESCADARIA",
+    "grupo": "ESCADARIA",
+    "p90": 1033.0
+   },
+   {
+    "servico": "6",
+    "n": 494,
+    "servico_nome": "MUDANCA DE PONTO DE CONFINAMENTO DE LIXO",
+    "grupo": "PLANEJAMENTO DE LIMPEZA URBANA",
+    "p90": 282.79999999999995
+   },
+   {
+    "servico": "244",
+    "n": 491,
+    "servico_nome": "IMP. COLETA SELETIVA",
+    "grupo": "COLETA SELETIVA",
+    "p90": 17.0
+   },
+   {
+    "servico": "48",
+    "n": 450,
+    "servico_nome": "PINTURA DE MEIO FIO",
+    "grupo": "LIMPEZA URBANA",
+    "p90": 424.3
+   },
+   {
+    "servico": "38",
+    "n": 443,
+    "servico_nome": "REG. COLETA SELETIVA",
+    "grupo": "COLETA SELETIVA",
+    "p90": 20.0
+   },
+   {
+    "servico": "249",
+    "n": 417,
+    "servico_nome": "RETIRADA DE MATERIAIS - SERVICOS",
+    "grupo": "PAVIMENTACAO",
+    "p90": 294.0
+   },
+   {
+    "servico": "24",
+    "n": 403,
+    "servico_nome": "LIMPEZA DE COQUEIROS PALMEIRAS",
+    "grupo": "ARBORIZACAO",
+    "p90": 53.599999999999994
+   },
+   {
+    "servico": "246",
+    "n": 393,
+    "servico_nome": "PALESTRA COLETA SELETIVA",
+    "grupo": "COLETA SELETIVA",
+    "p90": 30.0
+   },
+   {
+    "servico": "93",
+    "n": 365,
+    "servico_nome": "CONSERTO DE CALCADAS E MUROS",
+    "grupo": "CALCADAS ARVORES",
+    "p90": 62.0
+   },
+   {
+    "servico": "76",
+    "n": 360,
+    "servico_nome": "REMOCAO DE AREIA OU BARRO DE ENXURRADA",
+    "grupo": "LIMPEZA URBANA",
+    "p90": 13.0
+   },
+   {
+    "servico": "109",
+    "n": 332,
+    "servico_nome": "FISCALIZACAO EM TERRENO IRREGULAR",
+    "grupo": "FISCALIZACAO URBANA",
+    "p90": 39.0
+   },
+   {
+    "servico": "27",
+    "n": 320,
+    "servico_nome": "INST. E RET. PROV. ILUMINACAO PROJETORES",
+    "grupo": "ILUMINACAO PROVISORIA",
+    "p90": 0.0
+   },
+   {
+    "servico": "103",
+    "n": 313,
+    "servico_nome": "IMPLANTACAO DE VARRICAO DE VIAS PAVIMENTADA",
+    "grupo": "FISCALIZACAO URBANA",
+    "p90": 39.5
+   },
+   {
+    "servico": "45",
+    "n": 305,
+    "servico_nome": "AVAL. INST. DE CESTAS DE LIXO",
+    "grupo": "PLANEJAMENTO DE LIMPEZA URBANA",
+    "p90": 330.2000000000003
+   },
+   {
+    "servico": "113",
+    "n": 285,
+    "servico_nome": "ERRADICACAO PONTO CRITICO LIXO - ACAO SOCIOAMBIENTAL",
+    "grupo": "ACAO EDUCATIVA",
+    "p90": 527.9999999999999
+   },
+   {
+    "servico": "78",
+    "n": 277,
+    "servico_nome": "MANUT. EM CAMPOS QUADRAS POLIESPORTIVAS",
+    "grupo": "MANUT. URBANA",
+    "p90": 1153.8000000000002
+   },
+   {
+    "servico": "42",
+    "n": 237,
+    "servico_nome": "RECUP. DE BRINQUEDOS EM PRACAS",
+    "grupo": "PRACAS",
+    "p90": 371.7000000000003
+   },
+   {
+    "servico": "14",
+    "n": 229,
+    "servico_nome": "COLETA IRREGULAR DE LIXO",
+    "grupo": "COLETA URBANA",
+    "p90": 6.0
+   },
+   {
+    "servico": "58",
+    "n": 181,
+    "servico_nome": "MANUTENCAO RECUPERACAO DE PONTILHOES E GUARDA-CORPO",
+    "grupo": "MANUT. URBANA",
+    "p90": 1153.8000000000002
+   },
+   {
+    "servico": "105",
+    "n": 179,
+    "servico_nome": "DESTOCA DE ARVORE",
+    "grupo": "ARBORIZACAO",
+    "p90": 187.8
+   },
+   {
+    "servico": "238",
+    "n": 170,
+    "servico_nome": "DANO CAUSADO LIMPEZA URBANA",
+    "grupo": "FISCALIZACAO URBANA",
+    "p90": 61.0
+   },
+   {
+    "servico": "47",
+    "n": 163,
+    "servico_nome": "LIMPEZA DE RUAS - EVENTOS",
+    "grupo": "LIMPEZA URBANA",
+    "p90": 25.200000000000017
+   },
+   {
+    "servico": "248",
+    "n": 147,
+    "servico_nome": "PONTO CRITICO-CATADOR",
+    "grupo": "COLETA SELETIVA",
+    "p90": 26.800000000000068
+   },
+   {
+    "servico": "2",
+    "n": 142,
+    "servico_nome": "RECUP. EM PAV DE CONCRETO",
+    "grupo": "PAVIMENTACAO",
+    "p90": 294.0
+   },
+   {
+    "servico": "252",
+    "n": 124,
+    "servico_nome": "DOACAO DE COLETA SELETIVA",
+    "grupo": "COLETA SELETIVA",
+    "p90": 53.499999999999986
+   },
+   {
+    "servico": "86",
+    "n": 124,
+    "servico_nome": "IDENTIF.PROPIETARIO TERRENO",
+    "grupo": "FISCALIZACAO URBANA",
+    "p90": 79.70000000000005
+   },
+   {
+    "servico": "12",
+    "n": 119,
+    "servico_nome": "INSTALACAO DE CONTENEDORES DE LIXO",
+    "grupo": "PLANEJAMENTO DE LIMPEZA URBANA",
+    "p90": 330.2000000000003
+   },
+   {
+    "servico": "104",
+    "n": 108,
+    "servico_nome": "RECLAMACAO CONTENEDOR-CACAMBA ESTACIONARIA",
+    "grupo": "FISCALIZACAO URBANA",
+    "p90": 8.5
+   },
+   {
+    "servico": "7",
+    "n": 101,
+    "servico_nome": "TRATAMENTO FITOSSANITARIO",
+    "grupo": "SEMENTEIRA",
+    "p90": 274.8
+   },
+   {
+    "servico": "388",
+    "n": 87,
+    "servico_nome": "REQUALIFICACAO DE PRACA",
+    "grupo": "PRACAS",
+    "p90": 371.7000000000003
+   },
+   {
+    "servico": "59",
+    "n": 87,
+    "servico_nome": "MANUTENCAO RECUPERACAO DE PASSARELAS DE PEDESTRES",
+    "grupo": "MANUT. URBANA",
+    "p90": 1153.8000000000002
+   },
+   {
+    "servico": "306",
+    "n": 85,
+    "servico_nome": "INST. E RET. PROV. DE QUADRO",
+    "grupo": "ILUMINACAO PROVISORIA",
+    "p90": 0.0
+   },
+   {
+    "servico": "245",
+    "n": 79,
+    "servico_nome": "IMPLANTACAO DE PEV",
+    "grupo": "COLETA SELETIVA",
+    "p90": 11.800000000000004
+   },
+   {
+    "servico": "107",
+    "n": 77,
+    "servico_nome": "RECLAMACAO MANUNTENCAO URBANA",
+    "grupo": "MANUT. URBANA",
+    "p90": 1153.8000000000002
+   },
+   {
+    "servico": "251",
+    "n": 74,
+    "servico_nome": "REMOCAO MECANIZADA",
+    "grupo": "LIMPEZA URBANA",
+    "p90": 22.0
+   },
+   {
+    "servico": "305",
+    "n": 72,
+    "servico_nome": "INST. E RET. PROV. DE PONTO DE AC",
+    "grupo": "ILUMINACAO PROVISORIA",
+    "p90": 0.0
+   },
+   {
+    "servico": "254",
+    "n": 38,
+    "servico_nome": "INST. PLACA PROIBITIVA",
+    "grupo": "FISCALIZACAO URBANA",
+    "p90": 15.0
+   },
+   {
+    "servico": "46",
+    "n": 37,
+    "servico_nome": "REMOCAO DE PONTO CRITICO",
+    "grupo": "PLANEJAMENTO DE LIMPEZA URBANA",
+    "p90": 28.199999999999996
+   },
+   {
+    "servico": "259",
+    "n": 36,
+    "servico_nome": "ELOGIOS",
+    "grupo": "DENUNCIAS",
+    "p90": 494.0
+   },
+   {
+    "servico": "60",
+    "n": 32,
+    "servico_nome": "RECUP.DA VEGETACAO DE PRACAS",
+    "grupo": "PRACAS",
+    "p90": 371.7000000000003
+   },
+   {
+    "servico": "247",
+    "n": 28,
+    "servico_nome": "MANUTENCAO EM PEV",
+    "grupo": "COLETA SELETIVA",
+    "p90": 26.800000000000068
+   },
+   {
+    "servico": "243",
+    "n": 19,
+    "servico_nome": "LIMPEZA DE LUMINARIA",
+    "grupo": "LUMINARIAS",
+    "p90": 38.599999999999994
+   },
+   {
+    "servico": "87",
+    "n": 19,
+    "servico_nome": "LIMPEZA DE PROPRIOS MUNICIPAIS",
+    "grupo": "LIMPEZA URBANA",
+    "p90": 70.0
+   },
+   {
+    "servico": "112",
+    "n": 18,
+    "servico_nome": "MANUT. E RECUP. DE BANHEIROS PUBLICOS",
+    "grupo": "MANUT. URBANA",
+    "p90": 1153.8000000000002
+   },
+   {
+    "servico": "106",
+    "n": 17,
+    "servico_nome": "MANUTENCAO RECUPERACAO DE EQUIPAMENTOS E PROPRIOS MUNICIPAIS",
+    "grupo": "MANUT. URBANA",
+    "p90": 1153.8000000000002
+   },
+   {
+    "servico": "30",
+    "n": 14,
+    "servico_nome": "IMPLANTACAO DE VAO DE REDE",
+    "grupo": "ILUMINACAO PUBLICA",
+    "p90": 15.0
+   },
+   {
+    "servico": "92",
+    "n": 14,
+    "servico_nome": "INST. E RET. PROV. TABLADOS E PALANQUES",
+    "grupo": "TABLADOS",
+    "p90": 0.0
+   },
+   {
+    "servico": "64",
+    "n": 13,
+    "servico_nome": "MANUT. RECUP. EM MONUMENTOS",
+    "grupo": "MANUT. URBANA",
+    "p90": 1153.8000000000002
+   },
+   {
+    "servico": "5",
+    "n": 7,
+    "servico_nome": "PANFLETAGEN IRREGULAR EM VIAS PUBLICAS",
+    "grupo": "LIMPEZA URBANA",
+    "p90": 70.0
+   },
+   {
+    "servico": "220",
+    "n": 7,
+    "servico_nome": "PROJETO HIDROSSANITARIO",
+    "grupo": "PROJETOS",
+    "p90": 1341.9
+   },
+   {
+    "servico": "55",
+    "n": 6,
+    "servico_nome": "COLETA HOSPITALAR IRREGULAR",
+    "grupo": "PLANEJAMENTO DE LIMPEZA URBANA",
+    "p90": 330.2000000000003
+   },
+   {
+    "servico": "216",
+    "n": 6,
+    "servico_nome": "MANUT. DE ENROCAMENTO EM PRAIA",
+    "grupo": "MANUT. URBANA",
+    "p90": 1153.8000000000002
+   },
+   {
+    "servico": "88",
+    "n": 5,
+    "servico_nome": "REBAIXAMENTO COPAS DE ARVORES",
+    "grupo": "ARBORIZACAO",
+    "p90": 99.0
+   },
+   {
+    "servico": "89",
+    "n": 4,
+    "servico_nome": "CORTE DE RAIZES DE ARVORES",
+    "grupo": "ARBORIZACAO",
+    "p90": 99.0
+   },
+   {
+    "servico": "100",
+    "n": 4,
+    "servico_nome": "OBRAS DE REQUALIFICACAO DA DRENAGEM URBANA",
+    "grupo": "MANUT. URBANA",
+    "p90": 1153.8000000000002
+   },
+   {
+    "servico": "44",
+    "n": 3,
+    "servico_nome": "ROUBO OU SEGURANCA EM CEMITERIO",
+    "grupo": "NECROPOLES",
+    "p90": 62.0
+   },
+   {
+    "servico": "303",
+    "n": 3,
+    "servico_nome": "RECLAMACOES DE MAU ATENDIMENTO",
+    "grupo": "NECROPOLES",
+    "p90": 62.0
+   },
+   {
+    "servico": "207",
+    "n": 3,
+    "servico_nome": "AVALIACAO E PARECER TECNICO",
+    "grupo": "PROJETOS",
+    "p90": 1341.9
+   },
+   {
+    "servico": "550",
+    "n": 3,
+    "servico_nome": "NOTIFICACAO INTERVENCAO INDEVIDA EM VIAS PUBLICAS",
+    "grupo": "PAVIMENTACAO",
+    "p90": 294.0
+   },
+   {
+    "servico": "201",
+    "n": 2,
+    "servico_nome": "CONTROLE TECNOLOGICO DO ASFALTO",
+    "grupo": "ESTUDO ASFALTO",
+    "p90": 0.0
+   },
+   {
+    "servico": "204",
+    "n": 2,
+    "servico_nome": "ANALISE DE PROJETO",
+    "grupo": "PROJETOS",
+    "p90": 1341.9
+   },
+   {
+    "servico": "95",
+    "n": 2,
+    "servico_nome": "PINTURA EM PONTES E CAIS",
+    "grupo": "MANUT. URBANA",
+    "p90": 1153.8000000000002
+   },
+   {
+    "servico": "111",
+    "n": 1,
+    "servico_nome": "CONECTA RECIFE",
+    "grupo": "ATENDIMENTO EMPREL",
+    "p90": 62.0
+   },
+   {
+    "servico": "253",
+    "n": 1,
+    "servico_nome": "COLETA COMPUTADORES",
+    "grupo": "COLETA SELETIVA",
+    "p90": 26.800000000000068
+   },
+   {
+    "servico": "32",
+    "n": 1,
+    "servico_nome": "INSP. E LEVANT. I.P - ESPECIAL",
+    "grupo": "ILUMINACAO PUBLICA",
+    "p90": 15.0
+   },
+   {
+    "servico": "560",
+    "n": 1,
+    "servico_nome": "REMOCAO OLEO FAIXA DE AREIA",
+    "grupo": "LIMPEZA URBANA",
+    "p90": 70.0
+   },
+   {
+    "servico": "400",
+    "n": 1,
+    "servico_nome": "RECLAMACAO RELOGIOS DIGITAIS",
+    "grupo": "MOBILIARIO URBANO",
+    "p90": 62.0
+   },
+   {
+    "servico": "63",
+    "n": 1,
+    "servico_nome": "ESTRUTURA PARA EVENTOS",
+    "grupo": "ESTRUTURA EVENTOS",
+    "p90": 62.0
+   },
+   {
+    "servico": "70",
+    "n": 1,
+    "servico_nome": "MANUTENCAO RECUPERACAO DE PONTES E VIADUTOS DA CIDADE DO RECIFE",
+    "grupo": "MANUT. URBANA",
+    "p90": 1153.8000000000002
+   }
+  ],
+  "bairros": [
+   {
+    "bairro": "Aflitos",
+    "rpa": "3"
+   },
+   {
+    "bairro": "Afogados",
+    "rpa": "5"
+   },
+   {
+    "bairro": "Agua Fria",
+    "rpa": "2"
+   },
+   {
+    "bairro": "Alto Jose Bonifacio",
+    "rpa": "3"
+   },
+   {
+    "bairro": "Alto Jose do Pinho",
+    "rpa": "3"
+   },
+   {
+    "bairro": "Alto Santa Terezinha",
+    "rpa": "2"
+   },
+   {
+    "bairro": "Alto do Mandu   Sitio Grande",
+    "rpa": "3"
+   },
+   {
+    "bairro": "Apipucos",
+    "rpa": "3"
+   },
+   {
+    "bairro": "Areias",
+    "rpa": "5"
+   },
+   {
+    "bairro": "Arruda",
+    "rpa": "2"
+   },
+   {
+    "bairro": "Barro",
+    "rpa": "5"
+   },
+   {
+    "bairro": "Beberibe",
+    "rpa": "2"
+   },
+   {
+    "bairro": "Boa Viagem",
+    "rpa": "6"
+   },
+   {
+    "bairro": "Boa Vista",
+    "rpa": "1"
+   },
+   {
+    "bairro": "Bomba do Hemeterio",
+    "rpa": "2"
+   },
+   {
+    "bairro": "Bongi",
+    "rpa": "5"
+   },
+   {
+    "bairro": "Brasilia Teimosa",
+    "rpa": "6"
+   },
+   {
+    "bairro": "Brejo da Guabiraba",
+    "rpa": "3"
+   },
+   {
+    "bairro": "Brejo de Beberibe",
+    "rpa": "3"
+   },
+   {
+    "bairro": "Cabanga",
+    "rpa": "1"
+   },
+   {
+    "bairro": "Cacote",
+    "rpa": "5"
+   },
+   {
+    "bairro": "Cajueiro",
+    "rpa": "2"
+   },
+   {
+    "bairro": "Campina do Barreto",
+    "rpa": "2"
+   },
+   {
+    "bairro": "Campo Grande",
+    "rpa": "2"
+   },
+   {
+    "bairro": "Casa Amarela",
+    "rpa": "3"
+   },
+   {
+    "bairro": "Casa Forte",
+    "rpa": "3"
+   },
+   {
+    "bairro": "Caxanga",
+    "rpa": "4"
+   },
+   {
+    "bairro": "Cidade Universitaria",
+    "rpa": "4"
+   },
+   {
+    "bairro": "Coelhos",
+    "rpa": "1"
+   },
+   {
+    "bairro": "Cohab   Ibura de Cima",
+    "rpa": "6"
+   },
+   {
+    "bairro": "Coqueiral",
+    "rpa": "5"
+   },
+   {
+    "bairro": "Cordeiro",
+    "rpa": "4"
+   },
+   {
+    "bairro": "Corrego do Jenipapo",
+    "rpa": "3"
+   },
+   {
+    "bairro": "Curado",
+    "rpa": "5"
+   },
+   {
+    "bairro": "Derby",
+    "rpa": "3"
+   },
+   {
+    "bairro": "Dois Irmaos",
+    "rpa": "3"
+   },
+   {
+    "bairro": "Dois Unidos",
+    "rpa": "2"
+   },
+   {
+    "bairro": "Encruzilhada",
+    "rpa": "2"
+   },
+   {
+    "bairro": "Engenho do Meio",
+    "rpa": "4"
+   },
+   {
+    "bairro": "Espinheiro",
+    "rpa": "3"
+   },
+   {
+    "bairro": "Estancia",
+    "rpa": "5"
+   },
+   {
+    "bairro": "Fundao",
+    "rpa": "2"
+   },
+   {
+    "bairro": "Gracas",
+    "rpa": "3"
+   },
+   {
+    "bairro": "Guabiraba",
+    "rpa": "3"
+   },
+   {
+    "bairro": "Hipodromo",
+    "rpa": "2"
+   },
+   {
+    "bairro": "INDEFINIDO",
+    "rpa": "1"
+   },
+   {
+    "bairro": "Ibura",
+    "rpa": "6"
+   },
+   {
+    "bairro": "Ilha Joana Bezerra",
+    "rpa": "1"
+   },
+   {
+    "bairro": "Ilha do Leite",
+    "rpa": "1"
+   },
+   {
+    "bairro": "Ilha do Retiro",
+    "rpa": "4"
+   },
+   {
+    "bairro": "Imbiribeira",
+    "rpa": "6"
+   },
+   {
+    "bairro": "Ipsep",
+    "rpa": "6"
+   },
+   {
+    "bairro": "Iputinga",
+    "rpa": "4"
+   },
+   {
+    "bairro": "Jaqueira",
+    "rpa": "3"
+   },
+   {
+    "bairro": "Jardim Sao Paulo",
+    "rpa": "5"
+   },
+   {
+    "bairro": "Jiquia",
+    "rpa": "5"
+   },
+   {
+    "bairro": "Jordao",
+    "rpa": "6"
+   },
+   {
+    "bairro": "Linha do Tiro",
+    "rpa": "2"
+   },
+   {
+    "bairro": "Macaxeira",
+    "rpa": "3"
+   },
+   {
+    "bairro": "Madalena",
+    "rpa": "4"
+   },
+   {
+    "bairro": "Mangabeira",
+    "rpa": "3"
+   },
+   {
+    "bairro": "Mangueira",
+    "rpa": "5"
+   },
+   {
+    "bairro": "Monteiro",
+    "rpa": "3"
+   },
+   {
+    "bairro": "Morro da Conceicao",
+    "rpa": "3"
+   },
+   {
+    "bairro": "Mustardinha",
+    "rpa": "5"
+   },
+   {
+    "bairro": "Nova Descoberta",
+    "rpa": "3"
+   },
+   {
+    "bairro": "Paissandu",
+    "rpa": "1"
+   },
+   {
+    "bairro": "Parnamirim",
+    "rpa": "3"
+   },
+   {
+    "bairro": "Passarinho",
+    "rpa": "3"
+   },
+   {
+    "bairro": "Pau Ferro",
+    "rpa": "3"
+   },
+   {
+    "bairro": "Peixinhos",
+    "rpa": "2"
+   },
+   {
+    "bairro": "Pina",
+    "rpa": "6"
+   },
+   {
+    "bairro": "Poco",
+    "rpa": "3"
+   },
+   {
+    "bairro": "Ponto de Parada",
+    "rpa": "2"
+   },
+   {
+    "bairro": "Porto da Madeira",
+    "rpa": "2"
+   },
+   {
+    "bairro": "Prado",
+    "rpa": "4"
+   },
+   {
+    "bairro": "Recife",
+    "rpa": "1"
+   },
+   {
+    "bairro": "Rosarinho",
+    "rpa": "2"
+   },
+   {
+    "bairro": "San Martin",
+    "rpa": "5"
+   },
+   {
+    "bairro": "Sancho",
+    "rpa": "5"
+   },
+   {
+    "bairro": "Santana",
+    "rpa": "3"
+   },
+   {
+    "bairro": "Santo Amaro",
+    "rpa": "1"
+   },
+   {
+    "bairro": "Santo Antonio",
+    "rpa": "1"
+   },
+   {
+    "bairro": "Sao Jose",
+    "rpa": "1"
+   },
+   {
+    "bairro": "Sitio dos Pintos   Sao Bras",
+    "rpa": "3"
+   },
+   {
+    "bairro": "Soledade",
+    "rpa": "1"
+   },
+   {
+    "bairro": "Tamarineira",
+    "rpa": "3"
+   },
+   {
+    "bairro": "Tejipio",
+    "rpa": "5"
+   },
+   {
+    "bairro": "Torre",
+    "rpa": "4"
+   },
+   {
+    "bairro": "Torreao",
+    "rpa": "2"
+   },
+   {
+    "bairro": "Torroes",
+    "rpa": "4"
+   },
+   {
+    "bairro": "Toto",
+    "rpa": "5"
+   },
+   {
+    "bairro": "Varzea",
+    "rpa": "4"
+   },
+   {
+    "bairro": "Vasco da Gama",
+    "rpa": "3"
+   },
+   {
+    "bairro": "Zumbi",
+    "rpa": "4"
+   }
+  ],
+  "tipos": [
+   "EXTERNA",
+   "INTERNA",
+   "APP",
+   "WEB",
+   "REDES SOCIAIS"
+  ],
+  "demandantes": [
+   "NAO INFORMADO",
+   "GOIC",
+   "CIDADAO",
+   "CAMARA DE VEREADORES",
+   "GOIE",
+   "GOFI",
+   "ASSOCIACAO DE BAIRROS",
+   "UNIDADE DE PROGRAMACAO",
+   "GOPE",
+   "OUTROS",
+   "EMLURB - EMPRESA DE MANUTENCAO E LIMPEZA URBANA",
+   "ASSEMBLEIA LEGISLATIVA DE PERNAMBUCO",
+   "FUNDACAO CULTURA",
+   "SEC EXEC DEFESA CIVIL - SEDEC",
+   "URB - EMPRESA DE URBANIZACAO DO RECIFE",
+   "UNSA - UNIDADE SOCIO AMBIENTAL",
+   "CONDOMINIO",
+   "GOVERNO DE PERNAMBUCO",
+   "SEC GOVERNO",
+   "DISTRITO SANITARIO",
+   "GERENCIAS DE PRACAS",
+   "SEC DE SAUDE",
+   "SEC EDUCACAO",
+   "GAB. PREFEITO",
+   "E-MAIL",
+   "DVCC 156",
+   "PREFEITURA DO RECIFE",
+   "ENTIDADES SOCIAIS",
+   "SEC DE TURISMO, ESPORTE E LAZER",
+   "SEC DE POLITICA URBANA E LICENCIAMENTO",
+   "ENTIDADE RELIGIOSA",
+   "SEC MEIO AMBIENTE E SUSTENTABILIDADE",
+   "SEC INFRAESTRUTURA URBANA",
+   "RADIO E TV",
+   "FACEBOOK",
+   "GCS - GERENCIA DE COLETA SELETIVA",
+   "TWITTER",
+   "GOVERNO FEDERAL",
+   "AST - DPR",
+   "ORCAMENTO PARTICIPATIVO",
+   "SEC SEGURANCA CIDADA",
+   "AVALIACAO",
+   "DELEGADO DO O.P.",
+   "GUARDA-CHUVA",
+   "POLICIA FEDERAL"
+  ]
+ },
+ "minutos": 1.9
+}

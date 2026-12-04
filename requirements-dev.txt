@@ -2,3 +2,6 @@
 -r requirements.txt
 shapely>=2.0
 pytest>=8
+python-calamine>=0.3   # leitura rápida das planilhas da LAI (pipeline/classificador.py)
+matplotlib>=3.8      # gráficos do notebook do classificador (notebooks/)
+ipykernel>=6         # para rodar o notebook

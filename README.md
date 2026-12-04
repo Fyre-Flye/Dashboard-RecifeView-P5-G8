@@ -21,12 +21,13 @@ repetem, demoram ou ficam sem resposta. A narrativa segue os insights da EDA (N3
 | Território | Serviço urbano e emergência apontam para bairros diferentes | dois mapas por habitante, detalhe do bairro clicado, vulnerabilidade × demanda |
 | Prioridade (AHP) | Onde agir primeiro, com critérios explícitos | comparação par a par editável, pesos, RC, mapa e ranking, registros em aberto reais classificados (156, Câmara e Ouvidoria, por sorteio), sensibilidade; a vulnerabilidade tem dois subcritérios de mesmo peso, % em favela e renda média dos responsáveis (IBGE, Censo 2022) |
 | Chuva e Carga (estudo) | Dá para avisar a gestão antes que o trabalho chegue? | aba do estudo: chuva semanal dos pluviômetros do Cemaden (abril a agosto) × pedidos, correlação por semanas de atraso, o que veio depois de cada temporal; aba Os Dois Avisos: animação de quatro temporais com os alertas oficiais de antes (Cemaden, Apac, Inmet) e a sobrecarga do 156 depois; fontes com links no fim da página; estudo em andamento, não é resultado |
+| Classificador de Desfecho (bônus) | Com o que se sabe no cadastro, dá para prever se um pedido do 156 vai terminar no prazo, atrasado ou cancelado? | matrizes de confusão, métricas por desfecho, curvas ROC e precisão × recall, importância das variáveis, faixas de risco baixo/médio/alto, simulador com a auditoria da árvore de decisão (as perguntas que ela fez, da raiz à folha) e a análise "vai atrasar?"; árvore de decisão e random forest treinadas com os pedidos do sistema da Emlurb obtidos pela Lei de Acesso à Informação |
 | Sobre os dados | Fontes, cobertura, dicionário do dataset, cuidados, correções e privacidade | cobertura por fonte e ano, dicionário das 45 colunas com preenchimento por fonte, glossário |
 
 Filtros globais na barra lateral: **período**, **RPA**, **bairro** e **categoria de serviço**. Cada página diz, logo
-abaixo do título, como aplica cada filtro e por quê (a Ouvidoria não tem bairro, por exemplo). No Painel Geral e em
-Sobre os Dados os filtros ficam travados: o painel mostra a cidade inteira num dia e o dicionário descreve o dataset
-todo.
+abaixo do título, como aplica cada filtro e por quê (a Ouvidoria não tem bairro, por exemplo). No Painel Geral, no
+Classificador e em Sobre os Dados os filtros ficam travados: o painel mostra a cidade inteira num dia, o classificador
+usa a base da LAI (cidade inteira, 2021 a 2025) e o dicionário descreve o dataset todo.
 
 ## Como rodar
 
@@ -60,6 +61,25 @@ python -m pytest                       # testes do pipeline, do AHP, dos filtros
 O pipeline aplica as correções da EDA (N3) em `pipeline/correcoes.py` e gera os agregados em
 `pipeline/agregados.py`. O resumo das correções fica em `data/clean/resumo_preparacao.json`.
 
+### Classificador (dados da LAI)
+
+Os resultados e os dois modelos da página Classificador de Desfecho saem das planilhas que a Emprel enviou em resposta
+ao pedido de acesso à informação do grupo (13/11/2026). As planilhas **não** ficam no repositório; estão na pasta
+privada do grupo.
+
+1. Copie para `data/raw/lai/`: `PlanilhaDemandas2021-2025.xlsx` e `PlanilhaMovimentacoes2021-2025Parte1.xlsx`,
+   `Parte2` e `Parte3`.
+2. Rode:
+
+```bash
+python -m pipeline.classificador       # treino e avaliação, cerca de 2 minutos
+```
+
+O passo a passo comentado (rótulo, divisão temporal, encoding, métricas, faixas de risco e a auditoria da árvore em
+três perfis reais de 2025) está em [`notebooks/classificador_desfecho.ipynb`](notebooks/classificador_desfecho.ipynb), que
+chama as mesmas funções do pipeline e confere que os números batem com os do painel. Os modelos foram salvos com o
+scikit-learn 1.9.1; o `requirements.txt` fixa essa versão para o app conseguir abri-los.
+
 ## Privacidade
 
 O repositório é público, então só tem **contagens e indicadores agregados** por ano, bairro, RPA, categoria e
@@ -75,14 +95,21 @@ números calculados no pipeline (idade, prazo típico e repetições), sem ender
 autoria. A tabela do 156 leva a coordenada **arredondada a 3 casas (~110 m)**, que marca a quadra e não a casa de
 quem fez o pedido; nunca a exata. A Ouvidoria não tem bairro nem coordenadas na base aberta.
 
+Do classificador ficam no repositório só agregados: métricas, curvas, importâncias, faixas de risco, prazos típicos
+por serviço, os dois modelos treinados (folhas com 50 pedidos ou mais) e 90 perfis de 2025 para a demonstração da
+página. Um perfil é uma combinação das 8 variáveis do modelo (serviço, bairro, RPA, grupo, tipo de entrada, quem pediu,
+mês e dia da semana) que se repete em pelo menos 10 pedidos, com a contagem de cada desfecho. Nenhuma saída tem um
+pedido individual, o número da solicitação, endereço ou texto.
+
 ## Estrutura
 
 ```
 app.py                 navegação, filtros globais e rodapé
 views/                 uma página por arquivo
 src/                   configuração visual, leitura dos dados, filtros, métricas e AHP
-pipeline/              correções e agregação (roda fora do app)
-data/raw/              dataset do grupo (não versionado)
+pipeline/              correções, agregação e treino do classificador (roda fora do app)
+notebooks/             passo a passo do classificador de desfecho
+data/raw/              dataset do grupo e planilhas da LAI (não versionados)
 data/clean/            agregados lidos pelo app (versionados)
 entregas/              rascunho do layout, justificativa das métricas, julgamentos do AHP
 relatorios/            relatório em PDF de cada entrega

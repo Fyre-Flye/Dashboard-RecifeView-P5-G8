@@ -1,0 +1,27 @@
+analise,modelo,real,previsto,n
+desfecho,Árvore de decisão,no prazo,no prazo,53026
+desfecho,Árvore de decisão,no prazo,atrasado ou parado,4847
+desfecho,Árvore de decisão,no prazo,cancelado,20608
+desfecho,Árvore de decisão,atrasado ou parado,no prazo,3384
+desfecho,Árvore de decisão,atrasado ou parado,atrasado ou parado,4486
+desfecho,Árvore de decisão,atrasado ou parado,cancelado,5230
+desfecho,Árvore de decisão,cancelado,no prazo,3217
+desfecho,Árvore de decisão,cancelado,atrasado ou parado,1197
+desfecho,Árvore de decisão,cancelado,cancelado,10042
+desfecho,Random forest,no prazo,no prazo,55133
+desfecho,Random forest,no prazo,atrasado ou parado,4418
+desfecho,Random forest,no prazo,cancelado,18930
+desfecho,Random forest,atrasado ou parado,no prazo,3219
+desfecho,Random forest,atrasado ou parado,atrasado ou parado,4692
+desfecho,Random forest,atrasado ou parado,cancelado,5189
+desfecho,Random forest,cancelado,no prazo,3085
+desfecho,Random forest,cancelado,atrasado ou parado,1150
+desfecho,Random forest,cancelado,cancelado,10221
+vai atrasar,Árvore de decisão,no prazo,no prazo,68215
+vai atrasar,Árvore de decisão,no prazo,atrasado ou parado,10266
+vai atrasar,Árvore de decisão,atrasado ou parado,no prazo,6173
+vai atrasar,Árvore de decisão,atrasado ou parado,atrasado ou parado,6927
+vai atrasar,Random forest,no prazo,no prazo,71261
+vai atrasar,Random forest,no prazo,atrasado ou parado,7220
+vai atrasar,Random forest,atrasado ou parado,no prazo,7390
+vai atrasar,Random forest,atrasado ou parado,atrasado ou parado,5710
