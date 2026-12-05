@@ -68,6 +68,10 @@ def test_reincidencia_simula_e_audita_sem_erro():
         textos = " ".join(m.value for m in at.markdown)
         assert "Folha:" in textos and "Risco de voltar" in textos
     assert "Risco de voltar: **alto**" in textos            # com 6 pedidos anteriores, o risco é alto
+    at.button(key="reinc_sortear").click().run()            # sorteia outros quatro perfis reais
+    assert not at.exception, [e.value for e in at.exception]
+    assert at.session_state["reinc_semente"] == 1
+    assert sum("**Perfil " in m.value for m in at.markdown) == 4
 
 
 def test_paginas_nao_usam_correlacao_que_depende_do_scipy():

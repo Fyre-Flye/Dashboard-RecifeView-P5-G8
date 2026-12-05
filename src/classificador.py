@@ -92,6 +92,17 @@ def _pct(fracao: float, casas: int) -> str:
     return f"{fracao * 100:.{casas}f}%".replace(".", ",")
 
 
+def nos_na_arvore(modelo_arvore, linha: pd.DataFrame, variaveis: list[str] = VARIAVEIS) -> list[tuple[str, float, float]]:
+    """Os nós que a árvore percorreu para esta linha, da raiz até antes da folha: (coluna, valor da linha, corte)."""
+    preparo = modelo_arvore.named_steps["preparo"]
+    arvore = modelo_arvore.named_steps["modelo"]
+    x = np.asarray(preparo.transform(linha[variaveis]), dtype=float)
+    nomes = preparo.get_feature_names_out()
+    estrutura = arvore.tree_
+    return [(str(nomes[estrutura.feature[no]]), float(x[0, estrutura.feature[no]]), float(estrutura.threshold[no]))
+            for no in arvore.decision_path(x).indices[:-1]]   # o último nó é a folha, onde a decisão já foi tomada
+
+
 def caminho_na_arvore(modelo_arvore, linha: pd.DataFrame, variaveis: list[str] = VARIAVEIS,
                       pergunta=None) -> list[PassoDaArvore]:
     """Perguntas que a árvore de decisão fez para esta linha, da raiz até a folha (auditoria da decisão).
@@ -99,14 +110,7 @@ def caminho_na_arvore(modelo_arvore, linha: pd.DataFrame, variaveis: list[str] =
     `variaveis` e `pergunta` trocam as do desfecho pelas de outro modelo (o de reincidência usa as suas).
     """
     pergunta = pergunta or _pergunta
-    preparo = modelo_arvore.named_steps["preparo"]
-    arvore = modelo_arvore.named_steps["modelo"]
-    x = np.asarray(preparo.transform(linha[variaveis]), dtype=float)
-    nomes = preparo.get_feature_names_out()
-    nos = arvore.decision_path(x).indices
-    estrutura = arvore.tree_
-    return [pergunta(nomes[estrutura.feature[no]], x[0, estrutura.feature[no]], estrutura.threshold[no])
-            for no in nos[:-1]]   # o último nó é a folha, onde a decisão já foi tomada
+    return [pergunta(coluna, valor, corte) for coluna, valor, corte in nos_na_arvore(modelo_arvore, linha, variaveis)]
 
 
 def importancia_por_variavel(modelo, variaveis: list[str] = VARIAVEIS) -> pd.Series:

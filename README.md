@@ -23,7 +23,7 @@ repetem, demoram ou ficam sem resposta. A narrativa segue os insights da EDA (N3
 | Prioridade (AHP) | Onde agir primeiro, com critérios explícitos | comparação par a par editável, pesos, RC, mapa e ranking, registros em aberto reais classificados (156, Câmara e Ouvidoria, por sorteio), sensibilidade; a vulnerabilidade tem dois subcritérios de mesmo peso, % em favela e renda média dos responsáveis (IBGE, Censo 2022) |
 | Chuva e Carga (estudo) | Dá para avisar a gestão antes que o trabalho chegue? | aba do estudo: chuva semanal dos pluviômetros do Cemaden (abril a agosto) × pedidos, correlação por semanas de atraso, o que veio depois de cada temporal; aba Os Dois Avisos: animação de quatro temporais com os alertas oficiais de antes (Cemaden, Apac, Inmet) e a sobrecarga do 156 depois; fontes com links no fim da página; estudo em andamento, não é resultado |
 | Classificador de Desfecho (bônus) | Com o que se sabe no cadastro, dá para prever se um pedido do 156 vai terminar no prazo, atrasado ou cancelado? | matrizes de confusão, métricas por desfecho, curvas ROC e precisão × recall, importância das variáveis, faixas de risco baixo/médio/alto, simulador com a auditoria da árvore de decisão (as perguntas que ela fez, da raiz à folha) e a análise "vai atrasar?"; árvore de decisão e random forest treinadas com os pedidos do sistema da Emlurb obtidos pela Lei de Acesso à Informação |
-| Previsão de Reincidência | Este problema vai voltar ao mesmo lugar? (a pergunta do desafio da Prefeitura) | faixas de risco baixo/médio/alto com a taxa real de cada uma, a fila aberta de hoje classificada (contagens por bairro, serviço e RPA), comparação com a regra "já teve pedido", curvas ROC e precisão × recall, taxa real pelo histórico do endereço, importância das variáveis, simulador com a auditoria da árvore; árvore de decisão e random forest treinadas só com a base aberta do 156 |
+| Previsão de Reincidência | Este problema vai voltar ao mesmo lugar? (a pergunta do desafio da Prefeitura) | faixas de risco baixo/médio/alto com a taxa real de cada uma, a fila aberta de hoje classificada (contagens por bairro, serviço e RPA), comparação com a regra "já teve pedido", curvas ROC e precisão × recall, taxa real pelo histórico do endereço, importância das variáveis, simulador com a auditoria da árvore e perfis reais de 2024 sorteados, com o selo de acerto ou erro de cada modelo; árvore de decisão e random forest treinadas só com a base aberta do 156 |
 | Testes e Validação | O que foi validado com a orientadora, o que foi corrigido no uso e o que ainda falta | validado, corrigido por uso, a refinar, fora do escopo e a prévia da tendência do bairro em relação à cidade |
 | Sobre os dados | Fontes, cobertura, dicionário do dataset, cuidados, correções e privacidade | cobertura por fonte e ano, dicionário das 45 colunas com preenchimento por fonte, glossário |
 
@@ -131,7 +131,10 @@ mês e dia da semana) que se repete em pelo menos 10 pedidos, com a contagem de 
 pedido individual, o número da solicitação, endereço ou texto.
 
 Da Previsão de Reincidência ficam só métricas, curvas, importâncias, faixas, a taxa por histórico do endereço, a fila
-aberta **em contagens** por RPA, bairro, categoria, serviço e faixa, e os dois modelos (folhas com 50 pedidos ou mais).
+aberta **em contagens** por RPA, bairro, categoria, serviço e faixa, os dois modelos (folhas com 50 pedidos ou mais) e
+60 perfis de 2024 para o sorteio da página. Um perfil é serviço + bairro + faixa de histórico do endereço com pelo menos
+10 pedidos de 5 endereços diferentes; leva só contagens e um "pedido típico" (moda das categorias, mediana dos números
+entre endereços).
 O `id_local` só é usado dentro do pipeline para montar o histórico e o rótulo; não sai em nenhuma tabela.
 
 ## Estrutura

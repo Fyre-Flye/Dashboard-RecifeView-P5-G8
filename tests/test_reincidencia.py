@@ -85,3 +85,12 @@ def test_perguntas_da_auditoria_em_portugues():
 
 def test_faixa_de_historico():
     assert [faixa_de_historico(n) for n in (0, 1, 2, 4, 9, 30)] == ["nenhum", "1", "2", "3 a 4", "5 a 9", "10 ou mais"]
+
+
+def test_perfis_publicados_juntam_pedidos_de_varios_enderecos():
+    # o arquivo publicado não pode ter pedido individual nem endereço: só perfis com 10 pedidos ou mais
+    from pathlib import Path
+    perfis = pd.read_parquet(Path(__file__).resolve().parents[1] / "data" / "clean" / "reincidencia" / "perfis_teste.parquet")
+    assert (perfis["n"] >= 10).all()
+    assert not {"id_local", "enderecos", "chave", "data_abertura"} & set(perfis.columns)
+    assert set(perfis["mais_comum"]) == {VOLTA, NAO_VOLTA}

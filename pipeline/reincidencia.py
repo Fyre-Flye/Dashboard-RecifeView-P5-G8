@@ -39,7 +39,7 @@ import pandas as pd
 from sklearn.metrics import precision_recall_fscore_support, roc_auc_score
 
 from pipeline import classificador as pc
-from src.classificador import faixa_de_risco, importancia_por_variavel
+from src.classificador import faixa_de_risco, importancia_por_variavel, nos_na_arvore
 from src.reincidencia import (CLASSES, JANELA_DIAS, NAO_VOLTA, VARIAVEIS, VARIAVEIS_ALTA, VARIAVEIS_BAIXA,
                               VARIAVEIS_NUMERICAS, VOLTA, faixa_de_historico)
 
@@ -50,6 +50,8 @@ SAIDA = RAIZ / "data" / "clean" / "reincidencia"
 ANO_INICIO_HISTORICO = 2015     # mesma janela da reincidência do painel; 2012–2014 usam outra tabela de serviços
 ANOS_TREINO = (2016, 2022)
 ANO_TESTE = 2024
+MIN_PEDIDOS_POR_PERFIL = 10     # perfil da demonstração: só combinações com 10 pedidos ou mais no teste...
+MIN_ENDERECOS_POR_PERFIL = 5     # ...vindos de 5 endereços ou mais (um endereço crônico sozinho não vira perfil)
 ARQUIVOS_DA_FILA = ["156_2025", "156_2026"]     # a mesma fila aberta do Painel Geral
 COLUNAS = ["fonte", "ano", "data_abertura", "categoria", "servico_codigo", "servico", "bairro_oficial", "rpa",
            "situacao", "id_local", "numero_informado", "arquivo_origem"]
@@ -141,6 +143,46 @@ def sem_historico_no_teste(x_teste: pd.DataFrame, y_teste: pd.Series, p_volta: p
             "taxa_real_nos_nao_marcados": float(real[sem & ~marcado].mean())}
 
 
+def perfis_de_teste(teste: pd.DataFrame, arvore, floresta, limites: dict, por_classe: int = 30) -> pd.DataFrame:
+    """Perfis reais do teste para o sorteio da página, sem nenhum pedido individual nem endereço.
+
+    Um perfil é serviço + bairro + faixa de histórico (nenhum, 1, 2, 3 a 4, 5 a 9, 10 ou mais pedidos anteriores do
+    mesmo serviço no endereço) com pelo menos MIN_PEDIDOS_POR_PERFIL pedidos de MIN_ENDERECOS_POR_PERFIL endereços
+    diferentes (a contagem de endereços não sai do pipeline). Ele leva só contagens e um "pedido típico"
+    (moda das categorias, mediana dos números), que é o que os modelos de AVALIAÇÃO (treino 2016–2022) classificam.
+    A trilha da árvore vai como (coluna, valor, corte) para a página escrever as perguntas.
+    """
+    t = teste.assign(historico=teste["pedidos_antes_servico"].map(faixa_de_historico))
+    moda = lambda s: s.mode().iat[0]
+    chave = ["servico", "bairro", "historico"]
+    perfis = t.groupby(chave).agg(
+        n=("reincidencia", "size"), voltaram=("reincidencia", lambda s: int((s == VOLTA).sum())),
+        enderecos=("id_local", "nunique"),
+        categoria=("categoria", moda), rpa=("rpa", moda), mes=("mes", moda), dia_semana=("dia_semana", moda),
+    )
+    # Números do pedido típico: mediana entre ENDEREÇOS (um endereço crônico com centenas de pedidos não domina).
+    numeros = ["pedidos_antes_servico", "dias_desde_anterior", "pedidos_antes_endereco"]
+    tipico = t.groupby(chave + ["id_local"])[numeros].median().groupby(level=chave).median()
+    perfis = perfis.join(tipico).reset_index()
+    for c in ["pedidos_antes_servico", "pedidos_antes_endereco"]:
+        perfis[c] = perfis[c].round().astype(int)
+    perfis = perfis[(perfis["n"] >= MIN_PEDIDOS_POR_PERFIL) & (perfis["enderecos"] >= MIN_ENDERECOS_POR_PERFIL)]
+    perfis = perfis.drop(columns="enderecos")
+    perfis["pedidos_antes_endereco"] = perfis[["pedidos_antes_endereco", "pedidos_antes_servico"]].max(axis=1)
+    perfis["mais_comum"] = np.where(perfis["voltaram"] * 2 > perfis["n"], VOLTA, NAO_VOLTA)
+    amostra = pd.concat([g.sample(min(por_classe, len(g)), random_state=pc.SEMENTE)
+                         for _, g in perfis.groupby("mais_comum")]).reset_index(drop=True)
+    x = amostra[VARIAVEIS]
+    amostra["p_floresta"] = floresta.predict_proba(x)[:, list(floresta.classes_).index(VOLTA)]
+    amostra["p_arvore"] = arvore.predict_proba(x)[:, list(arvore.classes_).index(VOLTA)]
+    amostra["previsto_floresta"] = floresta.predict(x)
+    amostra["previsto_arvore"] = arvore.predict(x)
+    amostra["faixa"] = [faixa_de_risco(p, limites[VOLTA]["medio"], limites[VOLTA]["alto"]) for p in amostra["p_floresta"]]
+    amostra["trilha"] = [json.dumps([[c, None if np.isnan(v) else v, corte] for c, v, corte in
+                                     nos_na_arvore(arvore, x.iloc[[i]], VARIAVEIS)]) for i in range(len(x))]
+    return amostra
+
+
 def fila_aberta(base: pd.DataFrame, floresta, limites: dict) -> pd.DataFrame:
     """Pedidos abertos dos arquivos de 2025 e 2026, com número no endereço, contados por faixa de risco."""
     abertos = base[base["arquivo_origem"].isin(ARQUIVOS_DA_FILA) & (base["situacao"] != "ATENDIDA")]
@@ -215,6 +257,7 @@ def main() -> None:
     pd.concat(importancias).to_csv(SAIDA / "importancia.csv", index=False)
     faixas.to_csv(SAIDA / "faixas_de_risco.csv", index=False)
     taxa_por_historico(teste).to_csv(SAIDA / "taxa_por_historico.csv", index=False)
+    perfis_de_teste(teste, arvore, floresta, limites).to_parquet(SAIDA / "perfis_teste.parquet", index=False)
     fila.to_csv(SAIDA / "fila_aberta_por_faixa.csv", index=False)
     joblib.dump(arvore_final, SAIDA / "arvore.joblib", compress=3)
     oob_final_score = float(floresta_final.named_steps["modelo"].oob_score_)

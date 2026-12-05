@@ -34,6 +34,11 @@ def _resumo_reincidencia(pasta: str) -> dict:
     return json.loads((Path(pasta) / "resumo.json").read_text(encoding="utf-8"))
 
 
+@st.cache_data
+def _perfis_reincidencia(pasta: str) -> pd.DataFrame:
+    return pd.read_parquet(Path(pasta) / "perfis_teste.parquet")
+
+
 @st.cache_resource
 def _modelos_reincidencia(pasta: str):
     return joblib.load(Path(pasta) / "arvore.joblib"), joblib.load(Path(pasta) / "floresta.joblib")
@@ -301,6 +306,44 @@ def _linha(servico: str, bairro: str, dia: date, antes_servico: int, dias_desde:
         "pedidos_antes_endereco": max(antes_endereco, antes_servico)}])[VARIAVEIS]
 
 
+def _texto_do_historico(r: pd.Series) -> str:
+    if r.historico == "nenhum":
+        return "nenhum pedido anterior do mesmo serviço no endereço"
+    vezes = "1 pedido anterior" if r.historico == "1" else f"{r.historico} pedidos anteriores"
+    dias = "" if pd.isna(r.dias_desde_anterior) else f"; o último, em geral, {metricas.dias(r.dias_desde_anterior)} antes"
+    return f"{vezes} do mesmo serviço no endereço{dias}"
+
+
+def _cartao_do_perfil(i: int, r: pd.Series) -> None:
+    """Um perfil real do teste: ficha, quantos voltaram, previsão dos dois modelos com selo e a trilha da árvore."""
+    mais_comum = "voltou" if r.mais_comum == VOLTA else "não voltou"
+    st.markdown(f"**Perfil {i}** · a maioria **{mais_comum}**")
+    st.markdown(f"**{nome_categoria(r.servico)}**  \n{nome_bairro.get(r.bairro, nome_categoria(r.bairro))} · RPA {r.rpa}  \n"
+                f"Histórico: {_texto_do_historico(r)}")
+    st.caption(f"Em {ano_teste}, {metricas.numero(r.n)} pedidos com este perfil: {pct(r.voltaram / r.n)} voltaram ao "
+               "mesmo endereço em até um ano.")
+    d = pd.DataFrame({"modelo": list(COR_MODELO), "p": [r.p_floresta, r.p_arvore]})
+    d["txt"] = d["p"].map(pct)
+    base = alt.Chart(d).encode(
+        x=alt.X("p:Q", title=None, scale=alt.Scale(domain=[0, 1]), axis=alt.Axis(format="%", tickCount=3)),
+        y=alt.Y("modelo:N", sort=list(COR_MODELO), title=None, axis=None))
+    barras = base.mark_bar(size=13).encode(color=alt.Color(
+        "modelo:N", scale=alt.Scale(domain=list(COR_MODELO), range=list(COR_MODELO.values())), legend=None),
+        tooltip=[alt.Tooltip("modelo:N", title="Modelo"), alt.Tooltip("txt:N", title="Probabilidade de voltar")])
+    st.altair_chart((barras + base.mark_text(align="left", dx=4, color=TEXTO_TEMA).encode(text="txt:N"))
+                    .properties(height=alt.Step(24)), width="stretch")
+    for nome, previsto in [("Random forest", r.previsto_floresta), ("Árvore de decisão", r.previsto_arvore)]:
+        selo = (":green-badge[:material/check: acertou]" if previsto == r.mais_comum
+                else ":red-badge[:material/close: errou]")
+        st.markdown(f"{nome}: **{previsto}** {selo}")
+    st.caption(f"Risco de voltar do pedido típico: {r.faixa}")
+    with st.expander("Perguntas da árvore"):
+        nos = json.loads(r.trilha)
+        passos = [pergunta(c, np.nan if v is None else v, corte, formatar=nome_categoria) for c, v, corte in nos]
+        st.markdown("\n".join(f"{j}. {p.pergunta} → **{p.resposta}**" for j, p in enumerate(passos, 1))
+                    + f"\n\n**Folha:** {r.previsto_arvore}.")
+
+
 with aba_sim:
     st.subheader("Simule um Pedido", help="O que se sabe no cadastro, incluindo o histórico do endereço.")
     with st.form("reinc_simulador"):
@@ -345,6 +388,27 @@ with aba_sim:
                       f"(probabilidade de {pct(p_dt)}).")
     leitura("Mude só o histórico (por exemplo, de 0 para 3 pedidos anteriores) e veja a faixa mudar: é o que mais "
             "pesa. O mesmo serviço no mesmo bairro, num endereço sem histórico, quase sempre fica na faixa baixa.")
+
+    st.subheader(f"Quatro Perfis Reais de {ano_teste}",
+                 help="Para não mostrar pedidos nem endereços, cada exemplo é um perfil: serviço + bairro + faixa de "
+                      f"histórico do endereço, com pelo menos 10 pedidos em {ano_teste}. Os modelos classificam o "
+                      "pedido típico do perfil (moda das categorias, mediana dos números). São os modelos da avaliação, "
+                      f"treinados com 2016 a 2022: {ano_teste} é futuro para eles.")
+    if st.button("Sortear outros quatro", key="reinc_sortear"):
+        st.session_state["reinc_semente"] = st.session_state.get("reinc_semente", 0) + 1
+    st.caption(f"Nas barras: <span style='color:{AZUL}'>■</span> random forest · "
+               f"<span style='color:{CINZA}'>■</span> árvore de decisão.", unsafe_allow_html=True)
+    perfis = _perfis_reincidencia(str(PASTA))
+    semente = st.session_state.get("reinc_semente", 0)
+    escolhidos = [r for classe in (VOLTA, NAO_VOLTA)
+                  for _, r in perfis[perfis.mais_comum == classe].sample(2, random_state=semente).iterrows()]
+    escolhidos = [escolhidos[0], escolhidos[2], escolhidos[1], escolhidos[3]]   # um de cada lado em cada linha
+    for inicio in (0, 2):
+        for j, coluna in enumerate(st.columns(2)):
+            with coluna, st.container(border=True, height="stretch"):
+                _cartao_do_perfil(inicio + j + 1, escolhidos[inicio + j])
+    leitura("O selo compara a previsão com o que aconteceu com a maioria dos pedidos do perfil. Um perfil junta "
+            "pedidos parecidos, não iguais: a taxa real mostra quanto o perfil se divide entre os dois desfechos.")
 
 # --- Como foi feito -------------------------------------------------------------------------------------------
 with aba_metodo:
