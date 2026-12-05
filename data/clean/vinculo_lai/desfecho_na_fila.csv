@@ -1,0 +1,263 @@
+risco_de,rpa,categoria,faixa,pedidos
+atrasado ou parado,1,ARBORIZACAO,alto,120
+atrasado ou parado,1,ARBORIZACAO,baixo,51
+atrasado ou parado,1,DENUNCIAS,alto,33
+atrasado ou parado,1,DRENAGEM,alto,498
+atrasado ou parado,1,DRENAGEM,baixo,38
+atrasado ou parado,1,DRENAGEM,médio,22
+atrasado ou parado,1,ILUMINACAO PUBLICA,baixo,48
+atrasado ou parado,1,MACRODRENAGEM,alto,20
+atrasado ou parado,1,MANUT. URBANA,alto,115
+atrasado ou parado,1,PAVIMENTACAO,alto,49
+atrasado ou parado,1,PAVIMENTACAO,baixo,137
+atrasado ou parado,1,POSTE,baixo,18
+atrasado ou parado,1,PRACAS,alto,32
+atrasado ou parado,1,PRACAS,médio,43
+atrasado ou parado,2,ACAO EDUCATIVA,baixo,31
+atrasado ou parado,2,ARBORIZACAO,alto,145
+atrasado ou parado,2,ARBORIZACAO,baixo,61
+atrasado ou parado,2,ARBORIZACAO,médio,34
+atrasado ou parado,2,DENUNCIAS,alto,52
+atrasado ou parado,2,DRENAGEM,alto,372
+atrasado ou parado,2,DRENAGEM,baixo,85
+atrasado ou parado,2,DRENAGEM,médio,30
+atrasado ou parado,2,ESCADARIA,alto,68
+atrasado ou parado,2,FISCALIZACAO URBANA,médio,34
+atrasado ou parado,2,ILUMINACAO PUBLICA,baixo,59
+atrasado ou parado,2,LIMPEZA URBANA,alto,11
+atrasado ou parado,2,LIMPEZA URBANA,baixo,20
+atrasado ou parado,2,LIMPEZA URBANA,médio,13
+atrasado ou parado,2,MACRODRENAGEM,alto,78
+atrasado ou parado,2,MANUT. URBANA,alto,150
+atrasado ou parado,2,PAVIMENTACAO,alto,192
+atrasado ou parado,2,PAVIMENTACAO,baixo,37
+atrasado ou parado,2,PLANEJAMENTO DE LIMPEZA URBANA,alto,18
+atrasado ou parado,2,POSTE,baixo,37
+atrasado ou parado,2,PRACAS,alto,45
+atrasado ou parado,2,PRACAS,médio,42
+atrasado ou parado,2,PROJETOS,alto,48
+atrasado ou parado,2,SEMENTEIRA,alto,12
+atrasado ou parado,3,ARBORIZACAO,alto,593
+atrasado ou parado,3,ARBORIZACAO,baixo,36
+atrasado ou parado,3,ARBORIZACAO,médio,56
+atrasado ou parado,3,DENUNCIAS,alto,71
+atrasado ou parado,3,DRENAGEM,alto,512
+atrasado ou parado,3,DRENAGEM,baixo,91
+atrasado ou parado,3,DRENAGEM,médio,34
+atrasado ou parado,3,ESCADARIA,alto,249
+atrasado ou parado,3,FISCALIZACAO URBANA,alto,15
+atrasado ou parado,3,FISCALIZACAO URBANA,médio,49
+atrasado ou parado,3,ILUMINACAO PUBLICA,baixo,97
+atrasado ou parado,3,LIMPEZA URBANA,alto,47
+atrasado ou parado,3,LIMPEZA URBANA,baixo,37
+atrasado ou parado,3,LIMPEZA URBANA,médio,42
+atrasado ou parado,3,MACRODRENAGEM,alto,119
+atrasado ou parado,3,MANUT. URBANA,alto,225
+atrasado ou parado,3,PAVIMENTACAO,alto,210
+atrasado ou parado,3,PAVIMENTACAO,baixo,49
+atrasado ou parado,3,PLANEJAMENTO DE LIMPEZA URBANA,alto,27
+atrasado ou parado,3,POSTE,baixo,49
+atrasado ou parado,3,PRACAS,alto,37
+atrasado ou parado,3,PRACAS,médio,42
+atrasado ou parado,3,PROJETOS,alto,53
+atrasado ou parado,3,SEMENTEIRA,alto,29
+atrasado ou parado,4,ACAO EDUCATIVA,baixo,37
+atrasado ou parado,4,ARBORIZACAO,alto,140
+atrasado ou parado,4,ARBORIZACAO,baixo,148
+atrasado ou parado,4,ARBORIZACAO,médio,24
+atrasado ou parado,4,DENUNCIAS,alto,71
+atrasado ou parado,4,DRENAGEM,alto,765
+atrasado ou parado,4,DRENAGEM,baixo,108
+atrasado ou parado,4,DRENAGEM,médio,130
+atrasado ou parado,4,FISCALIZACAO URBANA,baixo,27
+atrasado ou parado,4,FISCALIZACAO URBANA,médio,16
+atrasado ou parado,4,ILUMINACAO PUBLICA,baixo,104
+atrasado ou parado,4,MACRODRENAGEM,alto,71
+atrasado ou parado,4,MANUT. URBANA,alto,158
+atrasado ou parado,4,PAVIMENTACAO,alto,319
+atrasado ou parado,4,PAVIMENTACAO,baixo,167
+atrasado ou parado,4,PLANEJAMENTO DE LIMPEZA URBANA,alto,22
+atrasado ou parado,4,POSTE,baixo,19
+atrasado ou parado,4,PRACAS,alto,57
+atrasado ou parado,4,PRACAS,baixo,31
+atrasado ou parado,4,PRACAS,médio,24
+atrasado ou parado,4,PROJETOS,alto,128
+atrasado ou parado,4,SEMENTEIRA,alto,45
+atrasado ou parado,5,ACAO EDUCATIVA,médio,33
+atrasado ou parado,5,ARBORIZACAO,alto,166
+atrasado ou parado,5,ARBORIZACAO,baixo,12
+atrasado ou parado,5,ARBORIZACAO,médio,60
+atrasado ou parado,5,DENUNCIAS,alto,66
+atrasado ou parado,5,DRENAGEM,alto,798
+atrasado ou parado,5,DRENAGEM,baixo,221
+atrasado ou parado,5,DRENAGEM,médio,84
+atrasado ou parado,5,ESCADARIA,alto,15
+atrasado ou parado,5,ILUMINACAO PUBLICA,baixo,132
+atrasado ou parado,5,LIMPEZA URBANA,alto,19
+atrasado ou parado,5,LIMPEZA URBANA,baixo,22
+atrasado ou parado,5,MACRODRENAGEM,alto,112
+atrasado ou parado,5,MANUT. URBANA,alto,147
+atrasado ou parado,5,PAVIMENTACAO,alto,256
+atrasado ou parado,5,PAVIMENTACAO,baixo,155
+atrasado ou parado,5,PLANEJAMENTO DE LIMPEZA URBANA,alto,11
+atrasado ou parado,5,POSTE,baixo,37
+atrasado ou parado,5,PRACAS,alto,51
+atrasado ou parado,5,PRACAS,médio,31
+atrasado ou parado,5,PROJETOS,alto,134
+atrasado ou parado,5,SEMENTEIRA,alto,22
+atrasado ou parado,6,ACAO EDUCATIVA,médio,41
+atrasado ou parado,6,ARBORIZACAO,alto,268
+atrasado ou parado,6,ARBORIZACAO,baixo,10
+atrasado ou parado,6,ARBORIZACAO,médio,88
+atrasado ou parado,6,DENUNCIAS,alto,90
+atrasado ou parado,6,DRENAGEM,alto,584
+atrasado ou parado,6,DRENAGEM,baixo,241
+atrasado ou parado,6,DRENAGEM,médio,175
+atrasado ou parado,6,ESCADARIA,alto,18
+atrasado ou parado,6,FISCALIZACAO URBANA,baixo,16
+atrasado ou parado,6,ILUMINACAO PUBLICA,baixo,179
+atrasado ou parado,6,LIMPEZA URBANA,alto,14
+atrasado ou parado,6,LIMPEZA URBANA,baixo,57
+atrasado ou parado,6,LIMPEZA URBANA,médio,30
+atrasado ou parado,6,MACRODRENAGEM,alto,86
+atrasado ou parado,6,MANUT. URBANA,alto,178
+atrasado ou parado,6,PAVIMENTACAO,alto,236
+atrasado ou parado,6,PAVIMENTACAO,baixo,197
+atrasado ou parado,6,POSTE,baixo,30
+atrasado ou parado,6,PRACAS,alto,22
+atrasado ou parado,6,PRACAS,médio,34
+atrasado ou parado,6,PROJETOS,alto,122
+atrasado ou parado,6,SEMENTEIRA,alto,18
+cancelado,1,ARBORIZACAO,alto,14
+cancelado,1,ARBORIZACAO,baixo,120
+cancelado,1,ARBORIZACAO,médio,38
+cancelado,1,DENUNCIAS,baixo,34
+cancelado,1,DRENAGEM,baixo,550
+cancelado,1,FISCALIZACAO URBANA,médio,15
+cancelado,1,ILUMINACAO PUBLICA,alto,39
+cancelado,1,MACRODRENAGEM,baixo,20
+cancelado,1,MANUT. URBANA,baixo,115
+cancelado,1,PAVIMENTACAO,alto,120
+cancelado,1,PAVIMENTACAO,baixo,45
+cancelado,1,PAVIMENTACAO,médio,25
+cancelado,1,POSTE,alto,18
+cancelado,1,PRACAS,alto,38
+cancelado,1,PRACAS,baixo,16
+cancelado,1,PRACAS,médio,26
+cancelado,2,ACAO EDUCATIVA,médio,25
+cancelado,2,ARBORIZACAO,alto,29
+cancelado,2,ARBORIZACAO,baixo,142
+cancelado,2,ARBORIZACAO,médio,69
+cancelado,2,DENUNCIAS,baixo,52
+cancelado,2,DRENAGEM,baixo,485
+cancelado,2,ESCADARIA,baixo,68
+cancelado,2,FISCALIZACAO URBANA,alto,13
+cancelado,2,FISCALIZACAO URBANA,médio,23
+cancelado,2,ILUMINACAO PUBLICA,alto,55
+cancelado,2,LIMPEZA URBANA,baixo,13
+cancelado,2,LIMPEZA URBANA,médio,30
+cancelado,2,MACRODRENAGEM,baixo,71
+cancelado,2,MANUT. URBANA,baixo,150
+cancelado,2,PAVIMENTACAO,alto,41
+cancelado,2,PAVIMENTACAO,baixo,192
+cancelado,2,PLANEJAMENTO DE LIMPEZA URBANA,médio,12
+cancelado,2,POSTE,alto,37
+cancelado,2,PRACAS,alto,22
+cancelado,2,PRACAS,baixo,28
+cancelado,2,PRACAS,médio,37
+cancelado,2,PROJETOS,baixo,48
+cancelado,2,SEMENTEIRA,baixo,12
+cancelado,3,ARBORIZACAO,baixo,340
+cancelado,3,ARBORIZACAO,médio,345
+cancelado,3,COLETA URBANA,baixo,12
+cancelado,3,DENUNCIAS,baixo,71
+cancelado,3,DRENAGEM,baixo,634
+cancelado,3,ESCADARIA,baixo,249
+cancelado,3,FISCALIZACAO URBANA,alto,19
+cancelado,3,FISCALIZACAO URBANA,médio,48
+cancelado,3,ILUMINACAO PUBLICA,alto,88
+cancelado,3,LIMPEZA URBANA,baixo,91
+cancelado,3,LIMPEZA URBANA,médio,26
+cancelado,3,MACRODRENAGEM,baixo,119
+cancelado,3,MANUT. URBANA,baixo,223
+cancelado,3,PAVIMENTACAO,alto,55
+cancelado,3,PAVIMENTACAO,baixo,207
+cancelado,3,PLANEJAMENTO DE LIMPEZA URBANA,baixo,12
+cancelado,3,PLANEJAMENTO DE LIMPEZA URBANA,médio,15
+cancelado,3,POSTE,alto,48
+cancelado,3,PRACAS,alto,28
+cancelado,3,PRACAS,baixo,21
+cancelado,3,PRACAS,médio,31
+cancelado,3,PROJETOS,baixo,53
+cancelado,3,SEMENTEIRA,baixo,29
+cancelado,4,ACAO EDUCATIVA,médio,28
+cancelado,4,ARBORIZACAO,alto,132
+cancelado,4,ARBORIZACAO,baixo,127
+cancelado,4,ARBORIZACAO,médio,53
+cancelado,4,DENUNCIAS,baixo,71
+cancelado,4,DRENAGEM,baixo,966
+cancelado,4,DRENAGEM,médio,37
+cancelado,4,FISCALIZACAO URBANA,alto,34
+cancelado,4,ILUMINACAO PUBLICA,alto,85
+cancelado,4,ILUMINACAO PUBLICA,médio,11
+cancelado,4,MACRODRENAGEM,baixo,24
+cancelado,4,MACRODRENAGEM,médio,47
+cancelado,4,MANUT. URBANA,baixo,158
+cancelado,4,PAVIMENTACAO,alto,167
+cancelado,4,PAVIMENTACAO,baixo,319
+cancelado,4,PLANEJAMENTO DE LIMPEZA URBANA,médio,18
+cancelado,4,POSTE,alto,18
+cancelado,4,PRACAS,alto,40
+cancelado,4,PRACAS,baixo,20
+cancelado,4,PRACAS,médio,52
+cancelado,4,PROJETOS,baixo,128
+cancelado,4,SEMENTEIRA,baixo,45
+cancelado,5,ACAO EDUCATIVA,médio,34
+cancelado,5,ARBORIZACAO,alto,22
+cancelado,5,ARBORIZACAO,baixo,143
+cancelado,5,ARBORIZACAO,médio,73
+cancelado,5,DENUNCIAS,baixo,67
+cancelado,5,DRENAGEM,baixo,1053
+cancelado,5,DRENAGEM,médio,50
+cancelado,5,ESCADARIA,baixo,15
+cancelado,5,FISCALIZACAO URBANA,alto,12
+cancelado,5,ILUMINACAO PUBLICA,alto,105
+cancelado,5,ILUMINACAO PUBLICA,baixo,12
+cancelado,5,ILUMINACAO PUBLICA,médio,15
+cancelado,5,LIMPEZA URBANA,baixo,26
+cancelado,5,LIMPEZA URBANA,médio,21
+cancelado,5,MACRODRENAGEM,baixo,50
+cancelado,5,MACRODRENAGEM,médio,62
+cancelado,5,MANUT. URBANA,baixo,140
+cancelado,5,PAVIMENTACAO,alto,156
+cancelado,5,PAVIMENTACAO,baixo,255
+cancelado,5,POSTE,alto,36
+cancelado,5,PRACAS,alto,20
+cancelado,5,PRACAS,baixo,14
+cancelado,5,PRACAS,médio,55
+cancelado,5,PROJETOS,baixo,134
+cancelado,5,SEMENTEIRA,baixo,22
+cancelado,6,ACAO EDUCATIVA,médio,49
+cancelado,6,ARBORIZACAO,baixo,160
+cancelado,6,ARBORIZACAO,médio,199
+cancelado,6,DENUNCIAS,baixo,92
+cancelado,6,DRENAGEM,baixo,877
+cancelado,6,DRENAGEM,médio,123
+cancelado,6,ESCADARIA,baixo,18
+cancelado,6,FISCALIZACAO URBANA,alto,14
+cancelado,6,ILUMINACAO PUBLICA,alto,137
+cancelado,6,ILUMINACAO PUBLICA,médio,39
+cancelado,6,LIMPEZA URBANA,baixo,39
+cancelado,6,LIMPEZA URBANA,médio,57
+cancelado,6,MACRODRENAGEM,baixo,13
+cancelado,6,MACRODRENAGEM,médio,74
+cancelado,6,MANUT. URBANA,baixo,169
+cancelado,6,MANUT. URBANA,médio,10
+cancelado,6,PAVIMENTACAO,alto,199
+cancelado,6,PAVIMENTACAO,baixo,233
+cancelado,6,POSTE,alto,30
+cancelado,6,PRACAS,alto,26
+cancelado,6,PRACAS,baixo,11
+cancelado,6,PRACAS,médio,23
+cancelado,6,PROJETOS,baixo,122
+cancelado,6,SEMENTEIRA,baixo,18

@@ -120,3 +120,20 @@ def test_perguntas_da_auditoria_em_portugues_claro():
     assert te.resposta == "sim (31%)"
     perto = sc._pergunta("alta__servico_cancelado", 0.043, 0.041)
     assert perto.pergunta.endswith("em mais de 4,1% dos casos?") and perto.resposta == "sim (4,3%)"
+
+
+def test_vinculo_com_a_lai_so_publica_totais():
+    # o vínculo pedido a pedido é privado (data/raw, fora do Git); publicado, só células com 10 pedidos ou mais
+    import json
+    from pathlib import Path
+    raiz = Path(__file__).resolve().parents[1]
+    pasta = raiz / "data" / "clean" / "vinculo_lai"
+    assert {p.name for p in pasta.iterdir()} == {"resumo.json", "desfecho_na_fila.csv", "situacao_congelada.csv"}
+    for nome in ["desfecho_na_fila.csv", "situacao_congelada.csv"]:
+        t = pd.read_csv(pasta / nome)
+        assert (t["pedidos"] >= 10).all()
+        assert not {"id", "solic", "id_local"} & set(t.columns)
+    assert "data/raw/*" in (raiz / ".gitignore").read_text()
+    resumo = json.loads((pasta / "resumo.json").read_text(encoding="utf-8"))
+    validacao = {v["etapa"]: v["data_bate"] for v in resumo["validacao"]}
+    assert validacao["célula única"] > 0.95 and validacao["acaso (pares embaralhados)"] < 0.05

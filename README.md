@@ -97,6 +97,19 @@ endereço. A chave usa o **nome** do serviço, porque os códigos da base aberta
 é retreinado com todos os pedidos rotulados e classifica a fila aberta. O passo a passo está em
 [`notebooks/classificador_reincidencia.ipynb`](notebooks/classificador_reincidencia.ipynb).
 
+### Vínculo entre a base aberta e a LAI (privado; publicados só totais)
+
+```bash
+python -m pipeline.vinculo_lai         # depois do pipeline.classificador; cerca de 2 minutos
+```
+
+A base aberta não tem o número da solicitação, e a LAI não tem endereço. O vínculo usa dia do cadastro + nome do
+serviço + bairro e, onde há vários pedidos iguais, a data da última movimentação. Resultado: 43% da base aberta de
+2021–2025 vinculada 1 para 1 (a data confere em 99,4% dos pares, contra 0,2% ao acaso) e 63% com tipo de entrada e quem
+pediu. O vínculo pedido a pedido fica em `data/raw/lai/` (fora do Git). Publicados (`data/clean/vinculo_lai/`): cobertura,
+validação, o classificador de desfecho na parte de 2025 da fila aberta (por RPA, categoria e faixa, células com 10
+pedidos ou mais) e o experimento que junta as variáveis das duas bases (aba Na Base Aberta do Classificador de Desfecho).
+
 ### Triagem pelo texto (protótipo, só métricas)
 
 ```bash

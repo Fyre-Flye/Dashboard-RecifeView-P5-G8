@@ -1,0 +1,77 @@
+{
+ "cobertura": {
+  "pedidos_aberto": 505596,
+  "um_para_um": 0.4282767268728392,
+  "com_tipo_e_quem_pediu": 0.6335750282834516,
+  "lai_vinculada": 0.3864122646879846,
+  "por_ano": [
+   {
+    "ano": 2021,
+    "um_para_um": 0.3529481062614125,
+    "atributos": 0.5320531699750644
+   },
+   {
+    "ano": 2022,
+    "um_para_um": 0.3610010658193738,
+    "atributos": 0.5374243368793613
+   },
+   {
+    "ano": 2023,
+    "um_para_um": 0.3660706116764428,
+    "atributos": 0.5280728684849902
+   },
+   {
+    "ano": 2024,
+    "um_para_um": 0.5605869852045081,
+    "atributos": 0.8036701682999788
+   },
+   {
+    "ano": 2025,
+    "um_para_um": 0.4971769957983193,
+    "atributos": 0.7591911764705882
+   }
+  ]
+ },
+ "validacao": [
+  {
+   "etapa": "célula única",
+   "pares": 158305,
+   "data_bate": 0.9944095259151637,
+   "situacao_bate": 0.9896149837339313
+  },
+  {
+   "etapa": "data da movimentação",
+   "pares": 58230,
+   "data_bate": 1.0,
+   "situacao_bate": 0.9981109393783273
+  },
+  {
+   "etapa": "acaso (pares embaralhados)",
+   "pares": 216535,
+   "data_bate": 0.0016948761170249612,
+   "situacao_bate": NaN
+  }
+ ],
+ "experimento": [
+  {
+   "modelo": "Reincidência",
+   "alvo": "volta",
+   "treino": 67906,
+   "teste": 58670,
+   "auc_sem": 0.8006152351182256,
+   "auc_com": 0.8025232178358286,
+   "o_que_entra": "tipo de entrada e quem pediu (LAI)"
+  },
+  {
+   "modelo": "Desfecho",
+   "alvo": "atrasado ou parado",
+   "treino": 98058,
+   "teste": 33863,
+   "auc_sem": 0.7650363276603082,
+   "auc_com": 0.7614226572366292,
+   "o_que_entra": "histórico do endereço (base aberta)"
+  }
+ ],
+ "min_celula": 10,
+ "minutos": 1.8
+}

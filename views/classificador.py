@@ -11,7 +11,7 @@ from src import metricas
 from src.classificador import (ATRASADO, CANCELADO, CLASSES, DIAS_DA_SEMANA, MESES, NO_PRAZO, NOMES_VARIAVEIS,
                                VARIAVEIS, caminho_na_arvore, faixa_de_risco)
 from src.componentes import kpi, leitura, regua
-from src.config import AZUL, AZUL25, AZUL70, CINZA, CLARO, DESTAQUE, NAVY, TEXTO, TEXTO_TEMA
+from src.config import AZUL, AZUL25, AZUL70, CINZA, CLARO, DESTAQUE, NAVY, TEXTO, TEXTO_TEMA, eixo_numero
 
 PASTA = Path(__file__).resolve().parents[1] / "data" / "clean" / "classificador"
 COR_MODELO = {"Random forest": AZUL, "Árvore de decisão": CINZA}
@@ -85,8 +85,9 @@ kpi(c3, "F1 médio dos desfechos", metricas.numero(rf.f1, 2),
 kpi(c4, "Teste", metricas.numero(resumo["teste"]), f"pedidos de 2025 · treino: {metricas.numero(resumo['treino'])} (2021–2024)",
     "Treino no passado, teste no futuro (Aula 26): é assim que o modelo seria usado.")
 
-aba_res, aba_curvas, aba_faixas, aba_sim, aba_bin, aba_metodo = st.tabs(
-    ["Resultado", "Curvas e Variáveis", "Faixas de Risco", "Simulador e Auditoria", "Vai Atrasar?", "Como Foi Feito"])
+aba_res, aba_curvas, aba_faixas, aba_sim, aba_bin, aba_vinculo, aba_metodo = st.tabs(
+    ["Resultado", "Curvas e Variáveis", "Faixas de Risco", "Simulador e Auditoria", "Vai Atrasar?", "Na Base Aberta",
+     "Como Foi Feito"])
 
 # --- Resultado ----------------------------------------------------------------------------------------------
 with aba_res:
@@ -394,6 +395,79 @@ with aba_bin:
             f"{metricas.numero(rb.auc_roc, 2)}. Quando marca um pedido como atrasado, acerta {pct(rb.precisao)} das "
             f"vezes, contra {pct(rb.prevalencia)} de um sorteio.")
 
+# --- Na base aberta (vínculo com a LAI) --------------------------------------------------------------------------
+PASTA_VINCULO = PASTA.parent / "vinculo_lai"
+
+
+@st.cache_data
+def _vinculo(pasta: str) -> tuple[dict, pd.DataFrame]:
+    return (json.loads((Path(pasta) / "resumo.json").read_text(encoding="utf-8")),
+            pd.read_csv(Path(pasta) / "desfecho_na_fila.csv", dtype={"rpa": str}))
+
+
+with aba_vinculo:
+    vin, fila_vin = _vinculo(str(PASTA_VINCULO))
+    cob = vin["cobertura"]
+    val = pd.DataFrame(vin["validacao"]).set_index("etapa")
+    st.subheader("O Mesmo Pedido nas Duas Bases",
+                 help="A base aberta não tem o número da solicitação, e a LAI não tem endereço. As duas têm o dia, o "
+                      "serviço e o bairro.")
+    st.markdown("O vínculo é feito sem número de solicitação: **dia do cadastro + nome do serviço + bairro**. Onde há um "
+                "só pedido nas duas bases, o par é direto; onde há vários, a **data da última movimentação** da base "
+                "aberta escolhe o pedido da LAI que se movimentou naquele dia. Onde continua ambíguo, mas todos os "
+                "candidatos têm o mesmo tipo de entrada e quem pediu, esses dois atributos são herdados. O vínculo "
+                "pedido a pedido fica fora do repositório; aqui só há totais.")
+    k1, k2, k3, k4 = st.columns(4)
+    kpi(k1, "Vinculados 1 para 1", pct(cob["um_para_um"]), f"de {metricas.numero(cob['pedidos_aberto'])} pedidos "
+        "abertos de 2021 a 2025", "Pedidos da base aberta com um par único na LAI.")
+    kpi(k2, "Com tipo e quem pediu", pct(cob["com_tipo_e_quem_pediu"]), "somando os atributos herdados",
+        "Os 1 para 1 e os ambíguos em que todos os candidatos concordam no tipo de entrada e em quem pediu.")
+    kpi(k3, "Data confere", pct(val.loc["célula única", "data_bate"], 1),
+        f"nos pares de célula única · ao acaso: {pct(val.loc['acaso (pares embaralhados)', 'data_bate'], 1)}",
+        "A data da última movimentação da base aberta aparece nas movimentações do pedido vinculado na LAI. Na etapa "
+        "que usa a data para desempatar, isso vale por construção; a prova está nos pares de célula única.")
+    kpi(k4, "Situação confere", pct(val.loc["célula única", "situacao_bate"], 1), "nos pares de célula única",
+        "A situação daquela movimentação na LAI é a mesma da base aberta.")
+    por_ano = pd.DataFrame(cob["por_ano"])
+    st.caption("Cobertura por ano (1 para 1 · com tipo e quem pediu): " + " · ".join(
+        f"{r.ano}: {pct(r.um_para_um)} · {pct(r.atributos)}" for r in por_ano.itertuples())
+        + ". O subconjunto vinculado não é sorteado: dias com muitos pedidos iguais vinculam menos.")
+
+    st.subheader("O Classificador de Desfecho na Fila Aberta",
+                 help="Pedidos abertos da base aberta (arquivo de 2025) vinculados 1 para 1 e ainda abertos na LAI em "
+                      "31/12/2025. As variáveis do modelo vêm da LAI. Células com menos de 10 pedidos ficam de fora.")
+    tot = fila_vin.groupby(["risco_de", "faixa"])["pedidos"].sum()
+    cor_faixa = {"baixo": AZUL25, "médio": AZUL70, "alto": AZUL}
+    for coluna, c in zip(st.columns(2), [CANCELADO, ATRASADO]):
+        f = tot.loc[c].reindex(["alto", "médio", "baixo"]).fillna(0).rename("pedidos").reset_index()
+        f["txt"] = f["pedidos"].map(metricas.numero)
+        with coluna:
+            st.markdown(f"**Risco de {'cancelamento' if c == CANCELADO else 'atraso'}**")
+            base = alt.Chart(f).encode(y=alt.Y("faixa:N", sort=["alto", "médio", "baixo"], title=None),
+                                       x=alt.X("pedidos:Q", axis=eixo_numero("pedidos abertos")))
+            st.altair_chart((base.mark_bar().encode(color=alt.Color("faixa:N", legend=None, scale=alt.Scale(
+                domain=list(cor_faixa), range=list(cor_faixa.values()))))
+                + base.mark_text(align="left", dx=4, color=TEXTO_TEMA).encode(text="txt:N"))
+                .properties(height=alt.Step(36)), width="stretch")
+    leitura(f"Dos pedidos abertos de 2025 que a base aberta e o sistema da Emlurb mostram abertos em 31/12/2025, "
+            f"{metricas.numero(tot.loc[(CANCELADO, 'alto')])} estão na faixa alta de cancelamento: candidatos a revisar o "
+            "cadastro (serviço errado ou duplicidade) antes de despachar. A faixa alta de atraso é a maioria porque "
+            "quase todos esses pedidos já passaram do prazo típico. Os pedidos de 2026 ficam de fora: a LAI vai até 2025.")
+
+    st.subheader("Juntar as Duas Bases Melhora os Modelos?",
+                 help="No subconjunto vinculado, cada modelo treinado com e sem as variáveis que só a outra base tem.")
+    ex = pd.DataFrame(vin["experimento"])
+    st.dataframe(pd.DataFrame({
+        "Modelo": ex["modelo"], "Alvo": ex["alvo"], "O que entra": ex["o_que_entra"],
+        "Treino": ex["treino"].map(metricas.numero), "Teste": ex["teste"].map(metricas.numero),
+        "AUC sem": ex["auc_sem"].map(lambda v: metricas.numero(v, 3)),
+        "AUC com": ex["auc_com"].map(lambda v: metricas.numero(v, 3))}), hide_index=True, width="stretch")
+    leitura("Quase nada muda. A reincidência já tem o seu sinal no histórico do endereço, e quem pediu não acrescenta; o "
+            "atraso já tem o seu no serviço e em quem pediu, e o histórico do endereço não acrescenta. O cancelamento "
+            "não dá para testar: os cancelados não aparecem na base aberta, então quase não entram no vínculo. Cada "
+            "base carrega o sinal do seu modelo, e o vínculo serve mais para levar o desfecho à fila aberta do que "
+            "para melhorar os modelos.")
+
 # --- Como foi feito -------------------------------------------------------------------------------------------
 with aba_metodo:
     st.subheader("Dados, Rótulo e Divisão")
@@ -424,8 +498,8 @@ with aba_metodo:
     st.markdown(f"""
 - **Tipo de entrada e quem pediu só existem no sistema da Emlurb.** Sem essas duas variáveis, a AUC do "vai atrasar?"
   cai de {metricas.numero(rb.auc_roc, 2)} para {metricas.numero(resumo['auc_vai_atrasar_so_base_aberta'], 2)}. Por isso o
-  modelo não classifica a fila aberta do Painel Geral, que vem da base aberta; ele serve onde o sistema da Emlurb chega
-  inteiro, como na aplicação do RecifeView.
+  modelo só classifica a parte da fila aberta que se vincula à LAI (pedidos de 2025, aba Na Base Aberta); ele serve
+  inteiro onde o sistema da Emlurb chega com esses campos, como na aplicação do RecifeView.
 - **As probabilidades não são calibradas:** o peso igual entre os desfechos infla as classes raras. Por isso a página
   mostra as faixas de risco com a taxa real de cada uma em 2025.
 - **Triagem, não decisão:** quando a random forest marca um pedido como cancelado, acerta

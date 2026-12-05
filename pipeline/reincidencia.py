@@ -53,7 +53,7 @@ ANO_TESTE = 2024
 MIN_PEDIDOS_POR_PERFIL = 10     # perfil da demonstração: só combinações com 10 pedidos ou mais no teste...
 MIN_ENDERECOS_POR_PERFIL = 5     # ...vindos de 5 endereços ou mais (um endereço crônico sozinho não vira perfil)
 ARQUIVOS_DA_FILA = ["156_2025", "156_2026"]     # a mesma fila aberta do Painel Geral
-COLUNAS = ["fonte", "ano", "data_abertura", "categoria", "servico_codigo", "servico", "bairro_oficial", "rpa",
+COLUNAS = ["id", "fonte", "ano", "data_abertura", "categoria", "servico_codigo", "servico", "bairro_oficial", "rpa",
            "situacao", "id_local", "numero_informado", "arquivo_origem"]
 
 
